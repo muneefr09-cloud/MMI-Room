@@ -1,0 +1,439 @@
+{
+ "id": "general",
+ "name": "General (UK)",
+ "nation": "uk",
+ "interview": {
+  "format": [
+   "UK-wide material: GMC Good Medical Practice 2024, the four pillars of ethics, and current NHS topics.",
+   "GMC guidance applies in all four UK nations. Health law and NHS structure differ between England, Scotland, Wales and Northern Ireland, so switch to a university pack for nation-specific law.",
+   "NHS figures are dated on each card. Recheck waiting-list and legislation status the week of your interview."
+  ],
+  "sources": [
+   "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice",
+   "https://www.england.nhs.uk/statistics/",
+   "https://bills.parliament.uk/"
+  ]
+ },
+ "whyUni": [],
+ "flashcards": [
+  {
+   "front": "The four pillars of medical ethics?",
+   "back": "Autonomy, beneficence, non-maleficence and justice. Use them to structure an answer, then land on a decision. Name the tension: usually autonomy against beneficence, or one patient against justice for many.",
+   "topic": "ethics",
+   "source": "Beauchamp and Childress, Principles of Biomedical Ethics (standard textbook framework, not a GMC document)"
+  },
+  {
+   "front": "Autonomy in one line?",
+   "back": "A patient with capacity has the right to make decisions about their own body, including ones doctors think are unwise. It relies on honest information (consent) and privacy (confidentiality).",
+   "topic": "ethics",
+   "source": "Beauchamp and Childress, Principles of Biomedical Ethics (standard textbook framework, not a GMC document)"
+  },
+  {
+   "front": "Beneficence vs non-maleficence?",
+   "back": "Beneficence: act in the patient's best interests. Non-maleficence: avoid harm, or harm out of proportion to the benefit. Most treatments carry some harm, so this is about weighing, not zero risk.",
+   "topic": "ethics",
+   "source": "Beauchamp and Childress, Principles of Biomedical Ethics (standard textbook framework, not a GMC document)"
+  },
+  {
+   "front": "Justice in medicine?",
+   "back": "Fair distribution of limited resources and fair treatment: the same care for the same need, regardless of who the patient is. This is where rationing, waiting lists and health inequalities sit.",
+   "topic": "ethics",
+   "source": "Beauchamp and Childress, Principles of Biomedical Ethics (standard textbook framework, not a GMC document)"
+  },
+  {
+   "front": "Good Medical Practice: when did the current version start?",
+   "back": "30 January 2024. It was updated on 13 December 2024 to also cover physician associates and anaesthesia associates.",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice"
+  },
+  {
+   "front": "The four domains of Good Medical Practice 2024?",
+   "back": "1) Knowledge, skills and development. 2) Patients, partnership and communication. 3) Colleagues, culture and safety. 4) Trust and professionalism.",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice"
+  },
+  {
+   "front": "Can a doctor refuse treatment because of the patient's lifestyle?",
+   "back": "No. \"You must not refuse or delay treatment because you believe that a patient's actions or choices contributed to their condition\" (GMP para 19).",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-2-patients-partnership-and-communication"
+  },
+  {
+   "front": "What does GMP 2024 say about kindness?",
+   "back": "\"You must treat patients with kindness, courtesy and respect\" (para 23), and colleagues too (para 48). Kindness doesn't mean agreeing to every request.",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-2-patients-partnership-and-communication"
+  },
+  {
+   "front": "Does apologising mean admitting liability?",
+   "back": "No. When things go wrong, put it right where possible, apologise, explain, and report. GMP para 45: \"apologising does not, of itself, mean that you are admitting legal liability for what's happened\".",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-2-patients-partnership-and-communication"
+  },
+  {
+   "front": "What's new in GMP 2024 on sexual harassment?",
+   "back": "Doctors \"must not act in a sexual way towards colleagues\" that causes offence, embarrassment, humiliation or distress (para 57). Bystanders have a responsibility to act: support the person, challenge it, or report it (para 58).",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety"
+  },
+  {
+   "front": "When must a doctor raise a concern?",
+   "back": "\"You must act promptly if you think that patient safety or dignity is, or may be, seriously compromised\" (GMP para 75).",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety"
+  },
+  {
+   "front": "Can a doctor share their religious beliefs with patients?",
+   "back": "Not in ways that \"exploit their vulnerability or could reasonably cause them distress\" (GMP para 87). Conscientious objection must never become a barrier to care (para 21).",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-4-trust-and-professionalism"
+  },
+  {
+   "front": "Professional duty of candour (GMC and NMC)?",
+   "back": "Every professional must be open and honest when something goes wrong: tell the person, apologise, offer to put it right, and explain the short- and long-term effects.",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong/the-professional-duty-of-candour"
+  },
+  {
+   "front": "GMC consent guidance: what are the 'seven principles' about?",
+   "back": "Patients' right to be involved, an ongoing dialogue, being listened to, finding out what matters to them, presuming capacity, overall benefit when capacity is lacking, and involving patients even when the law limits their consent.",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent"
+  },
+  {
+   "front": "Is confidentiality absolute?",
+   "back": "No. \"Confidentiality is an important ethical and legal duty but it is not absolute\": consent, legal requirement, or a public interest in preventing serious harm (GMC).",
+   "topic": "gmc",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosing-patients-personal-information-a-framework"
+  },
+  {
+   "front": "NHS Constitution: the seven principles?",
+   "back": "Comprehensive service for all; access based on clinical need, not ability to pay; highest standards; patient at the heart; working across boundaries; best value for taxpayers' money; accountable to the public.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/publications/the-nhs-constitution-for-england/the-nhs-constitution-for-england",
+   "nation": "england"
+  },
+  {
+   "front": "Darzi report (Sept 2024): the headline?",
+   "back": "The NHS is \"in critical condition\", but its \"vital signs remain strong\" (the staff). More than 300,000 people were waiting over a year (about 20,000 in 2010). A&E 4-hour performance in major A&Es fell from 94% in 2010 to just over 60%. There was a £37bn capital shortfall.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/publications/independent-investigation-of-the-nhs-in-england/summary-letter-from-lord-darzi-to-the-secretary-of-state-for-health-and-social-care",
+   "nation": "england"
+  },
+  {
+   "front": "Why are hospital beds blocked, according to Darzi?",
+   "back": "About 13% of beds were occupied by people waiting for social care or a more suitable setting. That's why social care is part of every NHS answer.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/publications/independent-investigation-of-the-nhs-in-england/summary-letter-from-lord-darzi-to-the-secretary-of-state-for-health-and-social-care",
+   "nation": "england"
+  },
+  {
+   "front": "Waiting list: latest figure?",
+   "back": "7.4 million pathways at the end of September 2026 (about 6.2 million patients). 65.8% were seen within 18 weeks, against the 92% standard (NHS England, published 12 Nov 2026). Check the newest monthly figure.",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Sep26-RTT-SPN-publication-PDF-391K-ojyW5x.pdf",
+   "nation": "england"
+  },
+  {
+   "front": "What are the targets for waiting times and A&E?",
+   "back": "92% within 18 weeks by the end of 2028/29. A&E: every trust at 82% within 4 hours by March 2027, rising to an 85% national average in 2028/29. The A&E constitutional standard is 95%, which hasn't been met for over a decade (Medium Term Planning Framework).",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/",
+   "nation": "england"
+  },
+  {
+   "front": "10 Year Health Plan (July 2025): the three shifts?",
+   "back": "Hospital to community, analogue to digital, sickness to prevention. Plus neighbourhood health centres, the NHS App as \"a full front door to the entire NHS\" by 2028, and a single patient record.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary",
+   "nation": "england"
+  },
+  {
+   "front": "Resident doctors' strikes: where do they stand?",
+   "back": "In England, resident doctors voted to accept a government offer, ending the industrial action that had run since July 2025. The offer included up to 4,500 extra training places and reimbursed exam fees (gov.uk, 29 June 2026).",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/news/resident-doctors-agree-deal-with-government-to-end-strikes",
+   "nation": "england"
+  },
+  {
+   "front": "Specialty training bottleneck?",
+   "back": "In January 2026 the government said nearly 40,000 applicants were competing for about 10,000 specialty places (12,000 for 9,000 in 2019). The Medical Training (Prioritisation) Act 2026 now prioritises UK graduates.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/speeches/new-bill-to-prioritise-uk-medical-graduates-for-nhs-training"
+  },
+  {
+   "front": "The Leng review of physician associates (July 2025)?",
+   "back": "PAs are renamed 'physician assistants'. They shouldn't see undifferentiated patients except under national protocols, each has a named doctor as their supervisor, and they wear clear national identification. The government accepted all 18 recommendations.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/publications/independent-review-of-the-physician-associate-and-anaesthesia-associate-roles-final-report/the-leng-review-an-independent-review-into-physician-associate-and-anaesthesia-associate-professions",
+   "nation": "england"
+  },
+  {
+   "front": "Tobacco and Vapes Act 2026?",
+   "back": "Royal Assent on 29 April 2026. From 1 January 2027 it will be illegal to sell tobacco to anyone born on or after 1 January 2009. Vape and nicotine advertising and sponsorship are to be banned (planned from 1 June 2027). Smoking causes about 80,000 UK deaths a year.",
+   "topic": "public health",
+   "source": "https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law"
+  },
+  {
+   "front": "What changed with the sugar levy in 2025?",
+   "back": "It was extended to pre-packaged milkshakes, flavoured milks and ready-to-drink coffees with added sugar, and the threshold was cut from 5g to 4.5g per 100ml. Industry has until 1 January 2028 (gov.uk, 25 Nov 2025).",
+   "topic": "public health",
+   "source": "https://www.gov.uk/government/news/soft-drink-levy-extended-to-protect-children-and-improve-health"
+  },
+  {
+   "front": "What is Martha's Rule?",
+   "back": "Named after Martha Mills, 13, who died of sepsis in 2021. Patients, families and staff can request a rapid review from another team if they're worried about deterioration, and patients are asked daily how they feel. Piloted at 143 sites from 2024 and extended to all acute inpatient sites from April 2025. Trusts must have it fully in place by 31 March 2027.",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/patient-safety/marthas-rule/",
+   "nation": "england"
+  },
+  {
+   "front": "What is Core20PLUS5?",
+   "back": "NHS England's approach to inequalities: the most deprived 20%, plus local groups, plus 5 clinical areas (maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, hypertension).",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/core20plus5/",
+   "nation": "england"
+  },
+  {
+   "front": "NHS Long Term Workforce Plan (2023)?",
+   "back": "The first NHS workforce plan. It aims to double medical school places to 15,000 by 2031 and increase GP training places by 50%.",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/2023/06/record-recruitment-and-reform-to-boost-patient-care-under-first-nhs-long-term-workforce-plan/",
+   "nation": "england"
+  },
+  {
+   "front": "AI in the NHS: a concrete example?",
+   "back": "Ambient voice technology, or AI scribes, which write up consultation notes. The government issued guidance encouraging its use, with a London evaluation across more than 7,000 patients (April 2025). The issues are accuracy, consent, data and accountability.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/news/ai-doctors-assistant-to-speed-up-appointments-a-gamechanger",
+   "nation": "england"
+  },
+  {
+   "front": "Mental Health Act 2025?",
+   "back": "Royal Assent on 18 December 2025. It reforms the 1983 Act: detention should be therapeutic and as short as possible, it limits detention of autistic people and people with learning disabilities, and it ends prison as a place of safety. Most of it isn't in force yet.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care",
+   "nation": "england"
+  },
+  {
+   "front": "Assisted dying: current position?",
+   "back": "Illegal in England and Wales. The 2024-26 bill passed the Commons but fell in the Lords. The 2026-27 bill was defeated at Commons second reading, 286 to 270, on 11 September 2026. Scotland's Parliament rejected its own bill in March 2026.",
+   "topic": "ethics",
+   "source": "https://bills.parliament.uk/bills/4157"
+  }
+ ],
+ "stations": [
+  {
+   "id": "gen-01",
+   "type": "ethics",
+   "title": "Bystander to sexual harassment",
+   "prompt": "On placement you see a senior doctor repeatedly make sexual comments to a female junior doctor. She laughs it off. What do you do?",
+   "followups": [
+    "What if she asks you not to say anything?",
+    "What if the doctor is your supervisor?",
+    "Why does this matter for patients?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Check on her privately first, and support her",
+    "GMP 2024: bystanders have a responsibility to act",
+    "Options: challenge, support, report (Freedom to Speak Up, educational lead)",
+    "Respect her wishes where possible, but a pattern affects others",
+    "Culture links to patient safety"
+   ],
+   "medicineLink": "Good Medical Practice 2024 added explicit duties on sexual harassment and on bystanders acting.",
+   "modelAnswer": "I'd start by speaking to her privately, to check she's OK and ask how she feels about it, because laughing it off doesn't mean she's fine. Good Medical Practice now says doctors must not act in a sexual way towards colleagues, and that everyone has a responsibility to do something, whether that's supporting the person, challenging it, or reporting it. I'd respect what she wants as far as I could. But if it was a pattern, other people may be affected too, so I'd raise it with my educational supervisor or the Freedom to Speak Up guardian. A team where people feel unsafe is a team where people stop speaking up about patients too.",
+   "storyIds": [
+    "white-mass"
+   ]
+  },
+  {
+   "id": "gen-02",
+   "type": "roleplay",
+   "title": "Saying sorry: duty of candour",
+   "prompt": "(Actor) You're a junior doctor. A patient's routine medication was missed this morning because of a handover error. He's fine, but annoyed. Speak to him.",
+   "followups": [
+    "Patient: 'So are you admitting it's your fault?'",
+    "Patient: 'How do I know it won't happen again?'"
+   ],
+   "framework": "spies",
+   "mustCover": [
+    "Apologise clearly and early",
+    "Explain what happened, honestly, without blaming colleagues",
+    "What's been done now and any effects",
+    "What will change (reporting, learning)",
+    "An apology is not an admission of legal liability"
+   ],
+   "medicineLink": "The GMC's professional duty of candour: tell, apologise, put right, explain. Apologising is not admitting liability.",
+   "modelAnswer": "I'm really sorry. Your tablet that was due this morning was missed, and I wanted to tell you myself. It happened because the information didn't get passed on properly at handover. You've had it now, and from what we can see it shouldn't cause you any harm, but please tell us if you feel any different. You have every right to be annoyed. We've reported it so the team can look at how handovers work and stop it happening to anyone else. Is there anything you'd like to ask me, or anyone you'd like me to speak to?",
+   "storyIds": []
+  },
+  {
+   "id": "gen-03",
+   "type": "nhs",
+   "title": "Martha's Rule",
+   "prompt": "What is Martha's Rule, and do you think it's a good idea?",
+   "followups": [
+    "Won't families call for reviews all the time?",
+    "What does it say about how doctors listen?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "What it is: a rapid review by another team, on request by patients, families or staff",
+    "Its origin: Martha Mills, sepsis, 2021",
+    "For: families notice subtle changes; it flattens hierarchy",
+    "Concerns: workload, but evidence from pilots",
+    "Your view"
+   ],
+   "medicineLink": "Patient safety and listening to patients are core GMC themes, and this is a current NHS policy.",
+   "modelAnswer": "Martha's Rule is named after Martha Mills, who died of sepsis in 2021 at 13. It lets patients, families or staff ask for an urgent review from a different team if they're worried someone's getting worse, and patients are asked daily how they feel. I think it's right, because families often notice changes first, like a child just not being themselves. The worry is workload, but a second opinion costs very little compared with missed deterioration. It's the same lesson I took from my placement: when you're unsure, asking is cheap. It's a system that makes speaking up normal.",
+   "storyIds": [
+    "white-mass"
+   ]
+  },
+  {
+   "id": "gen-04",
+   "type": "ethics",
+   "title": "Assisted dying after the vote",
+   "prompt": "Parliament recently voted against legalising assisted dying again. Should doctors support a change in the law?",
+   "followups": [
+    "How would you protect vulnerable people?",
+    "Should doctors be allowed to refuse?",
+    "What's the role of palliative care?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "The current law: illegal, Suicide Act s2, the 2026-27 bill defeated at second reading",
+    "For: autonomy, relief of suffering, current practice abroad",
+    "Against: pressure on vulnerable people, trust, uneven palliative care",
+    "A balanced, clear personal view",
+    "Conscientious objection in any future law"
+   ],
+   "medicineLink": "No viewpoint is expected. Coherence and respect for both sides are what's scored.",
+   "modelAnswer": "Right now it's illegal in England. Assisting suicide is a crime, and the latest bill was defeated at second reading in the Commons in September 2026. The case for change is autonomy: a terminally ill adult with capacity choosing how their life ends, instead of suffering or travelling abroad. The case against is that vulnerable people might feel they're a burden, and that it could change how patients see doctors, especially while palliative care is uneven. Personally I see the autonomy argument, but I'd want strong safeguards and good palliative care for everyone first, so it's never a choice made because good care wasn't there. Doctors should also be able to opt out.",
+   "storyIds": []
+  },
+  {
+   "id": "gen-05",
+   "type": "nhs",
+   "title": "The smoking ban for people born from 2009",
+   "prompt": "From 1 January 2027, the Tobacco and Vapes Act makes it illegal to sell tobacco to anyone born on or after 1 January 2009. Is that fair?",
+   "followups": [
+    "Isn't that unfair to people a year apart in age?",
+    "Why not ban it for everyone?",
+    "What about vaping?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "The facts: Royal Assent April 2026, sales ban from 1 January 2027, about 80,000 UK deaths a year from smoking",
+    "For: prevention, addiction starts young, cost to the NHS",
+    "Against: autonomy, the black market, enforcement",
+    "Your view, with the sickness-to-prevention link"
+   ],
+   "medicineLink": "Prevention is one of the 10 Year Health Plan's three shifts. This is the boldest example.",
+   "modelAnswer": "Smoking still causes about 80,000 deaths a year in the UK, and most smokers start young. So stopping the next generation from ever being sold it is a strong prevention measure, rather than trying to treat lung cancer and COPD decades later. The autonomy argument matters: adults should be able to make unhealthy choices. But nicotine is addictive, which makes it a less free choice than it looks. The real risks are enforcement and a black market. I'm in favour, and I'd add support to help current smokers quit, so it isn't just a ban but a shift towards prevention.",
+   "storyIds": [
+    "epq-asthma"
+   ]
+  },
+  {
+   "id": "gen-06",
+   "type": "nhs",
+   "title": "AI scribes in consultations",
+   "prompt": "Some GPs now use AI to listen to consultations and write the notes. What are the benefits and risks?",
+   "followups": [
+    "Who is responsible if the AI writes something wrong?",
+    "Should patients be able to say no?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Benefits: time with the patient, eye contact, less admin",
+    "Risks: errors, consent, data security, over-reliance",
+    "Accountability stays with the doctor",
+    "Your view"
+   ],
+   "medicineLink": "AI is a current NHS topic, and you co-founded your school AI society, so expect a follow-up.",
+   "modelAnswer": "The benefit is time. If the notes write themselves, the doctor can look at the patient instead of the screen, and spend less time on admin after clinic. The government has encouraged ambient voice technology for that reason. The risks are that it can mishear or invent details, patients might not be comfortable being recorded, and the data is extremely sensitive. I think it's a good tool as long as the doctor checks and signs the notes and stays accountable, and patients are told and can opt out. It's why I co-founded my school's AI society: I'm curious about how technology can be used ethically in medicine, and responsibility has to stay with a person.",
+   "storyIds": [
+    "ai-society"
+   ]
+  },
+  {
+   "id": "gen-07",
+   "type": "ethics",
+   "title": "Lifestyle and treatment",
+   "prompt": "A smoker needs a hip replacement. Should he be made to stop smoking before surgery, or wait longer than a non-smoker?",
+   "followups": [
+    "What's the difference between a clinical reason and a punishment?",
+    "What about obesity or alcohol?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "GMP para 19: never refuse or delay because of lifestyle choices",
+    "But a genuine clinical risk can justify advice or optimisation",
+    "Support, not punishment: smoking cessation help",
+    "Justice and fairness"
+   ],
+   "medicineLink": "GMP 2024 says doctors must not refuse or delay treatment because a patient's choices contributed to their condition.",
+   "modelAnswer": "I'd separate two things. Good Medical Practice says doctors mustn't refuse or delay treatment because a patient's own choices contributed to their condition. So making him wait as a punishment would be wrong. But smoking genuinely raises surgical risks, like wound healing and infection. So it's fair for the surgeon to explain those risks, recommend stopping, and offer real help to quit, because that's about his safety. If he still chooses to smoke, and the benefits of surgery outweigh the risks, he should be treated like anyone else. Otherwise we end up rationing by judging people, and that's not justice.",
+   "storyIds": []
+  },
+  {
+   "id": "gen-08",
+   "type": "nhs",
+   "title": "Is the NHS still working?",
+   "prompt": "Lord Darzi said the NHS is 'in critical condition'. Do you agree, and what would you fix first?",
+   "followups": [
+    "What's the biggest single problem?",
+    "Is it a money problem or a management problem?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Evidence: waiting lists, A&E, capital, social care beds",
+    "Strengths: staff, recent progress",
+    "One priority with reasoning",
+    "Honest about trade-offs"
+   ],
+   "medicineLink": "A classic NHS station, made sharper with real, dated figures.",
+   "modelAnswer": "I mostly agree. Darzi found waits of over a year had gone from about 20,000 in 2010 to over 300,000, and A&E performance had fallen badly. The waiting list is still about 7.4 million. But he also said the vital signs are strong, meaning the staff, and the list has come down from its peak. If I had to fix one thing first, it would be social care. About 13% of hospital beds were taken by people waiting for social care or a more suitable setting. That blocks A&E, cancels operations and harms patients. Fixing the back door of the hospital helps the front door too.",
+   "storyIds": []
+  }
+ ],
+ "lawNotes": [
+  {
+   "topic": "Good Medical Practice 2024",
+   "rule": "The core GMC standard for every UK doctor, with four domains. It applies across all four UK nations, so it's safe to quote at any medical school.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice"
+  },
+  {
+   "topic": "Fair treatment",
+   "rule": "Never refuse or delay treatment because of lifestyle choices (para 19). Conscientious objection mustn't block access (para 21).",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-2-patients-partnership-and-communication"
+  },
+  {
+   "topic": "Raising concerns",
+   "rule": "Act promptly if patient safety or dignity may be seriously compromised (para 75). Bystanders should act on harassment or bullying (para 58).",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety"
+  },
+  {
+   "topic": "Candour",
+   "rule": "Tell, apologise, put it right, explain. Apologising is not admitting liability. The professional duty applies UK-wide. The statutory organisational duty differs by nation (England: Reg 20).",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong/the-professional-duty-of-candour"
+  },
+  {
+   "topic": "Consent",
+   "rule": "A dialogue about what matters to the patient: benefits, harms, alternatives including doing nothing. Presume capacity. The GMC's seven principles apply UK-wide, but the capacity laws differ by nation.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent"
+  },
+  {
+   "topic": "Confidentiality",
+   "rule": "Not absolute. Consent, legal requirement, or public interest (serious harm). Disclose the minimum necessary.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosing-patients-personal-information-a-framework"
+  },
+  {
+   "topic": "Nation differences",
+   "rule": "Health is devolved. The MCA 2005 and the Children Act 1989 are English and Welsh law. Scotland has the Adults with Incapacity (Scotland) Act 2000 and its own NHS structure. Use the right law for the school you're at.",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/contents"
+  }
+ ]
+}

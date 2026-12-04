@@ -1,0 +1,1422 @@
+{
+ "id": "current",
+ "name": "Hot topics & NHS now",
+ "updated": "2026-12-03",
+ "flashcards": [
+  {
+   "front": "Resident doctors' strikes in England, 2025-26: when?",
+   "back": "Full walkouts on 25-30 Jul 2025, 14-19 Nov 2025, 17-22 Dec 2025 and 7-13 Apr 2026. A 15-19 Jun 2026 strike was called off. Why it matters: Each round meant thousands of postponed appointments, and showed how much the NHS relies on resident doctors. Say: \"There were four rounds of resident doctor strikes in England between July 2025 and April 2026 before a deal was reached.\"",
+   "topic": "workforce",
+   "source": "NHS England, industrial action preparedness: https://www.england.nhs.uk/preparedness-for-potential-industrial-action-in-the-nhs/; BMA: https://www.bma.org.uk/bma-media-centre/resident-doctors-in-england-call-off-strikes-with-new-offer-to-be-put-to-membership",
+   "asOf": "2026-06-13",
+   "nation": "england"
+  },
+  {
+   "front": "Feb 2026: BMA resident doctors' re-ballot result",
+   "back": "93% voted yes (26,696 votes) on a 52.54% turnout, renewing the strike mandate for six months (announced 2 Feb 2026). Why it matters: A high yes vote on over half turnout gave the BMA a strong, renewed mandate. Say: \"The February 2026 re-ballot gave a 93% yes on just over 50% turnout, so the BMA could keep striking.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/bma-media-centre/resident-doctors-in-england-vote-for-six-months-more-industrial-action",
+   "asOf": "2026-02-02",
+   "nation": "england"
+  },
+  {
+   "front": "March 2026 government offer to resident doctors: what happened?",
+   "back": "The BMA Resident Doctors Committee rejected it without a member vote. The government said it was worth an average 4.9% for 2026/27 plus up to 4,500 extra specialty training posts. Why it matters: It showed the dispute was by then as much about jobs and training places as pay. Say: \"By 2026 the dispute was about training bottlenecks as well as pay, which is why extra posts were part of every offer.\"",
+   "topic": "workforce",
+   "source": "DHSC media blog: https://healthmedia.blog.gov.uk/2026/03/26/nhs-pay-awards-for-2026-and-resident-doctor-strikes-everything-you-need-to-know",
+   "asOf": "2026-03-26",
+   "nation": "england"
+  },
+  {
+   "front": "June 2026 offer to resident doctors: key contents",
+   "back": "FY1 basic pay up 6.2% to £41,226. Top pay point up 4.5% to £77,348. Up to 4,500 training posts over 3 years. Exam fees reimbursed (backdated to 1 Apr 2026). Flexible pay premia up to £10,000. Why it matters: It tied pay to fixing training: exam costs and too few specialty posts were major grievances. Say: \"The 2026 deal combined pay with more training posts and refunded exam fees, which tackled some of the root causes.\"",
+   "topic": "workforce",
+   "source": "DHSC media blog: https://healthmedia.blog.gov.uk/2026/06/17/government-offer-to-resident-doctors-explainer/",
+   "asOf": "2026-06-17",
+   "nation": "england"
+  },
+  {
+   "front": "Did resident doctors in England accept the 2026 deal?",
+   "back": "Yes, narrowly: 52.9% yes (17,410) vs 15,522 no, on a 57.3% turnout. Announced 29 Jun 2026, ending the dispute. Why it matters: A narrow vote suggests morale is still fragile, so workforce retention remains a live issue. Say: \"Resident doctors accepted the deal in June 2026, but only by about 53 to 47, so the underlying frustration hasn't gone away.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/bma-media-centre/resident-doctors-in-england-vote-to-accept-pay-and-jobs-offer",
+   "asOf": "2026-06-29",
+   "nation": "england"
+  },
+  {
+   "front": "How is the 2026 resident doctors' deal being implemented?",
+   "back": "Over 350 extra training posts were released on 10 Aug 2026 to start in Feb 2027 (target was 250). Pay reform was paid from Sep 2026, backdated to April, with the next step in Apr 2027. Why it matters: Shows the deal is being delivered, but the training bottleneck still needs years of extra posts. Say: \"The extra training posts are starting to appear, with over 350 released for February 2027.\"",
+   "topic": "workforce",
+   "source": "gov.uk: https://www.gov.uk/government/publications/2026-resident-doctors-deal-implementation-update/2026-resident-doctors-deal-implementation-update",
+   "asOf": "2026-09-30",
+   "nation": "england"
+  },
+  {
+   "front": "Resident doctors' pay award 2025/26 (England)",
+   "back": "4% plus a £750 consolidated payment, an average of about 5.4%. Why it matters: The BMA argued it didn't restore pay lost since 2008, which led to the strikes from July 2025. Say: \"The 2025/26 award averaged 5.4%, but the BMA said it didn't go far enough on pay restoration, which triggered the 2025 strikes.\"",
+   "topic": "workforce",
+   "source": "gov.uk: https://www.gov.uk/government/publications/nhs-pay-awards-2025-to-2026-resident-doctors/resident-doctors-pay-award-2025-to-2026-investing-in-our-medical-workforce",
+   "asOf": "2025-05-22",
+   "nation": "england"
+  },
+  {
+   "front": "NHS pay awards for 2026/27 in England",
+   "back": "Doctors and dentists (DDRB): 3.5%, paid from June. Agenda for Change staff, including nurses: 3.3%, paid in April. Both backdated to 1 Apr 2026. Why it matters: Paying nurses on time in April was new, and was meant to reduce anger over late pay rises. Say: \"For 2026/27 doctors got 3.5% and nurses 3.3%, with nurses paid on time in April for the first time in six years.\"",
+   "topic": "workforce",
+   "source": "DHSC media blog: https://healthmedia.blog.gov.uk/2026/03/26/nhs-pay-awards-for-2026-and-resident-doctor-strikes-everything-you-need-to-know",
+   "asOf": "2026-03-26",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland: resident doctors' pay dispute 2025-26",
+   "back": "BMA Scotland members accepted a deal with 97.1% in favour on a 62.4% turnout (Feb 2026). It is worth £149m over two years: an average 9.9% for 2025/26 and 9.4% for 2026/27. A planned January 2026 strike was called off. Why it matters: Scotland avoided strikes by settling earlier and more generously than England, a useful comparison of approaches. Say: \"Scotland settled with resident doctors before strikes happened, which shows negotiation can avoid disruption to patients.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/news-and-opinion/resident-doctors-accept-pay-deal",
+   "asOf": "2026-02-11",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: 2026/27 pay awards for senior doctors",
+   "back": "3.5% for consultants, GPs, SAS doctors and dentists (3.75% for salaried community/public dental staff), backdated to 1 Apr 2026. Why it matters: Scottish pay is set separately by the Scottish Government, because health is devolved. Say: \"Health is devolved, so NHS Scotland sets its own pay, which is why awards differ from England.\"",
+   "topic": "workforce",
+   "source": "gov.scot: https://www.gov.scot/news/nhs-pay-awards/",
+   "asOf": "2026-08-12",
+   "nation": "scotland"
+  },
+  {
+   "front": "Medical Training (Prioritisation) Act 2026",
+   "back": "Became law on 5 Mar 2026. It prioritises UK medical graduates (plus graduates from Ireland, Iceland, Liechtenstein, Norway and Switzerland) for foundation and specialty training posts. Why it matters: Addresses the bottleneck where UK graduates couldn't get training posts, but raises fairness questions for international doctors already working in the NHS. Say: \"The 2026 Act puts UK graduates first for training posts. It protects the investment in training doctors here, but we must be fair to international doctors who keep the NHS running.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/career-progression/training/what-the-new-law-means-for-uk-graduate-prioritisation",
+   "asOf": "2026-09-02",
+   "nation": null
+  },
+  {
+   "front": "How does UK graduate prioritisation apply, stage by stage?",
+   "back": "Foundation 2026: applied at allocation (UK citizens with overseas degrees were not prioritised). Specialty 2026: at the offer stage. Specialty from 2027: at both shortlisting and offer. Why it matters: Precise detail impresses interviewers and shows you understand your own future career pathway. Say: \"From 2027 prioritisation applies at both shortlisting and offer for specialty training.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/career-progression/training/what-the-new-law-means-for-uk-graduate-prioritisation",
+   "asOf": "2026-09-02"
+  },
+  {
+   "front": "Effect of prioritisation on 2026 specialty recruitment",
+   "back": "Prioritised doctors filled 98% of posts (72% in 2025). Non-prioritised acceptances fell from 2,168 to 163. GP training posts were 100% filled by prioritised applicants (62% in 2025). Why it matters: Big shift in who gets training: good for UK graduates, but international doctors face much harder routes in. Say: \"In 2026 prioritised applicants took 98% of specialty posts, up from 72%, so the law has had a big, immediate effect.\"",
+   "topic": "workforce",
+   "source": "NHS England: https://www.england.nhs.uk/2026/06/impact-of-medical-training-prioritisation-act-on-specialty-training-recruitment/",
+   "asOf": "2026-08-03"
+  },
+  {
+   "front": "2026 specialty training competition ratio",
+   "back": "33,953 appointable applications for 9,315 posts, about 4:1 overall. Counting prioritised applicants only (16,066), it is about 2:1. The BMA says ratios have more than halved. Why it matters: The bottleneck is about posts, not just applicants. Prioritisation eased ratios but didn't create more jobs. Say: \"Competition for training was about 4 to 1 in 2026, but 2 to 1 for UK graduates. The long-term fix is more training posts.\"",
+   "topic": "workforce",
+   "source": "NHS England: https://www.england.nhs.uk/2026/06/impact-of-medical-training-prioritisation-act-on-specialty-training-recruitment/; BMA: https://www.bma.org.uk/bma-media-centre/easing-competition-ratios-will-mean-sigh-of-relief-for-doctors-says-bma",
+   "asOf": "2026-10-22"
+  },
+  {
+   "front": "Leng review of physician associates (July 2025)",
+   "back": "Published 16 Jul 2025 with 18 recommendations, including renaming PAs 'physician assistants' and AAs 'physician assistants (anaesthesia)' and clarifying their scope. The legal title change is still in progress through the draft GMC reform Order. Why it matters: It responded to patient-safety concerns and confusion between PAs and doctors. Say: \"The Leng review recommended renaming PAs physician assistants so patients know who is and isn't a doctor.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/nhs-delivery-and-workforce/workforce/physician-assistants-and-physician-assistants-anaesthesia; gov.uk consultation: https://www.gov.uk/government/consultations/reforming-the-general-medical-council-legislative-framework",
+   "asOf": "2026-10-09"
+  },
+  {
+   "front": "Who regulates physician associates/assistants?",
+   "back": "The GMC, since 13 Dec 2024 (PAs and anaesthesia associates). Good Medical Practice applies to them. Registration becomes a legal requirement from Dec 2026. Why it matters: Regulation gives accountability, but the BMA argues sharing a regulator with doctors blurs the line between roles. Say: \"Since December 2024 the GMC has regulated PAs and AAs, which brings accountability, though the BMA would prefer a separate regulator.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/nhs-delivery-and-workforce/workforce/physician-assistants-and-physician-assistants-anaesthesia",
+   "asOf": "2026-10-09"
+  },
+  {
+   "front": "BMA position on physician assistants (2026)",
+   "back": "They should work as assistants under direct doctor supervision, should not see undifferentiated (undiagnosed) patients, recruitment should pause until scope is clear, and they should be regulated by the HCPC, not the GMC. Why it matters: Knowing the BMA view lets you present both sides: safety and role clarity vs extra capacity in teams. Say: \"The BMA wants PAs supervised and kept away from undiagnosed patients. I think clear scope and clear titles protect patients and support the team.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/nhs-delivery-and-workforce/workforce/physician-assistants-and-physician-assistants-anaesthesia",
+   "asOf": "2026-10-09"
+  },
+  {
+   "front": "Oct 2026 controversy: PAs and undifferentiated patients",
+   "back": "Draft national clinical protocols would let physician assistants see undifferentiated patients. The BMA opposes them, calling them 'unsafe and highly flawed' (7 Oct 2026). Still disputed. Why it matters: Shows the PA debate isn't settled after Leng. It is now about exactly what PAs may do. Say: \"The debate has moved from titles to scope. Seeing undiagnosed patients needs a doctor's diagnostic training.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/bma-media-centre/bma-opposes-plans-for-physician-assistants-to-see-undifferentiated-patients",
+   "asOf": "2026-10-07"
+  },
+  {
+   "front": "Reforming the GMC: draft GMC Order 2026",
+   "back": "Consultation 24 Mar to 21 Jul 2026 on the biggest GMC reform in 40+ years: PA/AA title changes (from Leng) and proposals linked to Lord Mann's review of antisemitism and racism in healthcare. Outcome not yet published (analysing feedback). Why it matters: How doctors are regulated and disciplined affects trust between the public and the profession. Say: \"GMC reform is under way, including the Leng title changes, so regulation is changing as I start medicine.\"",
+   "topic": "gmc",
+   "source": "gov.uk consultation: https://www.gov.uk/government/consultations/reforming-the-general-medical-council-legislative-framework",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "Good Medical Practice 2024",
+   "back": "The GMC's core standards, in effect from 30 Jan 2024 for doctors and from 13 Dec 2024 for PAs and AAs. Four domains: knowledge, skills and development; patients, partnership and communication; colleagues, culture and safety; trust and professionalism. It added explicit duties on challenging bullying, harassment and sexual harassment. Why it matters: Interviewers expect you to know the standards you'll be held to as a student and doctor. Say: \"Good Medical Practice 2024 made it explicit that doctors must act on bullying and harassment, which links professionalism to patient safety.\"",
+   "topic": "gmc",
+   "source": "GMC: https://www.gmc-uk.org/professional-standards/good-medical-practice-2024",
+   "asOf": "2024-12-13"
+  },
+  {
+   "front": "Medical Licensing Assessment (MLA)",
+   "back": "A UK-wide GMC requirement to join the register. Two parts: the Applied Knowledge Test (AKT) and the Clinical and Professional Skills Assessment (CPSA). UK students now sit it as part of finals. Why it matters: Sets the same minimum standard for every doctor entering UK practice, whether trained in the UK or abroad. Say: \"The MLA means every new doctor meets the same standard, which is fairer and safer for patients.\"",
+   "topic": "gmc",
+   "source": "GMC: https://www.gmc-uk.org/education/medical-licensing-assessment",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "GMC National Training Survey 2026: burnout",
+   "back": "About six in ten resident doctors were at moderate or high risk of burnout (61%, with 19% at high risk). Over a quarter couldn't use their training time as intended. Nearly three in ten secondary-care trainers reported unaddressed rota gaps. Why it matters: Burnout drives attrition and affects patient safety. Wellbeing is a system issue, not just an individual one. Say: \"The 2026 survey found around 60% of resident doctors at risk of burnout, so looking after staff is looking after patients.\"",
+   "topic": "gmc",
+   "source": "BMA on GMC National Training Survey 2026: https://www.bma.org.uk/bma-media-centre/goodwill-only-goes-so-far-in-delivering-quality-training-in-overstretched-nhs-says-bma; GMC National Training Survey 2026: https://www.gmc-uk.org/cdn/documents/nts-2026---uk-wide-report---final_pdf-115223686.pdf",
+   "asOf": "2026-07-21"
+  },
+  {
+   "front": "NHS 10 Year Workforce Plan: status",
+   "back": "Still unpublished as of Dec 2026. The call for evidence opened Sep 2025, and the plan has been delayed several times. On 4 Nov 2026 the Health Secretary told MPs it would come 'in the new year'. Why it matters: Without a workforce plan, the 10 Year Health Plan's shift to community care lacks the staff to deliver it. Say: \"The refreshed workforce plan still hasn't been published, and you can't shift care into the community without the staff.\"",
+   "topic": "workforce",
+   "source": "gov.uk call for evidence: https://www.gov.uk/government/calls-for-evidence/10-year-workforce-plan",
+   "asOf": "2026-12-02",
+   "nation": "england"
+  },
+  {
+   "front": "Who is the UK Health and Social Care Secretary (Dec 2026)?",
+   "back": "Yvette Cooper, since 20 Jul 2026, under Prime Minister Andy Burnham. Before her: Wes Streeting (2024 to May 2026), then James Murray (May to Jul 2026). Why it matters: Knowing who leads health policy, and that leadership changed in 2026, shows you follow the news. Say: \"The Health Secretary is now Yvette Cooper, after a change of leadership in summer 2026.\"",
+   "topic": "nhs",
+   "source": "gov.uk: https://www.gov.uk/government/ministers/secretary-of-state-for-health-and-social-care; gov.uk: https://www.gov.uk/government/ministers/prime-minister",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "Who is Scotland's health secretary (Dec 2026)?",
+   "back": "Angela Constance, Cabinet Secretary for Health and Care (renamed post), appointed May 2026, succeeding Neil Gray. John Swinney is First Minister. Why it matters: Health is devolved: NHS Scotland is run by the Scottish Government, not Westminster. Say: \"In Scotland, health is led by Angela Constance as Cabinet Secretary for Health and Care.\"",
+   "topic": "nhs",
+   "source": "gov.scot: https://www.gov.scot/about/who-runs-government/cabinet-and-ministers/cabinet-secretary-for-health-and-care/; gov.scot: https://www.gov.scot/news/parliament-nominates-john-swinney-as-first-minister/",
+   "asOf": "2026-12-03",
+   "nation": "scotland"
+  },
+  {
+   "front": "Abolishing NHS England: where has it got to?",
+   "back": "The Health Bill (introduced 14 May 2026) abolishes NHS England and moves its functions into DHSC, aiming for March 2027. It passed the Commons in Sept 2026, had Lords second reading on 13 Oct 2026, and is now in Lords committee stage. It is not yet law. Why it matters: Aims to cut duplication and give ministers direct accountability, but reorganisations are costly and distracting. Say: \"The bill to abolish NHS England is going through the Lords. The aim is less duplication, but past reorganisations show the risk of disruption.\"",
+   "topic": "nhs",
+   "source": "UK Parliament: https://bills.parliament.uk/bills/4124/stages; Nuffield Trust: https://www.nuffieldtrust.org.uk/resource/whats-in-the-new-health-bill",
+   "asOf": "2026-10-28",
+   "nation": "england"
+  },
+  {
+   "front": "Health Bill 2026: what else does it do?",
+   "back": "Abolishes Healthwatch England and local Healthwatch, merges HSSIB into the CQC, creates a legal basis for the Single Patient Record, lets the Secretary of State direct ICBs and cap trust spending, and removes the duty to have GP, council and trust members on ICB boards. Why it matters: Critics worry that losing Healthwatch weakens the patient voice. Supporters say the system becomes simpler. Say: \"Abolishing Healthwatch saves money, but we'd need another strong way to hear patients.\"",
+   "topic": "nhs",
+   "source": "Nuffield Trust: https://www.nuffieldtrust.org.uk/resource/whats-in-the-new-health-bill",
+   "asOf": "2026-05-18",
+   "nation": "england"
+  },
+  {
+   "front": "Single Patient Record: timeline",
+   "back": "Under the Health Bill, clinicians in some specialties could see it 'as early as mid-2027', with patients seeing core data from 2028. Why it matters: One record avoids repeated tests and errors, but raises data-security and consent questions. Say: \"A single patient record could stop patients retelling their story, as long as the data is secure and people trust it.\"",
+   "topic": "nhs",
+   "source": "gov.uk: https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "Cost of merging NHS England into DHSC",
+   "back": "About 18,000 roles to go across NHS England, DHSC and ICBs by March 2028. Redundancy costs are estimated at £1bn-£1.3bn. The 'new DHSC' operates from April 2027, subject to legislation. Why it matters: Short-term cost for long-term savings. Whether the savings go to the front line is the key test. Say: \"The merger costs over £1 billion up front, so the test is whether the savings reach patients.\"",
+   "topic": "nhs",
+   "source": "Civil Service World (DHSC timeline): https://www.civilserviceworld.com/news/article/dhsc-details-timeline-for-completion-of-nhs-england-merger",
+   "asOf": "2026-01-29",
+   "nation": "england"
+  },
+  {
+   "front": "Integrated care boards (ICBs): 2026 changes",
+   "back": "On 1 Apr 2026, 12 ICBs were abolished, 6 new merged ones created and one ICB's boundary widened, leaving 36. Future mergers will be decided in light of local government reorganisation (no date set). Why it matters: ICBs plan and buy care locally, and the churn affects how local health and care services join up. Say: \"ICBs have been merging to cut costs, but constant restructuring can distract from patient care.\"",
+   "topic": "nhs",
+   "source": "NHS England: https://www.england.nhs.uk/integratedcare/integrated-care-in-your-area/",
+   "asOf": "2026-10-22",
+   "nation": "england"
+  },
+  {
+   "front": "10 Year Health Plan for England: published when, and the three shifts?",
+   "back": "'Fit for the future', published 3 Jul 2025. The three shifts: hospital to community, analogue to digital, and sickness to prevention. Why it matters: It is the framework for almost every NHS England question, so use it to structure answers. Say: \"The 10 Year Plan's three shifts, to community, digital and prevention, are the right direction, but they need staff and funding.\"",
+   "topic": "nhs",
+   "source": "gov.uk: https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future",
+   "asOf": "2025-07-03",
+   "nation": "england"
+  },
+  {
+   "front": "10 Year Health Plan: AI ambition",
+   "back": "Aims to 'make the NHS the most AI-enabled care system in the world', scale AI scribes, and make all hospitals 'fully AI-enabled' within the plan's lifetime. Why it matters: Shows how central AI is to government strategy, so expect AI questions. Say: \"The government wants the NHS to be the most AI-enabled care system in the world, so doctors will need to use AI safely.\"",
+   "topic": "ai",
+   "source": "gov.uk: https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary",
+   "asOf": "2025-07-30",
+   "nation": "england"
+  },
+  {
+   "front": "Health mission: the inequalities goal",
+   "back": "The government's health mission aims to 'halve the gap in healthy life expectancy between the richest and poorest regions'. Why it matters: Links NHS work to the social determinants of health, not just treatment. Say: \"The goal of halving the healthy life expectancy gap shows prevention and inequality are now central to health policy.\"",
+   "topic": "inequalities",
+   "source": "gov.uk: https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/fit-for-the-future-10-year-health-plan-for-england-executive-summary",
+   "asOf": "2025-07-30",
+   "nation": "england"
+  },
+  {
+   "front": "Medium Term Planning Framework: waiting list targets",
+   "back": "The NHS England framework for 2026/27-2028/29 (Oct 2025): 70% of patients waiting under 18 weeks nationally by March 2027 and 92% by 2028/29 (the constitutional standard). Why it matters: Gives a concrete trajectory back to the 18-week constitutional standard. Say: \"The plan is 70% within 18 weeks by March 2027 and back to 92% by 2029.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/",
+   "asOf": "2025-10-27",
+   "nation": "england"
+  },
+  {
+   "front": "Medium Term Planning Framework: A&E, cancer, ambulance, GP targets",
+   "back": "A&E 4-hour: 82% by March 2027, 85% in 2028/29. Cancer 62-day: 80% by March 2027, 85% by 2028/29. Faster Diagnosis Standard: 80%. Category 2 ambulance: 25-minute average in 2026/27, 18 minutes by 2028/29. GP: 90% of clinically urgent patients seen the same day. Why it matters: Targets drive priorities, but can distort them, for example by focusing on the clock rather than clinical need. Say: \"Targets matter because waits harm patients, but clinicians must still prioritise by need, not just the clock.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/",
+   "asOf": "2025-10-27",
+   "nation": "england"
+  },
+  {
+   "front": "NHS league tables",
+   "back": "NHS England publishes trust league tables. The latest acute table (Q1 2026/27) was published 10 Sep 2026, with Liverpool Heart and Chest top. Well-performing foundation trusts can win 'earned freedoms'. Why it matters: Transparency can drive improvement, but tables may penalise trusts in deprived areas facing higher demand. Say: \"League tables add transparency, but they should account for deprivation so they don't punish hospitals serving the poorest areas.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/acute-trust-league-table/; NHS England: https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/",
+   "asOf": "2026-09-21",
+   "nation": "england"
+  },
+  {
+   "front": "NHS Online (the 'online hospital')",
+   "back": "The Online NHS Trust was set up on 1 Jun 2026. The NHS Online service starts in 2027 through the NHS App, by GP referral. First conditions: eye conditions, inflammatory bowel disease, iron-deficiency anaemia, prostate, and menopause/menstrual health. Why it matters: Could cut waits by letting specialists see patients nationally, but risks excluding people without digital access. Say: \"NHS Online could shorten waits, but we must keep face-to-face options for people who aren't online.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/digitaltechnology/nhs-online/",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "England waiting list: latest figure",
+   "back": "September 2026 (published 12 Nov 2026): about 7.4 million waiting, 65.8% within 18 weeks, and 116,353 waiting over 52 weeks. Why it matters: Behind each number is a patient whose condition can worsen while waiting. Say: \"The waiting list is about 7.4 million, with about two thirds seen within 18 weeks, so there's still a long way to the 92% standard.\"",
+   "topic": "performance",
+   "source": "NHS England RTT statistics, Sep 2026: https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Sep26-RTT-SPN-publication-PDF-391K-ojyW5x.pdf",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "Was the March 2026 waiting-time target met?",
+   "back": "Yes. The interim milestone of 65% within 18 weeks by March 2026 was met (65.3%, about 7.1 million waiting). Why it matters: Shows progress, but 92% is still far off and the list rose again later in 2026. Say: \"The March 2026 milestone was met at about 65%, a real improvement, but well short of the 92% standard.\"",
+   "topic": "performance",
+   "source": "NHS England RTT statistics, Mar 2026: https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf",
+   "asOf": "2026-05-14",
+   "nation": "england"
+  },
+  {
+   "front": "A&E 4-hour performance, March 2026",
+   "back": "77.1% seen within 4 hours, the best since July 2021, but it missed the 78% target. It was the busiest month on record, with 2.43 million attendances. Why it matters: Demand keeps rising, so improving performance needs flow through the whole hospital, including discharge and social care. Say: \"A&E narrowly missed its 78% target in March 2026, in the busiest month ever, so it's a whole-system problem.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/2026/04/march-was-busiest-month-ever-for-aes-amid-meningitis-outbreak/",
+   "asOf": "2026-04-16",
+   "nation": "england"
+  },
+  {
+   "front": "A&E performance, October 2026",
+   "back": "74.0% seen within 4 hours overall, but only 60.1% in major (Type 1) A&E departments. Why it matters: The headline figure hides much worse performance in major emergency departments, where the sickest patients go. Say: \"Headline A&E figures look better than the major departments, where only about 60% are seen in 4 hours.\"",
+   "topic": "performance",
+   "source": "NHS England statistical commentary, Oct 2026: https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Statistical-commentary-October-2026-DW43tf-1.pdf",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "Corridor care: the scale (NAO, 2026)",
+   "back": "In May 2026 an average of 2,241 patients a day were in A&E corridors and 669 in ward corridors. In 2025-26, 74.9% of A&E attendances were seen within 4 hours. NHS England has published official monthly corridor care statistics since 11 Jun 2026. Why it matters: Corridor care undermines dignity, privacy, infection control and safety. Measuring it officially is the first step to ending it. Say: \"Corridor care is now officially measured, which is important because it harms dignity and safety.\"",
+   "topic": "performance",
+   "source": "National Audit Office: https://www.nao.org.uk/press-releases/nhs-ae-performance-improvements-are-smaller-and-slower-than-hoped-for-watchdog-finds/; NHS England: https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/",
+   "asOf": "2026-09-09",
+   "nation": "england"
+  },
+  {
+   "front": "Cancer: Faster Diagnosis Standard record",
+   "back": "In February 2026 the Faster Diagnosis Standard (diagnosis or all-clear within 28 days) hit a record 80.5%. Why it matters: Early diagnosis improves survival. Speed of diagnosis is one of the clearest levers on cancer outcomes. Say: \"Faster diagnosis hit a record 80% in early 2026, which matters because stage at diagnosis drives survival.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/2026/04/march-was-busiest-month-ever-for-aes-amid-meningitis-outbreak/",
+   "asOf": "2026-04-16",
+   "nation": "england"
+  },
+  {
+   "front": "Martha's Rule",
+   "back": "Lets patients, families and staff call for an urgent review if a patient is deteriorating. Three parts: patients asked daily how they feel, any staff member can call for a review, and families have an escalation route. Phase 1: 143 sites (2024). Required in all inpatient settings by 31 Mar 2027 (NHS Standard Contract), and being extended to A&E, maternity and neonatal units. Why it matters: Named after Martha Mills, who died of sepsis after her family's concerns were not acted on. It's about listening to patients. Say: \"Martha's Rule makes listening to families a safety tool, because families often notice deterioration first.\"",
+   "topic": "nhs",
+   "source": "NHS England: https://www.england.nhs.uk/patient-safety/marthas-rule/",
+   "asOf": "2026-09-30",
+   "nation": "england"
+  },
+  {
+   "front": "2026 Scottish Parliament election result",
+   "back": "Held 7 May 2026. SNP 58 seats (short of the 65 needed for a majority), Labour 17, Reform 17, Greens 15, Conservatives 12, Lib Dems 10. John Swinney was nominated First Minister on 19 May 2026. Why it matters: A minority government needs cross-party support to pass health reforms. Say: \"Scotland has an SNP minority government, so health reforms need cross-party support.\"",
+   "topic": "scotland",
+   "source": "Scottish Parliament: https://www.parliament.scot/msps/elections/2026-election-results; gov.scot: https://www.gov.scot/news/parliament-nominates-john-swinney-as-first-minister/",
+   "asOf": "2026-05-19",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's Programme for Government 2026-31: health board reform",
+   "back": "Plans to replace the 14 territorial health boards with 2 strategic boards (East and West). Why it matters: Could reduce duplication and variation, but risks losing local accountability, especially for rural and island communities. Say: \"Merging 14 boards into two could cut postcode variation, but local voices, especially in rural areas, must not be lost.\"",
+   "topic": "scotland",
+   "source": "gov.scot Programme for Government 2026-31: https://www.gov.scot/publications/programme-government-2026-2031/pages/5/; gov.scot health and care reform overview: https://www.gov.scot/publications/health-and-care-reform-overview/",
+   "asOf": "2026-09-01",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's Programme for Government 2026-31: waiting and GP pledges",
+   "back": "No one waiting over 26 weeks for treatment by end-2031. A 7-day walk-in GP network (a further 5 services opened in the first 100 days). A £530m+ GP deal. Why it matters: Access to primary care is central to keeping people out of hospital. Say: \"Scotland's plan pairs waiting-time pledges with better GP access, because primary care keeps people out of hospital.\"",
+   "topic": "scotland",
+   "source": "gov.scot Programme for Government 2026-31: https://www.gov.scot/publications/programme-government-2026-2031/pages/5/",
+   "asOf": "2026-09-01",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: social care pay pledges (2026)",
+   "back": "£175m so social care workers earn at least the Real Living Wage, plus a move to sectoral pay bargaining in social care. Why it matters: Social care staffing affects delayed discharge, which blocks hospital beds. Say: \"Paying care workers properly is also an NHS policy, because without care staff patients can't leave hospital.\"",
+   "topic": "scotland",
+   "source": "gov.scot Programme for Government 2026-31: https://www.gov.scot/publications/programme-government-2026-2031/pages/5/",
+   "asOf": "2026-09-01",
+   "nation": "scotland"
+  },
+  {
+   "front": "NHS Scotland waiting times (end Oct 2026)",
+   "back": "513,693 ongoing waits for a first outpatient appointment (about 465,000 people), with 62.4% of October's completed waits within 12 weeks. 155,315 ongoing waits for inpatient or day-case treatment (about 150,000 people), with 55.4% treated within 12 weeks. Why it matters: Scotland has a 12-week standard, so these show long waits are a UK-wide problem, not just England's. Say: \"In Scotland only just over half of inpatients are treated within 12 weeks, so long waits are a UK-wide challenge.\"",
+   "topic": "scotland",
+   "source": "Public Health Scotland: https://publichealthscotland.scot/publications/stage-of-treatment-waiting-times/",
+   "asOf": "2026-11-24",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's Service Renewal Framework and Population Health Framework (June 2025)",
+   "back": "A pair of long-term Scottish Government frameworks. The Renewal Framework's five principles: Prevention, People, Community, Population and Digital. MyCare.scot opened to all adults in Scotland on 15 Apr 2026 (web), with the phone app following in June 2026. Why it matters: Scotland's equivalent of England's three shifts, with the same emphasis on prevention and community care. Say: \"Scotland's renewal framework has the same core idea as England's plan: prevention and care closer to home.\"",
+   "topic": "scotland",
+   "source": "gov.scot: https://www.gov.scot/publications/health-social-care-service-renewal-framework/pages/5/; gov.scot: https://www.gov.scot/news/mycare-scot-available-on-app-store/",
+   "asOf": "2026-04-30",
+   "nation": "scotland"
+  },
+  {
+   "front": "What happened to Scotland's National Care Service?",
+   "back": "The plan for a new structural National Care Service was dropped in January 2025. It was replaced by a non-statutory advisory board, and Integration Joint Boards stay in place. Why it matters: Shows how hard structural reform of social care is, and the cost of reorganisation. Say: \"Scotland dropped the National Care Service structure, so the focus has moved to pay and integration rather than new bodies.\"",
+   "topic": "scotland",
+   "source": "gov.scot: https://www.gov.scot/publications/ministerial-statement-future-of-the-national-care-service; gov.scot: https://www.gov.scot/groups/national-care-service-interim-advisory-board/",
+   "asOf": "2026-12-03",
+   "nation": "scotland"
+  },
+  {
+   "front": "Casey Commission on adult social care",
+   "back": "An independent commission chaired by Baroness Casey. Its Phase 1 report is due in 2026 but not yet published, and Phase 2 was originally due by 2028. Initial recommendations (March 2026) on safeguarding, dementia and MND are being taken forward. Why it matters: Critics say a 2028 final report delays long-promised reform. Social care pressures drive delayed discharges. Say: \"Social care reform keeps being delayed. The Casey Commission's final phase was due by 2028, while patients get stuck in hospital now.\"",
+   "topic": "social-care",
+   "source": "gov.uk: https://www.gov.uk/government/publications/letter-to-baroness-casey-progress-on-adult-social-care-reform-recommendations",
+   "asOf": "2026-06-22",
+   "nation": "england"
+  },
+  {
+   "front": "Fair Pay Agreement for care workers (England)",
+   "back": "Process finalised July 2026. An Adult Social Care Negotiating Body is to be set up by end-2026, and the first agreement is backed by £500m in 2028-29. Why it matters: Low pay drives vacancies in care, which delays hospital discharges. Say: \"A fair pay agreement for care workers could help hospital flow, because care staff shortages keep patients in beds.\"",
+   "topic": "social-care",
+   "source": "DHSC social care blog: https://socialcare.blog.gov.uk/2026/07/22/two-big-milestones-for-millions-of-care-workers-in-england/",
+   "asOf": "2026-07-22",
+   "nation": "england"
+  },
+  {
+   "front": "Care worker visa route",
+   "back": "Closed to new overseas applicants on 22 Jul 2025. Workers already in the UK can switch until 22 Jul 2028. Why it matters: The sector relied heavily on overseas recruitment, so it must now recruit and keep more staff from within the UK. Say: \"Closing the care visa means social care must recruit and retain more staff at home, which makes pay reform urgent.\"",
+   "topic": "social-care",
+   "source": "gov.uk: https://www.gov.uk/government/publications/applying-for-health-and-social-care-jobs-in-the-uk-from-abroad/part-1-applying-for-health-and-social-care-jobs-in-the-uk-from-abroad",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "Assisted dying bill (England & Wales): Commons votes in 2024-25",
+   "back": "Kim Leadbeater's Terminally Ill Adults (End of Life) Bill passed second reading 330-275 (29 Nov 2024) and third reading 314-291 (20 Jun 2025), a majority of 23, down from 55. Why it matters: The narrowing majority showed MPs' growing worries about safeguards and palliative care. Say: \"Support narrowed between 2024 and 2025, which shows how contested the safeguards were.\"",
+   "topic": "law",
+   "source": "Institute for Government: https://www.instituteforgovernment.org.uk/explainer/kim-leadbeaters-assisted-dying-bill",
+   "asOf": "2026-06-19",
+   "nation": "england"
+  },
+  {
+   "front": "Assisted dying bill: proposed safeguards",
+   "back": "For terminally ill adults in England & Wales with a prognosis under 6 months. Approval needed from 2 doctors plus a panel (social worker, senior legal figure, psychiatrist). It also required a review of palliative care. Why it matters: The safeguards debate centred on coercion, capacity and unequal palliative care. Say: \"The proposed safeguards were two doctors and a panel. The key concern was whether anyone could be pressured.\"",
+   "topic": "law",
+   "source": "Institute for Government: https://www.instituteforgovernment.org.uk/explainer/kim-leadbeaters-assisted-dying-bill",
+   "asOf": "2026-06-19",
+   "nation": "england"
+  },
+  {
+   "front": "What happened to the assisted dying bill in the Lords?",
+   "back": "Committee stage began 14 Nov 2025 with over 1,200 amendments. It ran out of time and fell at the end of the 2024-26 session (final committee day 24 Apr 2026). It never got Royal Assent. Why it matters: Shows the role of the Lords in scrutinising conscience legislation. Say: \"The 2024 bill fell in the Lords, so assisted dying is still illegal in England and Wales.\"",
+   "topic": "law",
+   "source": "Institute for Government: https://www.instituteforgovernment.org.uk/explainer/kim-leadbeaters-assisted-dying-bill",
+   "asOf": "2026-06-19",
+   "nation": "england"
+  },
+  {
+   "front": "Assisted dying: current status in England & Wales (Dec 2026)",
+   "back": "Still illegal. A new bill was rejected by the Commons at second reading on 11 Sep 2026, by 286 to 270. Why it matters: A big recent change: Parliament has now turned it down. Interviewers want balanced reasoning, not a campaign speech. Say: \"Assisted dying remains illegal. MPs rejected a new bill in September 2026, but the debate about autonomy and protection continues.\"",
+   "topic": "law",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying; Institute for Government: https://www.instituteforgovernment.org.uk/explainer/kim-leadbeaters-assisted-dying-bill; Hansard, 11 Sep 2026: https://hansard.parliament.uk/html/Commons/2026-09-11/CommonsChamber",
+   "asOf": "2026-09-11",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland: assisted dying bill outcome",
+   "back": "Liam McArthur's Assisted Dying for Terminally Ill Adults (Scotland) Bill passed Stage 1 (May 2025) but was rejected at Stage 3 on 17 Mar 2026: 57 for, 69 against. Why it matters: Both UK parliaments have now rejected assisted dying, partly over safeguards and some powers outside Holyrood's control. Say: \"The Scottish Parliament rejected assisted dying in March 2026, so it remains illegal across Great Britain.\"",
+   "topic": "law",
+   "source": "Scottish Parliament bill page: https://www.parliament.scot/bills-and-laws/bills/s6/assisted-dying-for-terminally-ill-adults-scotland-bill; BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying",
+   "asOf": "2026-08-31",
+   "nation": "scotland"
+  },
+  {
+   "front": "BMA and GMC positions on assisted dying",
+   "back": "BMA: neutral since 14 Sep 2021, but wants an opt-in model so only doctors who choose to take part do so. GMC: takes no position on whether the law should change, and supports a doctor's right to refuse to take part. Why it matters: Shows how professional bodies handle conscience issues: protecting both patients' choices and doctors' consciences. Say: \"The BMA is neutral but wants an opt-in, so no doctor would be forced to take part.\"",
+   "topic": "ethics",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying; GMC response to Jersey consultation (Jan 2023): https://www.gmc-uk.org/cdn/documents/gmc-response-to-jersey-government-assisted-dying-consultation---january-2023_pdf-96302766.pdf",
+   "asOf": "2026-08-31"
+  },
+  {
+   "front": "Assisted dying in the Crown Dependencies",
+   "back": "Jersey: Assisted Dying (Jersey) Law 2026 passed 26 Feb 2026, Royal Assent 9 Jul 2026, expected in force late 2027. Isle of Man: the bill passed Tynwald in March 2025 and is awaiting Royal Assent. Why it matters: Jersey will be the first part of the British Isles to allow assisted dying, a practical comparison for any future UK debate. Say: \"Jersey has legalised assisted dying, which will give real evidence on how safeguards work close to home.\"",
+   "topic": "law",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying",
+   "asOf": "2026-08-31"
+  },
+  {
+   "front": "Tobacco and Vapes Act 2026",
+   "back": "Royal Assent 29 Apr 2026. Creates a generational smoking ban: anyone born on or after 1 Jan 2009 can never legally be sold tobacco. Also bans vape and nicotine advertising and sponsorship, and gives powers over vape flavours, packaging and displays. Why it matters: Smoking is the biggest preventable cause of death. Supporters call it the biggest public health law in a generation; critics raise liberty concerns. Say: \"The generational ban means people born from 2009 can never buy tobacco. It is prevention on a huge scale, though some argue it limits adult choice.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law",
+   "asOf": "2026-04-29"
+  },
+  {
+   "front": "When does the generational tobacco sales ban start?",
+   "back": "The sale offence applies from 1 Jan 2027 (UK-wide). Why it matters: From 2027 the age at which tobacco can be bought effectively rises by one year every year. Say: \"From January 2027, nobody born in 2009 or later can legally be sold tobacco.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/guidance/selling-tobacco-herbal-smoking-products-and-cigarette-papers; gov.scot: https://www.gov.scot/policies/smoking/",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "Vape advertising ban: start date",
+   "back": "Advertising and sponsorship of vapes and nicotine products ends UK-wide from 1 Jun 2027. Why it matters: Aims to cut youth vaping while keeping vapes available as a quit aid for adult smokers. Say: \"Vapes help adults quit smoking but shouldn't be marketed to children, so the ad ban tries to strike that balance.\"",
+   "topic": "public-health",
+   "source": "DHSC media blog: https://healthmedia.blog.gov.uk/2026/06/01/ending-the-advertising-and-sponsorship-of-vaping-and-nicotine-products-from-1-june-2027/",
+   "asOf": "2026-06-01"
+  },
+  {
+   "front": "Disposable vapes ban",
+   "back": "Single-use (disposable) vapes were banned in all four UK nations from 1 Jun 2025. Why it matters: Targets youth uptake (cheap, colourful products) and environmental waste. Say: \"Disposable vapes were banned in June 2025 because they were cheap, appealing to children and wasteful.\"",
+   "topic": "public-health",
+   "source": "gov.scot: https://www.gov.scot/news/single-use-vape-ban-comes-into-force/",
+   "asOf": "2025-06-01"
+  },
+  {
+   "front": "Vaping Products Duty",
+   "back": "Started 1 Oct 2026: £2.20 per 10ml of vape liquid, whether or not it contains nicotine. Duty stamps are required, and unstamped stock can be sold until 31 Mar 2027. Why it matters: Raises prices to deter youth vaping, but must keep vaping cheaper than smoking so adults still switch. Say: \"The vaping duty must keep vapes cheaper than cigarettes, or we risk pushing people back to smoking.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect",
+   "asOf": "2026-10-01"
+  },
+  {
+   "front": "Scotland: new nicotine rules (Oct 2026)",
+   "back": "From 29 Oct 2026, all nicotine products are 18+ in Scotland, and free giveaways and heavy discounting are banned. Retailers must register by 29 Apr 2027. The target is a tobacco-free Scotland by 2034 (adult smoking 5% or less). Why it matters: Scotland is using its own powers alongside the UK-wide Act. Say: \"Scotland aims to be tobacco-free by 2034, and its 2026 rules close gaps like nicotine pouches.\"",
+   "topic": "public-health",
+   "source": "gov.scot: https://www.gov.scot/news/sale-of-nicotine-products-to-under-18s-banned/; gov.scot Tobacco and vaping framework: https://www.gov.scot/publications/tobacco-vaping-framework-roadmap-2034/",
+   "asOf": "2026-10-29",
+   "nation": "scotland"
+  },
+  {
+   "front": "Mental Health Act 2025",
+   "back": "Royal Assent 18 Dec 2025 (England & Wales). People can no longer be detained for treatment (section 3) solely because of autism or a learning disability. Detention must offer therapeutic benefit. Patients get statutory care and treatment plans. Prison can no longer be used as a place of safety. Most provisions are not yet in force. Why it matters: Modernises a 1983 law. It aims to tackle racial disparities, since Black people are about 3.5 times more likely to be detained. Say: \"The Mental Health Act 2025 puts patient choice and therapeutic benefit at the centre, and tackles the overuse of detention for Black people and autistic people.\"",
+   "topic": "law",
+   "source": "gov.uk: https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care; legislation.gov.uk: https://www.legislation.gov.uk/ukpga/2025/33",
+   "asOf": "2025-12-18",
+   "nation": "england"
+  },
+  {
+   "front": "Abortion decriminalisation (England & Wales), 2026",
+   "back": "Section 241 of the Crime and Policing Act 2026 (Royal Assent 29 Apr 2026) means women can no longer be prosecuted for ending their own pregnancy. The Abortion Act 1967 is unchanged, and others who help can still be prosecuted. Automatic pardons took effect on 16 Nov 2026. Why it matters: Treats abortion as healthcare, not a criminal matter, for the woman herself. Say: \"Since 2026 a woman can't be prosecuted for ending her own pregnancy in England and Wales, though the Abortion Act framework still applies.\"",
+   "topic": "law",
+   "source": "gov.uk: https://www.gov.uk/government/news/women-pardoned-for-abortion-offences-relating-to-their-own-pregnancy",
+   "asOf": "2026-11-15",
+   "nation": "england"
+  },
+  {
+   "front": "Tirzepatide (Mounjaro) on the NHS in England",
+   "back": "NICE TA1026: recommended for BMI 35 or more with at least one weight-related condition. GP prescribing began 23 Jun 2025, phased over up to 12 years, with about 220,000 people treated in the first 3 years. Why it matters: Effective drugs, but phasing is needed because demand would overwhelm budgets and GP capacity: a clear rationing example. Say: \"Tirzepatide is being rolled out in phases over 12 years, prioritising the people at highest risk first, which is a justice issue.\"",
+   "topic": "public-health",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/interim-commissioning-guidance-nice-ta1026-tirzepatide/",
+   "asOf": "2026-04-02",
+   "nation": "england"
+  },
+  {
+   "front": "Tirzepatide rollout: who is eligible each year?",
+   "back": "Year 1 (2025/26): BMI 40 or more plus at least 4 conditions. Year 2 (2026/27): BMI 35-39.9 plus at least 4. Year 3 (2027-29): BMI 40 or more plus at least 3. Conditions: high blood pressure, high cholesterol (dyslipidaemia), obstructive sleep apnoea, cardiovascular disease, type 2 diabetes. BMI thresholds are about 2.5 lower for some ethnic groups. Why it matters: Shows prioritisation by clinical risk, and adjusts for higher risk at lower BMI in some ethnic groups. Say: \"Eligibility is phased by risk, starting with the sickest patients, and adjusted for ethnicity because risk differs.\"",
+   "topic": "public-health",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/interim-commissioning-guidance-nice-ta1026-tirzepatide/",
+   "asOf": "2026-04-02",
+   "nation": "england"
+  },
+  {
+   "front": "Semaglutide (Wegovy) on the NHS in England",
+   "back": "Prescribed only through specialist weight management services, not by GPs. Why it matters: Limited specialist capacity means many eligible patients can't get it, so access is uneven. Say: \"Wegovy is only available through specialist services, so access depends on where you live.\"",
+   "topic": "public-health",
+   "source": "NHS England: https://www.england.nhs.uk/ourwork/prevention/obesity/medicines-for-obesity/weight-management-injections/",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "£85m obesity pilots (2025)",
+   "back": "Up to £85m (government £50m, Eli Lilly £35m) to test new ways of providing obesity care, such as pharmacy and digital routes. Why it matters: Industry co-funding raises questions about conflicts of interest as well as access. Say: \"Testing pharmacy and digital routes could widen access, but industry partnership needs transparency.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/government/news/new-help-for-patients-battling-obesity-through-pharmacies-and-community-access",
+   "asOf": "2025-08-12",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland: tirzepatide access",
+   "back": "The Scottish Medicines Consortium accepts tirzepatide for weight management in people with BMI 30 or more and at least one weight-related condition (SMC2653, June 2024). Why it matters: In Scotland, the SMC, not NICE, decides on new medicines. Say: \"In Scotland the SMC approves medicines, so access rules differ from England.\"",
+   "topic": "public-health",
+   "source": "Scottish Medicines Consortium: https://scottishmedicines.org.uk/medicines-advice/tirzepatide-mounjaro-obesity-full-smc2653/",
+   "asOf": "2025-08-31",
+   "nation": "scotland"
+  },
+  {
+   "front": "Junk food (HFSS) advertising restrictions",
+   "back": "From 5 Jan 2026, UK-wide: no TV adverts for less healthy food and drink before 9pm, and no paid online adverts at any time. Brand-only advertising is exempt. Why it matters: Targets childhood obesity by changing the environment rather than relying on individual willpower. Say: \"The 9pm junk food ad ban tackles obesity at population level, not just one patient at a time.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/government/news/landmark-junk-food-ad-ban-to-protect-kids-health",
+   "asOf": "2026-01-05"
+  },
+  {
+   "front": "Soft Drinks Industry Levy changes",
+   "back": "From 1 Jan 2028 the sugar threshold falls from 5g to 4.5g per 100ml, and the exemption for milk-based drinks and milk substitutes ends (with a lactose allowance). Why it matters: The original 'sugar tax' (2018) led many manufacturers to cut sugar, a policy success. Say: \"The sugar levy worked by making manufacturers cut sugar, so extending it to milkshakes makes sense.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "Scotland: minimum unit pricing for alcohol",
+   "back": "The minimum unit price rose from 50p to 65p on 30 Sep 2024. Why it matters: Targets the cheapest, strongest alcohol, mostly drunk by the heaviest drinkers, and Scotland has high alcohol-related harm. Say: \"Minimum unit pricing targets cheap, strong alcohol, so it protects the heaviest drinkers most.\"",
+   "topic": "public-health",
+   "source": "gov.scot: https://www.gov.scot/news/minimum-unit-price-rises/",
+   "asOf": "2024-09-30",
+   "nation": "scotland"
+  },
+  {
+   "front": "Glasgow's safer drug consumption facility (The Thistle)",
+   "back": "The UK's first, opened January 2025 as a 3-year pilot. First year: 11,348 visits, 575 registered users and 93 medical emergencies, all managed on site. The Scottish Government reports 171 emergencies and no deaths up to May 2026. It is being evaluated independently to 2029. Why it matters: A harm-reduction approach: keeping people alive and in contact with services, versus concerns about condoning drug use. Say: \"The Thistle shows harm reduction in action. Every emergency managed on site is a potential death prevented.\"",
+   "topic": "public-health",
+   "source": "NHS Greater Glasgow and Clyde: https://www.nhsggc.scot/glasgows-safer-drug-consumption-facility-records-more-than-11000-visits-in-first-year/; gov.scot FOI (Thistle, to May 2026): https://www.gov.scot/publications/foi-202600520624/",
+   "asOf": "2026-05-31",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland drug deaths, 2025",
+   "back": "1,133 drug-use deaths in 2025, up 11% on 2024. Cocaine was implicated in 52% and nitazenes (strong synthetic opioids) in 22%. Scotland's first drug-checking service opened in Glasgow in November 2026. Why it matters: Scotland's rate is among the highest in Europe, and it is strongly linked to deprivation. Say: \"Scotland's drug deaths rose again in 2025, with nitazenes a new threat, so harm reduction and treatment access are urgent.\"",
+   "topic": "public-health",
+   "source": "gov.scot: https://www.gov.scot/news/rise-in-drug-use-deaths/; gov.scot: https://www.gov.scot/news/scotlands-first-drug-checking-service-opens/",
+   "asOf": "2026-09-23",
+   "nation": "scotland"
+  },
+  {
+   "front": "NHS England guidance on AI scribes (ambient voice technology)",
+   "back": "Now on version 3 (Nov 2026). Clinicians must review and approve all outputs. Suppliers must meet DTAC and DCB0129 standards, and deploying organisations need DCB0160 and a data protection impact assessment (DPIA). Patients must be told and can object. Why it matters: AI scribes can free up time for patients, but the doctor stays responsible for the record. Say: \"AI scribes can give clinicians more eye contact with patients, but the doctor must check everything, because they're still accountable.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings",
+   "asOf": "2026-11-18",
+   "nation": "england"
+  },
+  {
+   "front": "MHRA: when is an AI scribe a medical device?",
+   "back": "MHRA (July 2026): scribes used only to transcribe, summarise, draft letters or suggest codes for clinician review are not medical devices. They become devices if they support diagnosis or treatment, or act without clinician review. Why it matters: Regulation scales with risk: the more the AI influences clinical decisions, the stricter the rules. Say: \"If an AI tool starts suggesting diagnoses, it becomes a medical device and needs proper regulation.\"",
+   "topic": "ai",
+   "source": "MHRA (gov.uk): https://www.gov.uk/government/news/mhra-clarifies-regulatory-status-of-ambient-voice-technologies-used-in-the-nhs",
+   "asOf": "2026-07-29"
+  },
+  {
+   "front": "National Commission into the Regulation of AI in Healthcare",
+   "back": "Launched 26 Sep 2025, chaired by Prof Alastair Denniston. Its 44 recommendations (published 10 Sep 2026) were all accepted by the government in Oct 2026, including exploring 'staged authorisation' (supervised early use while evidence is gathered) and stronger MHRA enforcement powers. Why it matters: Tries to balance safe adoption with speed of innovation. Say: \"The AI commission's idea of staged authorisation lets useful tools be used early but under supervision, which balances safety and innovation.\"",
+   "topic": "ai",
+   "source": "gov.uk: https://www.gov.uk/government/news/government-backs-recommendations-of-nhs-doctors-led-ai-commission",
+   "asOf": "2026-10-06"
+  },
+  {
+   "front": "MHRA AI Airlock",
+   "back": "The MHRA's regulatory 'sandbox' for AI medical devices (from 2024). Phase 3 launched 6 Oct 2026 focusing on post-market surveillance, and an 'AI in Mental Health Airlock' call opened Nov 2026. Why it matters: Lets regulators learn about AI risks alongside developers before wide rollout. Say: \"The AI Airlock lets regulators and developers test AI safely before it reaches patients.\"",
+   "topic": "ai",
+   "source": "MHRA (gov.uk): https://www.gov.uk/government/collections/ai-airlock-the-regulatory-sandbox-for-aiamd",
+   "asOf": "2026-11-23"
+  },
+  {
+   "front": "EDITH trial: AI in breast screening",
+   "back": "£11m government-funded (NIHR) trial covering nearly 700,000 women at 30 sites. It tests whether one specialist plus AI can replace the usual two human readers of mammograms. Why it matters: Could ease radiologist shortages, but must prove it is at least as safe as two human readers. Say: \"EDITH is testing AI as a second reader in breast screening, the right way to bring AI in: through a proper trial.\"",
+   "topic": "ai",
+   "source": "gov.uk: https://www.gov.uk/government/news/world-leading-ai-trial-to-tackle-breast-cancer-launched",
+   "asOf": "2025-02-04",
+   "nation": "england"
+  },
+  {
+   "front": "AI skin cancer assessment (DERM)",
+   "back": "NICE's early value assessment conditionally recommends DERM for 3 years while more evidence is gathered. It has the potential to discharge around 30% of urgent skin cancer referrals. A second read is advised for black or brown skin as a precaution, because fewer such cases have been studied. Why it matters: AI trained on mostly lighter skin may perform worse on darker skin: an AI bias and health inequality issue. Say: \"AI can speed up skin cancer pathways, but it must work equally well on all skin tones, or it widens inequality.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/elective-care/best-practice-solutions/ai-based-skin-lesion-analysis-technology/",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "AI in stroke care (Brainomix 360)",
+   "back": "At evaluation sites, thrombectomy rates doubled from 2.3% to 4.6% (versus 1.6% to 2.6% elsewhere), and door-in-door-out time fell by 64 minutes. All stroke centres in England have had AI decision support since summer 2024. Why it matters: In stroke 'time is brain', so faster decisions directly save function. Say: \"AI in stroke imaging has doubled thrombectomy rates at some sites, a clear example of AI supporting, not replacing, clinicians.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/2025/12/life-changing-ai-support-helping-stroke-patients-get-a-second-chance/",
+   "asOf": "2025-12-02",
+   "nation": "england"
+  },
+  {
+   "front": "UK AMR national action plan 2024-2029: key targets",
+   "back": "'Confronting antimicrobial resistance 2024 to 2029' targets include: no increase in specified drug-resistant infections by 2029 (baseline 2019/20), a 5% cut in total human antibiotic use from 2019, and 70% of antibiotic use from the WHO 'Access' group. Why it matters: AMR could make routine surgery and chemotherapy unsafe. It is a One Health issue (humans, animals, environment). Say: \"The UK plan aims to cut antibiotic use by 5% and stop resistant infections rising by 2029.\"",
+   "topic": "amr",
+   "source": "gov.uk: https://www.gov.uk/government/publications/uk-5-year-action-plan-for-antimicrobial-resistance-2024-to-2029/confronting-antimicrobial-resistance-2024-to-2029",
+   "asOf": "2024-05-08"
+  },
+  {
+   "front": "ESPAUR 2025-26: resistant bloodstream infections",
+   "back": "Antibiotic-resistant bacteraemia in England reached 21,129 in 2025, 16.8% above 2019 (18,086), the highest on record. Why it matters: Shows AMR is getting worse, not better, despite stewardship. Say: \"Resistant bloodstream infections hit a record 21,000 in 2025, so AMR is a growing threat now.\"",
+   "topic": "amr",
+   "source": "UKHSA ESPAUR 2025-26 (gov.uk): https://www.gov.uk/government/publications/english-surveillance-programme-for-antimicrobial-utilisation-and-resistance-espaur/espaur-report-2025-to-2026-lay-summary",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "Is the UK meeting its AMR infection target?",
+   "back": "No. The infections named in the national action plan rose 25.7%, from 9,922 (2019/20) to 12,470 (2025/26), so the target of no increase is not being met. Why it matters: Prescribing targets alone aren't enough. Infection prevention matters too. Say: \"We're not meeting the resistant-infection target, so we need infection prevention as well as careful prescribing.\"",
+   "topic": "amr",
+   "source": "UKHSA ESPAUR 2025-26 (gov.uk): https://www.gov.uk/government/publications/english-surveillance-programme-for-antimicrobial-utilisation-and-resistance-espaur/espaur-report-2025-to-2026-lay-summary",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "ESPAUR 2025-26: antibiotic use",
+   "back": "Total antimicrobial use was 10.7% below 2019, beating the 5% reduction target, but hospital prescribing rose 5.4%. Why it matters: Progress in the community is offset by more hospital use, as patients are sicker and more complex. Say: \"Overall antibiotic use is down, but hospital use is up, so stewardship in hospitals is the next challenge.\"",
+   "topic": "amr",
+   "source": "UKHSA ESPAUR 2025-26 (gov.uk): https://www.gov.uk/government/publications/english-surveillance-programme-for-antimicrobial-utilisation-and-resistance-espaur/espaur-report-2025-to-2026-lay-summary",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "Why does AMR matter for patients? (mortality)",
+   "back": "ESPAUR 2025-26: 30-day mortality was 16.0% for resistant bloodstream infections versus 14.4% for susceptible ones. Why it matters: Resistant infections are deadlier. Every inappropriate prescription adds to the problem. Say: \"Patients with resistant infections are more likely to die, so every prescription matters.\"",
+   "topic": "amr",
+   "source": "UKHSA ESPAUR 2025-26 (gov.uk): https://www.gov.uk/government/publications/english-surveillance-programme-for-antimicrobial-utilisation-and-resistance-espaur/espaur-report-2025-to-2026-lay-summary",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "NHS antibiotic 'subscription' model",
+   "back": "NHS England pays drug companies a fixed annual fee (in England, bands up to £20m a year; the other UK nations take part) for new antibiotics, not linked to how much is used. Contracts run 3 years, extendable to a maximum of 15. Why it matters: Fixes the market failure where new antibiotics should be used sparingly, so companies can't profit from volume. Say: \"The subscription model pays for new antibiotics like Netflix: a fixed fee, so there's no incentive to overuse them.\"",
+   "topic": "amr",
+   "source": "NHS England: https://www.england.nhs.uk/medicines-2/antimicrobial-products-subscription-model/",
+   "asOf": "2024-05-08",
+   "nation": null
+  },
+  {
+   "front": "Core20PLUS5 (adults)",
+   "back": "NHS England's approach to health inequalities. Core20: the most deprived 20% of the population. PLUS: locally chosen groups (for example ethnic minorities and inclusion health groups). 5 clinical areas: maternity, severe mental illness health checks, chronic respiratory disease, early cancer diagnosis (75% at stage 1 or 2 by 2028), and hypertension plus lipid management. Why it matters: A practical framework to name when asked how the NHS tackles inequality. Say: \"Core20PLUS5 focuses on the most deprived 20% and five areas such as early cancer diagnosis, so it's targeted, not one-size-fits-all.\"",
+   "topic": "inequalities",
+   "source": "NHS England: https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/core20plus5/",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "Life expectancy gap by deprivation (England, 2022-24)",
+   "back": "Men: 73.2 years in the most deprived areas vs 83.6 in the least (a 10.4-year gap). Women: 78.3 vs 86.4 (an 8.1-year gap). Why it matters: Shows how the social determinants of health shape outcomes. Healthcare alone can't close the gap. Say: \"Men in the most deprived areas of England live about 10 years less, which is why prevention must target deprivation.\"",
+   "topic": "inequalities",
+   "source": "ONS: https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/healthylifeexpectancybynationalareadeprivationenglandandwales/latest",
+   "asOf": "2026-04-15",
+   "nation": "england"
+  },
+  {
+   "front": "Healthy life expectancy gap (England, 2022-24)",
+   "back": "Men: 49.8 years in good health in the most deprived areas vs 69.2 in the least (a 19.4-year gap). Women: 48.2 vs 68.5 (20.3). Healthy life expectancy fell in every decile, generally most in more deprived areas. Why it matters: People in deprived areas get sick about 20 years earlier, so they need care earlier and for longer. Say: \"The healthy life expectancy gap is about 20 years. That's the gap the government's health mission aims to halve.\"",
+   "topic": "inequalities",
+   "source": "ONS: https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/healthylifeexpectancybynationalareadeprivationenglandandwales/latest",
+   "asOf": "2026-04-15",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland: life expectancy and deprivation (2022-24)",
+   "back": "Life expectancy: 77.1 (men) and 81.1 (women). The gap between the most and least deprived 10% is 13.2 years for men and 10.5 for women. Glasgow City is lowest (74.3 and 78.7) and East Renfrewshire highest (81.5 and 84.9). Why it matters: The deprivation gap in Scotland is wider than England's, so inequality is central to Scottish health policy. Say: \"In Scotland the deprivation gap in male life expectancy is over 13 years, so tackling poverty is health policy.\"",
+   "topic": "inequalities",
+   "source": "National Records of Scotland: https://nrscotland.gov.uk/publications/life-expectancy-in-scotland-2022-2024",
+   "asOf": "2025-12-10",
+   "nation": "scotland"
+  },
+  {
+   "front": "NICE cost-effectiveness threshold change (2026)",
+   "back": "In April 2026 NICE's standard threshold rose from £20,000-£30,000 to £25,000-£35,000 per QALY, the first change in about 20 years. It followed the Dec 2025 US-UK medicines agreement, under which UK spending on medicines is set to rise from about 0.3% to 0.6% of GDP. Why it matters: More medicines may be approved, but money spent on drugs is money not spent elsewhere (opportunity cost). Say: \"NICE raised its threshold in 2026, so more new drugs may be approved. The trade-off is opportunity cost for other services.\"",
+   "topic": "nice",
+   "source": "Office of Health Economics on NICE threshold change: https://www.ohe.org/insights/nices-new-cost-effectiveness-threshold-significance-consequences-and-unanswered-questions/",
+   "asOf": "2026-02-25",
+   "nation": "england"
+  },
+  {
+   "front": "What is a QALY? (with current NICE context)",
+   "back": "A quality-adjusted life year: one year in perfect health = 1 QALY. NICE compares cost per QALY gained against its threshold, now £25,000-£35,000 (from April 2026). Why it matters: Lets NICE compare very different treatments fairly, but critics say it can undervalue the elderly and disabled. Say: \"QALYs let us compare value across treatments, but they're a tool, not the whole answer to fairness.\"",
+   "topic": "nice",
+   "source": "Office of Health Economics on NICE threshold change: https://www.ohe.org/insights/nices-new-cost-effectiveness-threshold-significance-consequences-and-unanswered-questions/",
+   "asOf": "2026-02-25",
+   "nation": "england"
+  },
+  {
+   "front": "Chickenpox vaccine: new MMRV jab (from Jan 2026)",
+   "back": "From 1 Jan 2026 the MMRV vaccine (measles, mumps, rubella and varicella/chickenpox) replaced MMR in the UK childhood schedule. In England it is given at 12 and 18 months, with a new 18-month appointment. Why it matters: Until 2026 the UK did not routinely vaccinate against chickenpox, which can cause serious complications. Say: \"Since January 2026 children get MMRV, so chickenpox is now part of the routine schedule.\"",
+   "topic": "vaccines",
+   "source": "UKHSA blog (gov.uk): https://ukhsa.blog.gov.uk/2025/12/30/changes-to-the-childhood-vaccination-schedule-from-january-2026/",
+   "asOf": "2025-12-30"
+  },
+  {
+   "front": "England: MMRV catch-up and other schedule changes",
+   "back": "A one-dose MMRV catch-up for children born 1 Jan 2020 to 31 Aug 2022 runs Nov 2026 to Mar 2028. Since Jul 2025, the second MenB dose moved to 12 weeks and the first PCV dose to 16 weeks. The Hib/MenC dose was dropped and an extra 6-in-1 dose added at 18 months (children born from 1 Jul 2024). Why it matters: Shows how schedules are updated as evidence changes. Say: \"England is offering a chickenpox catch-up dose until March 2028.\"",
+   "topic": "vaccines",
+   "source": "UKHSA blog (gov.uk): https://ukhsa.blog.gov.uk/2025/12/30/changes-to-the-childhood-vaccination-schedule-from-january-2026/",
+   "asOf": "2025-12-30",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland: MMRV timing",
+   "back": "Children born on or after 1 Jan 2025 get MMRV at 12-13 months and 18 months. Older cohorts have different timings (e.g. one dose at 3 years 4 months for those born Sep 2022 to Jun 2024). Catch-up is one dose up to age 6. Why it matters: Vaccination policy is devolved, so details differ from England. Say: \"Scotland brought in MMRV too, but with its own timings and catch-up because public health is devolved.\"",
+   "topic": "vaccines",
+   "source": "Public Health Scotland: https://publichealthscotland.scot/our-blog/2026/january/protection-against-chickenpox-as-part-of-changes-to-childhood-vaccination-schedule/",
+   "asOf": "2026-01-31",
+   "nation": "scotland"
+  },
+  {
+   "front": "RSV vaccine: 2026 expansion (England)",
+   "back": "From 1 Apr 2026 the RSV vaccine was extended to everyone aged 80 and over and to older care-home residents (about 3 million more people). From 1 Sep 2026 it covers ages 65-74 with chronic respiratory disease or immunosuppression. The programme began in Sep 2024 for ages 75-79 and in pregnancy (from 28 weeks). It cuts hospitalisation risk by about 75%. Why it matters: RSV fills hospital beds every winter, so prevention eases winter pressure. Say: \"The RSV vaccine now covers over-80s, which should take pressure off hospitals each winter.\"",
+   "topic": "vaccines",
+   "source": "NHS England: https://www.england.nhs.uk/2026/04/millions-of-older-people-to-get-vaccine-against-serious-lung-infection/; gov.uk: https://www.gov.uk/government/publications/rsv-vaccination-expansion-of-eligibility-to-older-adults-in-certain-clinical-risk-groups/expansion-of-eligibility-to-adults-aged-65-to-74-years-in-certain-clinical-at-risk-groups-letter",
+   "asOf": "2026-07-01",
+   "nation": "england"
+  },
+  {
+   "front": "World-first gonorrhoea vaccine programme",
+   "back": "Started 4 Aug 2025 in England, using the 4CMenB (MenB) vaccine for people at highest risk, such as gay and bisexual men with multiple partners or a recent STI. There were a record 85,000 cases in 2023, and up to 100,000 cases could be averted over 10 years. Why it matters: Gonorrhoea is becoming resistant to antibiotics, so prevention links directly to AMR. Say: \"England's gonorrhoea vaccine is a world first, and it helps fight antibiotic resistance too.\"",
+   "topic": "vaccines",
+   "source": "gov.uk: https://www.gov.uk/government/news/nhs-begins-rollout-of-world-first-gonorrhoea-vaccine-programme",
+   "asOf": "2025-08-04",
+   "nation": "england"
+  },
+  {
+   "front": "Measles in England, 2026",
+   "back": "736 confirmed cases from 1 Jan to 8 Jun 2026 (959 in all of 2025). Two children died in 2026, with London and the West Midlands the main outbreak areas. Why it matters: Falling MMR uptake shows how vaccine hesitancy and access barriers cost lives. Say: \"Measles deaths in 2026 show why vaccine confidence matters. Doctors need to listen to worries, not dismiss them.\"",
+   "topic": "vaccines",
+   "source": "UKHSA (gov.uk): https://www.gov.uk/government/news/latest-measles-figures-published-as-two-deaths-confirmed-in-2026",
+   "asOf": "2026-06-11",
+   "nation": "england"
+  },
+  {
+   "front": "Bowel cancer screening (England)",
+   "back": "Extended to ages 50-74 in 2025. The FIT threshold will drop from 120 to 80 µg Hb/g (phased in by March 2028), finding about 600 more cancers a year. Why it matters: A more sensitive test means more cancers found early, but more colonoscopies are needed. Say: \"Lowering the FIT threshold finds more cancers early, but we need the colonoscopy capacity to match.\"",
+   "topic": "screening",
+   "source": "NHS England: https://www.england.nhs.uk/2026/01/nhs-detect-prevent-thousands-more-bowel-cancers-more-sensitive-screening/",
+   "asOf": "2026-01-26",
+   "nation": "england"
+  },
+  {
+   "front": "Lung cancer screening (England)",
+   "back": "Targeted screening for people aged 55-74 with a smoking history: a risk assessment, then a CT scan every 2 years for those at high risk. It is being rolled out nationally, with full coverage planned by March 2030. Why it matters: Lung cancer is often diagnosed late. Screening shifts diagnosis to earlier, more treatable stages. Say: \"Targeted lung screening finds cancers early in the people most at risk.\"",
+   "topic": "screening",
+   "source": "gov.uk: https://www.gov.uk/government/news/new-lung-cancer-screening-roll-out-to-detect-cancer-sooner",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "Prostate cancer screening: UK NSC decision (2026)",
+   "back": "The UK National Screening Committee (March 2026) recommended targeted screening only: a PSA test every 2 years for men aged 45-61 with a BRCA2 variant and a family history of breast, ovarian, pancreatic or prostate cancer. It advised against screening the whole population, and against screening Black men for now pending the TRANSFORM trial. English ministers agreed to implement it. Why it matters: A classic screening dilemma: overdiagnosis and overtreatment harms vs finding cancers early. Say: \"The committee chose targeted prostate screening because whole-population PSA testing could cause more harm than good through overdiagnosis.\"",
+   "topic": "screening",
+   "source": "UK National Screening Committee blog (gov.uk): https://nationalscreening.blog.gov.uk/2026/05/28/minutes-published-of-uk-nsc-march-2026-meeting/; gov.uk: https://www.gov.uk/government/publications/prostate-cancer-screening-equality-impact-assessment/equality-impact-assessment-introduction-of-a-targeted-prostate-cancer-screening-programme",
+   "asOf": "2026-06-02"
+  },
+  {
+   "front": "One-line summary: biggest NHS stories of 2026",
+   "back": "Resident doctors' strikes ended with a narrow deal (June 2026). UK graduate prioritisation became law (March 2026). The Tobacco and Vapes Act passed (April 2026). MPs rejected assisted dying (September 2026). The Health Bill to abolish NHS England is in the Lords. Why it matters: A quick recap for 'what health news have you followed?'. Say: \"This year the big stories were the end of the resident doctor strikes, the tobacco law, and assisted dying being rejected again.\"",
+   "topic": "nhs",
+   "source": "BMA: https://www.bma.org.uk/bma-media-centre/resident-doctors-in-england-vote-to-accept-pay-and-jobs-offer; gov.uk: https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law; BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying; Nuffield Trust: https://www.nuffieldtrust.org.uk/resource/whats-in-the-new-health-bill",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "One-line summary: biggest health stories in Scotland, 2026",
+   "back": "Resident doctors' deal accepted (Feb 2026, no strike). Holyrood rejected assisted dying (March 2026). An SNP minority government was elected (May 2026). The plan to cut 14 health boards to 2 (Sept 2026). Drug deaths rose to 1,133. Why it matters: Shows you know health is devolved and Scotland's agenda differs. Say: \"In Scotland the big themes are board reform, drug deaths and the assisted dying vote.\"",
+   "topic": "scotland",
+   "source": "BMA: https://www.bma.org.uk/news-and-opinion/resident-doctors-accept-pay-deal; BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying; gov.scot Programme for Government 2026-31: https://www.gov.scot/publications/programme-government-2026-2031/pages/5/; gov.scot: https://www.gov.scot/news/rise-in-drug-use-deaths/; Scottish Parliament bill page: https://www.parliament.scot/bills-and-laws/bills/s6/assisted-dying-for-terminally-ill-adults-scotland-bill; gov.scot health and care reform overview: https://www.gov.scot/publications/health-and-care-reform-overview/",
+   "asOf": "2026-12-03",
+   "nation": "scotland"
+  },
+  {
+   "front": "Why are there too few training posts for doctors?",
+   "back": "Medical school places expanded faster than specialty training posts. In 2026 there were about 4 applicants per post overall. The response: prioritising UK graduates (2026 Act) and up to 4,500 extra posts over 3 years in the resident doctors' deal. Why it matters: The 'bottleneck' is a key reason for doctors leaving or striking. Say: \"Training more doctors only helps if there are training posts for them, which is why the 4,500 extra posts matter.\"",
+   "topic": "workforce",
+   "source": "NHS England: https://www.england.nhs.uk/2026/06/impact-of-medical-training-prioritisation-act-on-specialty-training-recruitment/; DHSC media blog: https://healthmedia.blog.gov.uk/2026/06/17/government-offer-to-resident-doctors-explainer/",
+   "asOf": "2026-08-03",
+   "nation": "england"
+  },
+  {
+   "front": "Is it ethical for doctors to strike? (key facts)",
+   "back": "In 2025-26 strikes, emergency and urgent care continued. NHS England planned to keep services running during each walkout. The Feb 2026 re-ballot was 93% yes on a 52.54% turnout. Why it matters: Balance: duty to current patients vs improving retention for future patients. Say: \"Strikes harm patients in the short term, which is why emergency cover matters, but losing doctors also harms patients.\"",
+   "topic": "ethics",
+   "source": "NHS England, industrial action preparedness: https://www.england.nhs.uk/preparedness-for-potential-industrial-action-in-the-nhs/; BMA: https://www.bma.org.uk/bma-media-centre/resident-doctors-in-england-vote-for-six-months-more-industrial-action",
+   "asOf": "2026-06-13",
+   "nation": "england"
+  },
+  {
+   "front": "Delayed discharge: why social care matters to the NHS",
+   "back": "Closing the care visa (July 2025) and low pay make care staff harder to recruit. England's Fair Pay Agreement (£500m in 2028-29) and Scotland's Real Living Wage pledge (£175m) aim to fix pay. Without care staff, medically fit patients can't leave hospital, which blocks beds and A&E. Why it matters: Links social care to A&E waits and corridor care: a strong systems answer. Say: \"A&E queues often start with social care: if patients can't be discharged, new patients can't be admitted.\"",
+   "topic": "social-care",
+   "source": "DHSC social care blog: https://socialcare.blog.gov.uk/2026/07/22/two-big-milestones-for-millions-of-care-workers-in-england/; gov.scot Programme for Government 2026-31: https://www.gov.scot/publications/programme-government-2026-2031/pages/5/; gov.uk: https://www.gov.uk/government/publications/applying-for-health-and-social-care-jobs-in-the-uk-from-abroad/part-1-applying-for-health-and-social-care-jobs-in-the-uk-from-abroad",
+   "asOf": "2026-09-01"
+  },
+  {
+   "front": "AI bias: a concrete example",
+   "back": "NHS England advises a second read for black or brown skin when DERM (AI skin cancer software) is used, as a precaution, because fewer cases with darker skin have been studied. Why it matters: Shows that AI can widen inequalities if training data isn't diverse. Say: \"AI is only as fair as its data. For skin cancer, that means checking it works on darker skin.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/elective-care/best-practice-solutions/ai-based-skin-lesion-analysis-technology/",
+   "asOf": "2026-12-03",
+   "nation": "england"
+  },
+  {
+   "front": "Accountability when using AI",
+   "back": "NHS England's AI scribe guidance says clinicians must review and approve all AI outputs. The MHRA says its classification guidance 'does not change the law': responsibility stays with the clinician and organisation. Why it matters: The interviewer wants to hear that AI supports, but doesn't replace, professional judgement. Say: \"However good the AI is, the doctor signs off the record, so the doctor stays accountable.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings; MHRA (gov.uk): https://www.gov.uk/government/news/mhra-clarifies-regulatory-status-of-ambient-voice-technologies-used-in-the-nhs",
+   "asOf": "2026-11-18"
+  },
+  {
+   "front": "How does AMR link to everyday medicine?",
+   "back": "UK plan: cut antibiotic use and keep 70% of use from the WHO 'Access' (first-line, lower-resistance-risk) group. Total use is now 10.7% below 2019, but resistant bloodstream infections are at a record high (21,129 in 2025). Why it matters: Every GP consultation about a cough is an AMR decision. Safety-netting and explaining why antibiotics aren't needed matter. Say: \"Not prescribing antibiotics for a virus, and explaining why, is one way every doctor fights AMR.\"",
+   "topic": "amr",
+   "source": "gov.uk: https://www.gov.uk/government/publications/uk-5-year-action-plan-for-antimicrobial-resistance-2024-to-2029/confronting-antimicrobial-resistance-2024-to-2029; UKHSA ESPAUR 2025-26 (gov.uk): https://www.gov.uk/government/publications/english-surveillance-programme-for-antimicrobial-utilisation-and-resistance-espaur/espaur-report-2025-to-2026-lay-summary",
+   "asOf": "2026-11-12"
+  },
+  {
+   "front": "Prevention examples in recent UK policy",
+   "back": "The generational tobacco ban (Act April 2026, sales from Jan 2027), the junk food ad ban (Jan 2026), sugar levy extension (2028), RSV and MMRV vaccine expansions (2026), and targeted lung and bowel screening. Why it matters: Ready-made evidence for the 'sickness to prevention' shift. Say: \"Prevention is happening through law as well as medicine, for example the tobacco ban, the junk food ad ban and new vaccines.\"",
+   "topic": "public-health",
+   "source": "gov.uk: https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law; gov.uk: https://www.gov.uk/government/news/landmark-junk-food-ad-ban-to-protect-kids-health; gov.uk: https://www.gov.uk/government/publications/changes-to-the-soft-drinks-industry-levy/changes-to-the-soft-drinks-industry-levy-policy-paper; NHS England: https://www.england.nhs.uk/2026/04/millions-of-older-people-to-get-vaccine-against-serious-lung-infection/",
+   "asOf": "2026-12-03"
+  },
+  {
+   "front": "Healthwatch abolition: the patient-voice argument",
+   "back": "The Health Bill 2026 abolishes Healthwatch England and local Healthwatch. Why it matters: Healthwatch gathered patient feedback independently. Critics worry the patient voice will weaken, while the government says it is simplifying the system. Say: \"If Healthwatch goes, the NHS needs another strong, independent way to hear patients, like Martha's Rule does on wards.\"",
+   "topic": "nhs",
+   "source": "Nuffield Trust: https://www.nuffieldtrust.org.uk/resource/whats-in-the-new-health-bill",
+   "asOf": "2026-05-18",
+   "nation": "england"
+  },
+  {
+   "front": "Why did the 2024 assisted dying bill fail in the Lords?",
+   "back": "Over 1,200 amendments were tabled at committee stage, and it ran out of parliamentary time at the end of the session (April 2026). Why it matters: Shows how the Lords scrutinises private members' bills, which have limited time. Say: \"It wasn't voted down in the Lords. It ran out of time after very detailed scrutiny of the safeguards.\"",
+   "topic": "law",
+   "source": "Institute for Government: https://www.instituteforgovernment.org.uk/explainer/kim-leadbeaters-assisted-dying-bill",
+   "asOf": "2026-06-19",
+   "nation": "england"
+  },
+  {
+   "front": "Mental Health Act 2025: autism and learning disability",
+   "back": "People can no longer be detained for treatment (section 3) or put on a community treatment order solely because of autism or a learning disability, unless they also have a co-occurring psychiatric disorder. Why it matters: Responds to concerns that autistic people and people with learning disabilities were kept in hospitals too long. Say: \"The new Act stops detaining people just for being autistic or having a learning disability, which respects their rights.\"",
+   "topic": "law",
+   "source": "gov.uk: https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care",
+   "asOf": "2025-12-18",
+   "nation": "england"
+  },
+  {
+   "front": "Mental Health Act 2025: racial disparities",
+   "back": "Black people are about 3.5 times more likely to be detained under the Mental Health Act. The 2025 Act includes measures to tackle this. Why it matters: A clear example of structural inequality inside healthcare itself. Say: \"Black people are much more likely to be detained, so reform has to tackle bias in the system as well as individual decisions.\"",
+   "topic": "inequalities",
+   "source": "gov.uk: https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care",
+   "asOf": "2025-12-18",
+   "nation": "england"
+  },
+  {
+   "front": "Smoking: Scotland's 2034 target",
+   "back": "Scotland aims to be tobacco-free (adult smoking 5% or less) by 2034. Why it matters: Scotland combines the UK-wide generational ban with its own measures, such as an 18+ age limit on all nicotine products from Oct 2026. Say: \"Scotland's 2034 goal shows prevention needs long-term, cross-party commitment.\"",
+   "topic": "public-health",
+   "source": "gov.scot: https://www.gov.scot/news/sale-of-nicotine-products-to-under-18s-banned/; gov.scot Tobacco and vaping framework: https://www.gov.scot/publications/tobacco-vaping-framework-roadmap-2034/",
+   "asOf": "2026-10-29",
+   "nation": "scotland"
+  },
+  {
+   "front": "Resident doctors: what does 'pay restoration' mean?",
+   "back": "The BMA argues resident doctors' real-terms pay fell after 2008 and wants it restored. Recent awards: 5.4% average (2025/26), and the 2026 deal (accepted June 2026) with 6.2% for FY1 basic pay and 3.5% DDRB for 2026/27. Why it matters: Understanding the BMA's argument lets you give both sides fairly. Say: \"The BMA's case is about real-terms pay since 2008. The government's case is about affordability and other priorities.\"",
+   "topic": "workforce",
+   "source": "gov.uk: https://www.gov.uk/government/publications/nhs-pay-awards-2025-to-2026-resident-doctors/resident-doctors-pay-award-2025-to-2026-investing-in-our-medical-workforce; DHSC media blog: https://healthmedia.blog.gov.uk/2026/06/17/government-offer-to-resident-doctors-explainer/; DHSC media blog: https://healthmedia.blog.gov.uk/2026/03/26/nhs-pay-awards-for-2026-and-resident-doctor-strikes-everything-you-need-to-know",
+   "asOf": "2026-06-17",
+   "nation": "england"
+  },
+  {
+   "front": "Physician assistants: the case for the role",
+   "back": "PAs and AAs are GMC-regulated (since Dec 2024) and bound by Good Medical Practice. The Leng review (July 2025) kept the roles but recommended renaming them and clarifying scope rather than scrapping them. Why it matters: To give both sides: supporters say they add capacity and continuity to teams. Say: \"Used properly, with supervision and a clear scope, physician assistants can support teams, so the key is clear roles.\"",
+   "topic": "workforce",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/nhs-delivery-and-workforce/workforce/physician-assistants-and-physician-assistants-anaesthesia",
+   "asOf": "2026-10-09"
+  },
+  {
+   "front": "UK graduate prioritisation: the case against",
+   "back": "Non-prioritised acceptances to specialty training fell from 2,168 (2025) to 163 (2026). International medical graduates already working in the NHS were hit hardest. Why it matters: Fairness and NHS reliance on international doctors: important for the 'both sides' part. Say: \"Prioritisation is good for UK graduates, but the NHS relies on international doctors, and their careers matter too.\"",
+   "topic": "workforce",
+   "source": "NHS England: https://www.england.nhs.uk/2026/06/impact-of-medical-training-prioritisation-act-on-specialty-training-recruitment/",
+   "asOf": "2026-08-03"
+  },
+  {
+   "front": "10 Year Health Plan: neighbourhood health",
+   "back": "The 'hospital to community' shift means moving care out of hospitals into neighbourhood and community settings, alongside the online hospital (NHS Online) and digital tools. Why it matters: Matches what patients often prefer and reduces hospital pressure, if community staff exist. Say: \"Care closer to home is better for many patients, especially those with long-term conditions, but it needs community staff.\"",
+   "topic": "nhs",
+   "source": "gov.uk: https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future",
+   "asOf": "2025-07-03",
+   "nation": "england"
+  },
+  {
+   "front": "Targets vs clinical judgement",
+   "back": "England's targets for 2026/27-2028/29 include 92% within 18 weeks and 85% A&E 4-hour by 2028/29. March 2026: the 65% waiting milestone was met, but A&E (77.1%) missed 78%. Why it matters: Useful in debates about whether targets help or distort care. Say: \"Targets drive improvement, but clinicians should still treat the sickest first.\"",
+   "topic": "performance",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29/; NHS England RTT statistics, Mar 2026: https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/Mar26-RTT-statistical-press-notice-PDF-545K-Dc1i9U.pdf; NHS England: https://www.england.nhs.uk/2026/04/march-was-busiest-month-ever-for-aes-amid-meningitis-outbreak/",
+   "asOf": "2026-05-14",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland vs England: who approves medicines?",
+   "back": "England: NICE (threshold now £25,000-£35,000 per QALY). Scotland: the Scottish Medicines Consortium (SMC). For example, SMC accepted tirzepatide for weight management with restrictions (BMI 30 or more plus a weight-related condition). Why it matters: Shows devolution in practice: access to a drug can differ across the border. Say: \"Access to new drugs can differ between Scotland and England because different bodies decide.\"",
+   "topic": "nice",
+   "source": "Scottish Medicines Consortium: https://scottishmedicines.org.uk/medicines-advice/tirzepatide-mounjaro-obesity-full-smc2653/; Office of Health Economics on NICE threshold change: https://www.ohe.org/insights/nices-new-cost-effectiveness-threshold-significance-consequences-and-unanswered-questions/",
+   "asOf": "2026-02-25"
+  },
+  {
+   "front": "Harm reduction: arguments for and against",
+   "back": "Glasgow's Thistle: 93 emergencies managed on site in year one, with no deaths reported to May 2026. Evaluation runs to 2029. Why it matters: For: keeps people alive and in contact with services. Against: worries about condoning drug use and local community impact. Say: \"Harm reduction keeps people alive long enough to get treatment, but evaluation will show the wider community impact.\"",
+   "topic": "ethics",
+   "source": "NHS Greater Glasgow and Clyde: https://www.nhsggc.scot/glasgows-safer-drug-consumption-facility-records-more-than-11000-visits-in-first-year/; gov.scot FOI (Thistle, to May 2026): https://www.gov.scot/publications/foi-202600520624/",
+   "asOf": "2026-05-31",
+   "nation": "scotland"
+  },
+  {
+   "front": "Assisted dying: arguments both ways (for the station)",
+   "back": "For: autonomy, relief of suffering, and the experience of jurisdictions with safeguards (Jersey legalised it in 2026). Against: risk of coercion of vulnerable people, unequal palliative care, and effects on the doctor-patient relationship. Both GB parliaments rejected bills in 2026. Why it matters: Interviewers want balance and respect for both views, not a personal crusade. Say: \"There are strong arguments both ways. Whatever the law says, good palliative care for everyone has to come first.\"",
+   "topic": "ethics",
+   "source": "BMA: https://www.bma.org.uk/advice-and-support/ethics/end-of-life/physician-assisted-dying; Institute for Government: https://www.instituteforgovernment.org.uk/explainer/kim-leadbeaters-assisted-dying-bill",
+   "asOf": "2026-09-11"
+  },
+  {
+   "front": "GLP-1 drugs: ethical issues",
+   "back": "Tirzepatide's NHS rollout is phased over up to 12 years (about 220,000 people in the first 3 years). Private use is widespread. Access is prioritised by BMI and number of weight-related conditions. Why it matters: Justice (who gets it first), opportunity cost, and whether medicines distract from prevention. Say: \"GLP-1s are a big advance, but we need fair access and prevention, so the drugs aren't only for people who can pay privately.\"",
+   "topic": "ethics",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/interim-commissioning-guidance-nice-ta1026-tirzepatide/",
+   "asOf": "2026-04-02",
+   "nation": "england"
+  },
+  {
+   "front": "Vaping: the public health dilemma",
+   "back": "Disposable vapes banned (June 2025). Vaping duty from Oct 2026. Vape advertising ban from June 2027. Vapes remain available as a quit aid for adult smokers. Why it matters: Balancing harm reduction for smokers vs preventing youth uptake. Say: \"Vapes are less harmful than smoking for adults trying to quit, but children shouldn't start, so regulation has to do both.\"",
+   "topic": "public-health",
+   "source": "gov.scot: https://www.gov.scot/news/single-use-vape-ban-comes-into-force/; gov.uk: https://www.gov.uk/government/news/new-vaping-products-duty-comes-into-effect; DHSC media blog: https://healthmedia.blog.gov.uk/2026/06/01/ending-the-advertising-and-sponsorship-of-vaping-and-nicotine-products-from-1-june-2027/",
+   "asOf": "2026-10-01"
+  },
+  {
+   "front": "Screening ethics: the prostate example",
+   "back": "In 2026 the UK NSC rejected whole-population PSA screening but approved targeted screening for BRCA2 carriers aged 45-61 with a relevant family history. Why it matters: Screening isn't automatically good: false positives, overdiagnosis and overtreatment are real harms. Say: \"Screening has to do more good than harm, which is why the committee chose targeted prostate screening.\"",
+   "topic": "screening",
+   "source": "UK National Screening Committee blog (gov.uk): https://nationalscreening.blog.gov.uk/2026/05/28/minutes-published-of-uk-nsc-march-2026-meeting/",
+   "asOf": "2026-05-28"
+  },
+  {
+   "front": "Measles and vaccine hesitancy: what can a doctor do?",
+   "back": "England had 736 measles cases from January to early June 2026 and two child deaths. MMRV replaced MMR in January 2026. Why it matters: Communication: listen to concerns, give clear evidence, and make vaccination easy to access. Say: \"I'd listen to a hesitant parent's worries first. People trust doctors who listen.\"",
+   "topic": "vaccines",
+   "source": "UKHSA (gov.uk): https://www.gov.uk/government/news/latest-measles-figures-published-as-two-deaths-confirmed-in-2026; UKHSA blog (gov.uk): https://ukhsa.blog.gov.uk/2025/12/30/changes-to-the-childhood-vaccination-schedule-from-january-2026/",
+   "asOf": "2026-06-11",
+   "nation": "england"
+  },
+  {
+   "front": "Corridor care: an ethics angle",
+   "back": "In May 2026 an average of 2,241 patients a day were cared for in A&E corridors. Official monthly statistics began in June 2026. Why it matters: Dignity, privacy and confidentiality are hard to keep in corridors, and that is an ethical issue, not just an operational one. Say: \"Corridor care makes it hard to protect dignity and confidentiality, so it's an ethical issue as well as a capacity one.\"",
+   "topic": "ethics",
+   "source": "National Audit Office: https://www.nao.org.uk/press-releases/nhs-ae-performance-improvements-are-smaller-and-slower-than-hoped-for-watchdog-finds/; NHS England: https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/",
+   "asOf": "2026-09-09",
+   "nation": "england"
+  },
+  {
+   "front": "Single patient record: confidentiality angle",
+   "back": "The Health Bill gives the Single Patient Record a legal basis. It's intended for clinicians in some specialties from mid-2027, with an ambition for patients to see it from 2028. Why it matters: Joining up records improves safety, but patients must trust how data is used and shared. Say: \"A shared record helps safety, but confidentiality and trust are what make patients share information honestly.\"",
+   "topic": "confidentiality",
+   "source": "gov.uk: https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet",
+   "asOf": "2026-11-12",
+   "nation": "england"
+  },
+  {
+   "front": "Health inequality: one statistic to remember",
+   "back": "England 2022-24: women in the most deprived areas have about 20 fewer years in good health than women in the least deprived areas (48.2 vs 68.5). Why it matters: One memorable number makes an inequalities answer concrete. Say: \"Women in the most deprived areas get about 20 fewer healthy years. That's the scale of health inequality.\"",
+   "topic": "inequalities",
+   "source": "ONS: https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/healthylifeexpectancybynationalareadeprivationenglandandwales/latest",
+   "asOf": "2026-04-15",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland: Glasgow vs East Renfrewshire",
+   "back": "Male life expectancy: 74.3 in Glasgow City vs 81.5 in East Renfrewshire (2022-24), about 7 years apart in neighbouring areas. Why it matters: A vivid local example of the 'Glasgow effect' and deprivation. Say: \"In neighbouring areas of greater Glasgow, male life expectancy differs by about 7 years, which shows how much deprivation matters.\"",
+   "topic": "inequalities",
+   "source": "National Records of Scotland: https://nrscotland.gov.uk/publications/life-expectancy-in-scotland-2022-2024",
+   "asOf": "2025-12-10",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: 12-week treatment time standard",
+   "back": "End Oct 2026: 55.4% of inpatients and day-case patients were treated within 12 weeks. The new pledge is that no one waits over 26 weeks by end-2031. Why it matters: Shows the gap between legal standards and reality. Say: \"Scotland has a 12-week standard, but only about half of patients are treated in time, so the 2031 pledge matters.\"",
+   "topic": "scotland",
+   "source": "Public Health Scotland: https://publichealthscotland.scot/publications/stage-of-treatment-waiting-times/; gov.scot Programme for Government 2026-31: https://www.gov.scot/publications/programme-government-2026-2031/pages/5/",
+   "asOf": "2026-11-24",
+   "nation": "scotland"
+  },
+  {
+   "front": "AI scribes: why patients must be told",
+   "back": "NHS England guidance: patients are informed before an AI scribe is used and can object. Organisations must carry out a data protection impact assessment. Why it matters: Consent, transparency and data protection apply to AI just as to any part of care. Say: \"Patients should know when AI is listening and be able to say no. That's respecting autonomy.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings",
+   "asOf": "2026-11-18",
+   "nation": "england"
+  },
+  {
+   "front": "Staged authorisation for AI (what it means)",
+   "back": "Proposed by the National Commission into the Regulation of AI in Healthcare, accepted Oct 2026: AI tools can be used early under supervision while evidence is gathered, before full authorisation. Why it matters: Like conditional approval for medicines: faster access, with safeguards. Say: \"Staged authorisation lets us learn from real-world use safely, rather than waiting years or rushing.\"",
+   "topic": "ai",
+   "source": "gov.uk: https://www.gov.uk/government/news/government-backs-recommendations-of-nhs-doctors-led-ai-commission",
+   "asOf": "2026-10-06"
+  },
+  {
+   "front": "Gonorrhoea vaccine and AMR",
+   "back": "The world-first 4CMenB gonorrhoea programme started in England in August 2025. Gonorrhoea is increasingly resistant to antibiotics. Why it matters: Vaccines prevent infections, which means fewer antibiotics and less resistance. Say: \"Vaccines are part of the AMR fight, because every infection prevented is a course of antibiotics avoided.\"",
+   "topic": "amr",
+   "source": "gov.uk: https://www.gov.uk/government/news/nhs-begins-rollout-of-world-first-gonorrhoea-vaccine-programme",
+   "asOf": "2025-08-04",
+   "nation": "england"
+  },
+  {
+   "front": "NHS England abolition: uncertainty after the leadership change",
+   "back": "After the July 2026 change of Prime Minister and Health Secretary, commentators (Institute for Government, Sept 2026) said the timing and scale of the NHS England merger were open questions. The Health Bill continues in the Lords. Why it matters: Shows policy can shift. Don't overclaim certainty in an interview. Say: \"The plan is to abolish NHS England, but its timing is less certain since the change of leadership.\"",
+   "topic": "nhs",
+   "source": "Institute for Government: https://www.instituteforgovernment.org.uk/comment/yvette-cooper-andy-burnham-nhs-england; Nuffield Trust: https://www.nuffieldtrust.org.uk/resource/whats-in-the-new-health-bill",
+   "asOf": "2026-10-22",
+   "nation": "england"
+  },
+  {
+   "front": "What is 'ambient voice technology'?",
+   "back": "AI that listens to a consultation and drafts notes or letters for the clinician to check. NHS England guidance (v3, Nov 2026) covers safety standards, data protection and patient information. Why it matters: One of the most visible AI uses in the NHS now. Say: \"Ambient voice technology drafts notes from the conversation, so the doctor can focus on the patient.\"",
+   "topic": "ai",
+   "source": "NHS England: https://www.england.nhs.uk/long-read/guidance-on-the-use-of-ai-enabled-ambient-scribing-products-in-health-and-care-settings",
+   "asOf": "2026-11-18",
+   "nation": "england"
+  }
+ ],
+ "stations": [
+  {
+   "id": "cur-01",
+   "type": "nhs",
+   "title": "Should doctors strike?",
+   "prompt": "Resident doctors in England went on strike several times in 2025-26. Is it ever right for doctors to strike?",
+   "followups": [
+    "What would you do if your consultant asked you to cover a striking colleague?",
+    "How do you balance your duty to patients today against patients in the future?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: four rounds of strikes July 2025-April 2026; deal accepted 52.9% in June 2026",
+    "For: poor pay and conditions drive doctors away, which harms future patients",
+    "Against: postponed care harms patients now and may damage trust",
+    "Safeguards: emergency cover; GMC says patient safety comes first",
+    "Your balanced view"
+   ],
+   "medicineLink": "Doctors have a duty to patients today and a stake in a sustainable workforce for tomorrow's patients.",
+   "modelAnswer": "Resident doctors in England struck four times between July 2025 and April 2026, until a deal was narrowly accepted in June 2026. The case for striking is that if pay and training conditions push doctors to leave, future patients suffer, and the 2026 survey found about 60% of resident doctors at risk of burnout. The case against is that every strike postpones care for people already waiting, and it can affect public trust. On balance I think it can be justified as a last resort, provided emergency care is protected and there's been a genuine attempt to negotiate. The fact that Scotland settled without strikes shows that early negotiation is better for everyone. For patients, the aim has to be a workforce that stays.",
+   "storyIds": [
+    "waiting-results"
+   ],
+   "nation": "england"
+  },
+  {
+   "id": "cur-02",
+   "type": "nhs",
+   "title": "UK graduate prioritisation",
+   "prompt": "Since 2026, UK graduates get priority for training posts. Is that fair?",
+   "followups": [
+    "What does the NHS owe international doctors?",
+    "What else could fix the training bottleneck?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: Medical Training (Prioritisation) Act 2026; prioritised doctors filled 98% of specialty posts (72% in 2025)",
+    "For: the UK invests in training its graduates, and they were being left without posts",
+    "Against: international doctors keep the NHS running; non-prioritised acceptances fell from 2,168 to 163",
+    "Real fix: more posts (up to 4,500 over 3 years)",
+    "Your view"
+   ],
+   "medicineLink": "Your own career pathway and fairness to colleagues you'll work with.",
+   "modelAnswer": "The Medical Training (Prioritisation) Act became law in March 2026, and in 2026 prioritised doctors took 98% of specialty posts, up from 72%. The argument for is that the UK spends a lot training doctors, and it makes little sense to have them unable to progress, or to leave. The argument against is that the NHS relies heavily on international doctors, and non-prioritised acceptances fell from over 2,000 to 163, which is a big shock for people already working here. On balance I think prioritisation is reasonable short term, but the real fix is more training posts, which is why the 4,500 extra posts in the 2026 deal matter. For patients, what counts is enough well-trained, motivated doctors, wherever they're from.",
+   "storyIds": []
+  },
+  {
+   "id": "cur-03",
+   "type": "nhs",
+   "title": "Physician assistants",
+   "prompt": "What's your view on physician associates, now being renamed physician assistants?",
+   "followups": [
+    "How would you explain the difference to a patient?",
+    "Should a PA see undiagnosed patients?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: GMC regulation since Dec 2024; Leng review July 2025 (18 recommendations, rename)",
+    "For: extra capacity and continuity in teams",
+    "Against: role confusion; safety concerns with undifferentiated patients (BMA)",
+    "Key: clear titles, supervision and scope",
+    "Your view"
+   ],
+   "medicineLink": "Working in multidisciplinary teams and being honest with patients about who is treating them.",
+   "modelAnswer": "Physician associates have been regulated by the GMC since December 2024, and the Leng review in July 2025 recommended renaming them physician assistants and clarifying what they do. Supporters say they add capacity and continuity, especially in busy teams. The BMA's concern is patient safety and confusion: patients may think they've seen a doctor, and in October 2026 it opposed draft protocols that would let PAs see undiagnosed patients. I think the role can be valuable if titles are clear, supervision is real and the scope is defined, so diagnosing undiagnosed patients stays with doctors. For patients, the key thing is knowing who they're seeing and being sure that person is working within their competence.",
+   "storyIds": []
+  },
+  {
+   "id": "cur-04",
+   "type": "nhs",
+   "title": "Abolishing NHS England",
+   "prompt": "The government plans to abolish NHS England. Good idea?",
+   "followups": [
+    "What could go wrong in a reorganisation?",
+    "Who would you want to hold accountable for NHS performance?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: Health Bill (May 2026) in the Lords; about 18,000 roles; £1bn-£1.3bn redundancy costs",
+    "For: less duplication, clearer ministerial accountability",
+    "Against: disruption, cost, loss of Healthwatch and independent patient voice",
+    "Uncertain timing after the 2026 leadership change",
+    "Your view"
+   ],
+   "medicineLink": "The structures around doctors shape the care they can give.",
+   "modelAnswer": "The Health Bill, introduced in May 2026, would abolish NHS England and merge it into the Department of Health, with about 18,000 roles going and redundancy costs of over £1 billion. It's now at committee stage in the Lords. Supporters say two big bodies doing overlapping jobs wastes money and blurs accountability. Critics point out that reorganisations distract staff for years, and the bill also abolishes Healthwatch, which weakens the independent patient voice. On balance I can see the logic of simplifying, but the test is whether the savings reach the front line and whether patients still have a strong voice. Since the change of leadership in 2026 the timing is also less certain, so I'd watch how it actually lands.",
+   "storyIds": [],
+   "nation": "england"
+  },
+  {
+   "id": "cur-05",
+   "type": "nhs",
+   "title": "Waiting lists and targets",
+   "prompt": "The waiting list in England is around 7.4 million. Are targets the answer?",
+   "followups": [
+    "What's the risk of chasing targets?",
+    "Do league tables help?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: Sept 2026, 7.4m waiting, 65.8% within 18 weeks; March 2026 65% milestone met; goal 92% by 2029",
+    "For: targets focus effort; transparency (league tables)",
+    "Against: gaming; treating the clock not the need; penalising deprived areas",
+    "Causes: demand, staffing, social care/discharge",
+    "Your view + patient impact"
+   ],
+   "medicineLink": "Patients deteriorate while waiting, so clinicians must prioritise by need.",
+   "modelAnswer": "The latest figures, for September 2026, show about 7.4 million waiting, with 65.8% seen within 18 weeks. The March 2026 milestone of 65% was met, but the constitutional standard is 92%, now targeted for 2029. Targets help because they focus money and attention, and league tables make performance visible. The risk is that people chase the clock rather than clinical need, and league tables can penalise hospitals in deprived areas with higher demand. On balance I think targets are useful as long as clinical priority comes first. On placement I saw how hard waiting was for a patient in pain, so the number matters, but so does how we prioritise within it.",
+   "storyIds": [
+    "waiting-results"
+   ],
+   "nation": "england"
+  },
+  {
+   "id": "cur-06",
+   "type": "nhs",
+   "title": "Assisted dying",
+   "prompt": "Should assisted dying be legal?",
+   "followups": [
+    "What safeguards would you want?",
+    "How would you feel if a patient asked you about it?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: England & Wales bill fell in the Lords (April 2026), and a new bill was rejected 286-270 (Sept 2026); Scotland rejected 69-57 (March 2026)",
+    "For: autonomy, relief of suffering, Jersey's 2026 law",
+    "Against: coercion, vulnerable groups, unequal palliative care",
+    "Professional bodies: BMA neutral with opt-in; GMC no position",
+    "Balanced view; palliative care first"
+   ],
+   "medicineLink": "Doctors must respect both patient autonomy and protection of the vulnerable, within the law.",
+   "modelAnswer": "Assisted dying is still illegal across Great Britain. The 2024 bill for England and Wales fell in the Lords in April 2026, a new bill was rejected by MPs in September 2026, and the Scottish Parliament rejected its bill in March 2026. The case for is autonomy: a terminally ill person deciding how their life ends, with strict safeguards like two doctors and a panel. The case against is the risk that vulnerable people feel pressure, and that access to good palliative care is still unequal. The BMA is neutral but wants an opt-in, so no doctor would be forced to take part. Personally I understand both sides. Whatever the law, I think excellent palliative care for everyone has to come first, and as a doctor I'd follow the law and listen without judgement if a patient raised it.",
+   "storyIds": []
+  },
+  {
+   "id": "cur-07",
+   "type": "nhs",
+   "title": "AI in healthcare",
+   "prompt": "Should AI be used in clinical care, for example AI scribes?",
+   "followups": [
+    "Who is responsible if the AI makes a mistake?",
+    "How would you explain an AI scribe to a patient?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: NHS England AI scribe guidance v3 (Nov 2026); clinician reviews all output; AI in stroke doubled thrombectomy at some sites",
+    "For: time back for patients, faster diagnosis",
+    "Against: errors, bias (e.g. darker skin), data privacy",
+    "Regulation: MHRA, AI Airlock, staged authorisation (Oct 2026)",
+    "Your view: supports, doesn't replace, the doctor"
+   ],
+   "medicineLink": "Future doctors will use AI daily, and accountability stays with the clinician.",
+   "modelAnswer": "AI is already in the NHS: every stroke centre uses AI decision support, and at evaluation sites thrombectomy rates doubled. AI scribes are spreading, with NHS England guidance saying clinicians must check everything and patients can object. The benefit is time: less typing means more eye contact and faster decisions. The risks are errors, bias, for example AI skin tools needing a second read on darker skin, and data privacy. The government accepted the AI commission's 44 recommendations in October 2026, including staged authorisation. I'm positive about AI as long as it supports clinical judgement rather than replacing it. I co-founded my school's AI society because I'm curious about using technology ethically in medicine, and for me that means the doctor stays accountable.",
+   "storyIds": [
+    "ai-society"
+   ]
+  },
+  {
+   "id": "cur-08",
+   "type": "nhs",
+   "title": "GLP-1 weight-loss drugs",
+   "prompt": "Should the NHS give weight-loss injections like Mounjaro to everyone who's eligible?",
+   "followups": [
+    "Who should get it first?",
+    "Does this let us off the hook on prevention?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: tirzepatide NICE TA1026; GP rollout from June 2025, phased over 12 years, about 220,000 people in the first 3 years",
+    "For: effective; obesity drives diabetes, heart disease, cancer",
+    "Against: cost and opportunity cost; GP capacity; long-term use",
+    "Justice: prioritise highest risk; private-access inequality",
+    "Prevention alongside: junk food ad ban, sugar levy"
+   ],
+   "medicineLink": "Resource allocation and justice, and treating the causes as well as the symptoms.",
+   "modelAnswer": "Tirzepatide was approved by NICE, and GPs started prescribing it in June 2025, but the rollout is phased over up to 12 years, with about 220,000 people treated in the first three. That's because far more people could be eligible, and giving it to everyone at once would overwhelm budgets and GP capacity. The case for wider access is that obesity drives diabetes, heart disease and cancer, and these drugs work. The case for caution is cost, opportunity cost and the fact that many people regain weight when they stop. I think prioritising the highest-risk patients first is fair, and it has to go alongside prevention like the junk food ad ban. Otherwise there's a risk that only people who can pay privately benefit.",
+   "storyIds": [],
+   "nation": "england"
+  },
+  {
+   "id": "cur-09",
+   "type": "nhs",
+   "title": "The generational smoking ban",
+   "prompt": "The UK has banned tobacco sales to anyone born from 2009. Is that right?",
+   "followups": [
+    "Isn't this the nanny state?",
+    "Should vapes be treated the same way?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: Tobacco and Vapes Act 2026 (Royal Assent 29 April 2026); sales offence from 1 Jan 2027; vape ad ban June 2027",
+    "For: smoking is the biggest preventable cause of death; addiction undermines free choice",
+    "Against: liberty; black market; enforcement",
+    "Vaping: quit aid for adults vs youth uptake",
+    "Your view"
+   ],
+   "medicineLink": "Prevention, the 'sickness to prevention' shift, and public health ethics.",
+   "modelAnswer": "The Tobacco and Vapes Act became law in April 2026, and from January 2027 anyone born on or after 1 January 2009 can never legally be sold tobacco. The case for is huge: smoking is the leading preventable cause of death, and most smokers start as teenagers, when addiction undermines real choice. The case against is personal liberty, and the risk of a black market. On balance I support it, because it doesn't take anything from current adults, and it stops the next generation becoming addicted. Vapes are trickier: they help adults quit, so the approach of banning disposables and advertising while keeping vapes available makes sense. For doctors, it means fewer patients with lung cancer and COPD in future.",
+   "storyIds": []
+  },
+  {
+   "id": "cur-10",
+   "type": "nhs",
+   "title": "Antimicrobial resistance",
+   "prompt": "Why is antimicrobial resistance a threat, and what can a doctor do?",
+   "followups": [
+    "A patient demands antibiotics for a cold. What do you say?",
+    "Why don't companies develop new antibiotics?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: resistant bloodstream infections a record 21,129 in 2025, 16.8% above 2019 (ESPAUR, Nov 2026)",
+    "Plan: 5% cut in use; target of no increase in resistant infections is being missed",
+    "For strict prescribing: protects future patients. Tension: the patient in front of you, risk of under-treating sepsis",
+    "Solutions: stewardship, infection prevention, vaccines, subscription model",
+    "Your view"
+   ],
+   "medicineLink": "Every prescription is a decision about both today's patient and future patients.",
+   "modelAnswer": "AMR is getting worse: resistant bloodstream infections in England hit a record 21,129 in 2025, and patients with them are more likely to die. Overall antibiotic use is now about 11% below 2019, beating the 5% target, but resistant infections are still rising, so the target of no increase is being missed. The tension is between the patient in front of you, who may want antibiotics, and future patients, who need them to still work, while never under-treating something serious like sepsis. Solutions include careful prescribing, infection prevention, vaccines such as the new gonorrhoea vaccine, and the NHS subscription model that pays for new antibiotics regardless of how much they're used. As a doctor I'd explain clearly why antibiotics won't help a virus and safety-net properly.",
+   "storyIds": []
+  },
+  {
+   "id": "cur-11",
+   "type": "nhs",
+   "title": "Health inequalities",
+   "prompt": "Why do people in deprived areas die younger, and what can the NHS do?",
+   "followups": [
+    "Is this the NHS's job or the government's?",
+    "Give an example of an inequality you've seen."
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: England 2022-24, about 20-year gap in healthy life expectancy; Scotland 13.2-year gap in male life expectancy",
+    "Causes: social determinants (housing, income, education, smoking)",
+    "NHS levers: Core20PLUS5, targeted screening, outreach",
+    "Limits: the NHS can't fix poverty alone",
+    "Your view"
+   ],
+   "medicineLink": "Justice: providing care in proportion to need.",
+   "modelAnswer": "In England, people in the most deprived areas have about 20 fewer years in good health than those in the least deprived, and in Scotland the gap in male life expectancy between the most and least deprived is over 13 years. Most of that comes from the social determinants: income, housing, education, smoking and diet. The NHS can't fix poverty alone, which is the argument that it's a wider government job. But it does have levers: Core20PLUS5 focuses on the most deprived 20% and areas like early cancer diagnosis and blood pressure, and targeted screening and outreach help reach people who don't come forward. I think the NHS should actively design services for the people with the most need, not just wait for them to come.",
+   "storyIds": []
+  },
+  {
+   "id": "cur-12",
+   "type": "nhs",
+   "title": "Social care and hospital flow",
+   "prompt": "Why does social care matter to doctors in hospitals?",
+   "followups": [
+    "How would you fix social care?",
+    "Should social care be free like the NHS?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: care worker visa closed July 2025; Fair Pay Agreement (£500m in 2028-29); Casey Commission (final phase originally due by 2028)",
+    "Link: delayed discharge leads to blocked beds, then A&E waits and corridor care (2,241 patients a day in May 2026)",
+    "For bigger investment: frees hospital beds, dignity at home",
+    "Against/constraints: cost, workforce, repeated delays",
+    "Your view"
+   ],
+   "medicineLink": "Doctors depend on social care to discharge patients safely.",
+   "modelAnswer": "Social care is part of hospital flow. If someone is medically fit but there's no care package, they stay in a hospital bed, which means the next patient waits in A&E, sometimes in a corridor. In May 2026 there were over 2,200 patients a day in A&E corridors. Care is hard to staff: pay is low and the care visa closed to new overseas applicants in July 2025. England's Fair Pay Agreement, backed by £500 million in 2028-29, and Scotland's Real Living Wage pledge try to fix pay. But the Casey Commission's final phase was originally due by 2028, its first report is still awaited, and critics say reform keeps being delayed. I think investing in care staff is one of the best ways to help hospitals, because it unblocks the whole system.",
+   "storyIds": [
+    "placement-journey"
+   ]
+  },
+  {
+   "id": "cur-13",
+   "type": "nhs",
+   "title": "Safer drug consumption facilities",
+   "prompt": "Glasgow opened the UK's first safer drug consumption facility. Should others follow?",
+   "followups": [
+    "How would you respond to local residents' concerns?",
+    "How would you judge whether it works?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: The Thistle opened January 2025; 11,348 visits and 93 emergencies in year one; no deaths to May 2026; Scottish drug deaths 1,133 in 2025",
+    "For: keeps people alive and connects them to services",
+    "Against: seen as condoning drug use; community impact; cost",
+    "Evidence: independent evaluation to 2029",
+    "Your view"
+   ],
+   "medicineLink": "Harm reduction and non-judgemental care for marginalised patients.",
+   "modelAnswer": "Scotland has some of the highest drug death rates in Europe: 1,133 in 2025, with nitazenes a growing threat. The Thistle in Glasgow opened in January 2025, and in its first year it had over 11,000 visits and 93 medical emergencies, all managed on site. The case for is simple: every overdose survived is a chance to get someone into treatment. The case against is concern that it condones drug use, plus the effect on local residents. The independent evaluation runs to 2029, so I'd want to see that before rolling it out widely. But in principle I support harm reduction, because doctors treat people as they are, without judgement, and you can't help someone recover if they've died.",
+   "storyIds": [],
+   "nation": "scotland"
+  },
+  {
+   "id": "cur-14",
+   "type": "nhs",
+   "title": "Scotland: two health boards instead of fourteen",
+   "prompt": "Scotland plans to replace its 14 territorial health boards with two. What do you think?",
+   "followups": [
+    "How would you protect rural and island communities?",
+    "What else would help Scotland's waiting times?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Fact: Programme for Government 2026-31, two strategic boards (East and West); 55.4% treated within 12 weeks (October 2026)",
+    "For: less duplication, less postcode variation, shared waiting lists",
+    "Against: loss of local accountability; disruption; rural needs",
+    "Other pledges: no waits over 26 weeks by 2031; 7-day walk-in GP network",
+    "Your view"
+   ],
+   "medicineLink": "How structures affect equity of access for patients across Scotland.",
+   "modelAnswer": "In its 2026-31 Programme for Government, the Scottish Government plans to replace the 14 territorial health boards with two strategic boards, East and West. Supporters say 14 boards create duplication and a postcode lottery, and bigger boards could share capacity to cut waits. At the end of October 2026 only about 55% of inpatients were treated within the 12-week standard. The worry is losing local accountability, especially for rural and island areas with very different needs, and the disruption that restructures cause. On balance I'm cautiously supportive if local voices are protected. Structure alone won't fix waits, which is why the walk-in GP network and workforce matter just as much.",
+   "storyIds": [],
+   "nation": "scotland"
+  }
+ ]
+}

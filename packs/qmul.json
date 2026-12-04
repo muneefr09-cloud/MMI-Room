@@ -1,0 +1,705 @@
+{
+ "id": "qmul",
+ "name": "QMUL (Barts and The London)",
+ "nation": "england",
+ "interview": {
+  "format": [
+   "An online panel interview, not an MMI. Panels are usually two senior academic or clinical staff, sometimes with a lay selector.",
+   "Interviews run January to February, and decisions come in March, once all interviews are done.",
+   "Assessed: academic ability, motivation and awareness of the role, team working and leadership, empathy and compassion, communication, integrity and resilience.",
+   "Values-based recruitment based on NHS values. The personal statement isn't scored at any stage.",
+   "Offers can weigh interview score, UCAT SJT, UCAS tariff (or weighted degree score for graduates) and UCAT. Outcomes are an offer, a rejection, or the waiting list.",
+   "Interview length and number of questions aren't published. Check your invitation for the details."
+  ],
+  "sources": [
+   "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/",
+   "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  ]
+ },
+ "whyUni": [
+  {
+   "front": "When do Barts and The London students first see patients?",
+   "back": "From the very first week: \"You'll start seeing patients from your very first week.\" Say: \"Placement showed me I learn most when I'm around patients and the team. Starting that in week one would keep me anchored to why I'm learning the science.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What is the Year 1 GP placement?",
+   "back": "Groups of 8 students \"work with a GP tutor on a fortnightly basis throughout the length of Year 1\". Say: \"A small group with the same GP tutor all year means you get to know them and actually get feedback, not just observe.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "How is Phase 1 (Years 1 and 2) organised?",
+   "back": "It's systems-based: \"five systems-based modules and three student-selected components in each of the two years of Phase 1\". Say: \"Learning by body system means the respiratory module ties straight into what I've read for my EPQ on asthma.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "Is QMUL a PBL school?",
+   "back": "Don't call it PBL. The course pages describe team-based learning, where \"small groups of students and a facilitator work together to understand and explain a clinical scenario\", alongside lectures, tutorials and practicals. Say \"team-based learning\". Getting this wrong suggests you haven't read the course page.",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What teaching methods are listed?",
+   "back": "Lectures, small-group and team-based learning, tutorials, practicals, ward rounds, simulation and multi-professional training. Say: \"I like the mix, especially the multi-professional training. On placement I saw how much the doctors relied on the nurses, so learning alongside other professions makes sense to me.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "How does QMUL teach mental health early?",
+   "back": "In Year 2 there's teaching on the management of mental illness with psychiatrists from East London Foundation Trust (ELFT) and North East London Foundation Trust (NELFT). Say: \"Mental health is treated as part of core medicine from Year 2, not something you meet in Year 4.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What changes in Phase 2 (Years 3 and 4)?",
+   "back": "\"Time spent in clinical placements is significantly increased.\" Placements are \"generally lasting 6 – 10 weeks in length\", with blocks of teaching back on campus. Year 4 adds a mental health trust placement and GP placements. Say: \"Six to ten weeks is long enough to become part of a team.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What does Year 5 (Phase 3) focus on?",
+   "back": "Acute specialties: \"emergency medicine, intensive care, surgical and anaesthetics placements\". Say: \"Ending on acute care is a good bridge to FY1, because that's where you're most exposed as a new doctor.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What is the GP apprenticeship?",
+   "back": "A six-week GP apprenticeship in Year 5. Say: \"Most patient contact happens in primary care. Six weeks working as part of a practice in final year would teach me continuity, which you don't really see in hospital.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What is the student assistantship?",
+   "back": "A three-week assistantship in Year 5, shadowing an FY1 doctor, plus Intermediate Life Support training. Say: \"Doing the job alongside an FY1 before you're one makes August of your first year much less of a shock.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What is the elective?",
+   "back": "A six-week elective in Year 5, in the UK or abroad, which students fund themselves. Say: \"I'd want to see healthcare with fewer resources. That links to why our charity band night raised money for MSF.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What are student-selected components (SSCs)?",
+   "back": "They run throughout the course: some last two to five weeks, others span a whole academic year. Say: \"SSCs would let me follow my interests in respiratory health and in AI, which I've explored through my school AI society.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "How is the course assessed?",
+   "back": "\"Programmatic assessment\", with written and practical exams at the end of each year, plus a merits and distinctions scheme and prizes. Say: \"Programmatic assessment gives you feedback across the year rather than everything resting on one exam.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "Where do you practise clinical skills safely?",
+   "back": "The Clinical and Communications Centre, with mannequins and trained actors. Say: \"Practising difficult conversations with actors first means a real patient isn't where you learn from your mistakes.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "Which hospitals are the 'in-firms'?",
+   "back": "The Royal London, Homerton, Newham, Whipps Cross, and King George and Queen's, all within commuting distance. Say: \"These cover inner and outer east London, so I'd see very different communities.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What are the 'out-firms'?",
+   "back": "Southend, Colchester and the Princess Alexandra, where students usually stay on site. Say: \"Seeing medicine in Essex towns as well as inner London is useful contrast, because health needs differ a lot between them.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What are QMUL's medical campuses?",
+   "back": "Whitechapel, Mile End and West Smithfield. The Blizard Building at Whitechapel has a 400-seat lecture theatre. Say: \"Whitechapel puts the medical school right next to the Royal London, so research, teaching and the hospital are in one place.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What's new in the teaching estate?",
+   "back": "The Garrod Building reopened in January 2024 after an £11.2 million refurbishment, and there's a new satellite campus \"in the heart of Ilford\" with a mock ward. Only use this if asked about facilities. It's not a strong 'why QMUL' reason on its own.",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "What is Barts Health NHS Trust?",
+   "back": "The main partner trust. It runs five hospitals: the Royal London, St Bartholomew's, Whipps Cross, Newham and Mile End. It serves more than 2.5 million people and cares for over 7,000 people a day. Say: \"It's one of the biggest trusts in the country, so the range of cases is enormous.\"",
+   "source": "https://www.bartshealth.nhs.uk/about-us"
+  },
+  {
+   "front": "What's special about the Royal London Hospital?",
+   "back": "Barts Health describes it as having a major trauma centre and hyper-acute stroke services, with links to London Air Ambulance. Say: \"Training next to a major trauma centre means seeing real emergency medicine early, even as an observer.\"",
+   "source": "https://www.bartshealth.nhs.uk/about-us"
+  },
+  {
+   "front": "What's St Bartholomew's known for today?",
+   "back": "Barts Health calls it \"the largest heart hospital in the UK\", and it's also a cancer centre. Say: \"Having a national heart centre in the same trust shows the specialist end of medicine, next to the general hospitals.\"",
+   "source": "https://www.bartshealth.nhs.uk/about-us"
+  },
+  {
+   "front": "Who are the patients in east London?",
+   "back": "Barts Health serves \"one of the most diverse and fast-growing populations\", including some of the most deprived communities in the country. Say: \"I want to learn to communicate across cultures and languages, and I can't think of a better place to do that.\"",
+   "source": "https://www.bartshealth.nhs.uk/about-us"
+  },
+  {
+   "front": "How does the faculty talk about local health inequality?",
+   "back": "The faculty says it is \"committed to addressing health inequalities through impactful research and education\", and Barts Health serves some of the most deprived communities in the country. Say: \"My EPQ on air pollution and asthma in London got me interested in why where you live affects your health. QMUL trains doctors right where that gap is.\"",
+   "source": "https://www.qmul.ac.uk/fmd/about/"
+  },
+  {
+   "front": "What are the faculty's research strengths?",
+   "back": "\"Cancer, inflammation and trauma, cardiovascular diseases and population health.\" Say: \"Population health is the one that connects to my EPQ, and the cardiovascular work links to Barts Heart Centre.\"",
+   "source": "https://www.qmul.ac.uk/fmd/about/"
+  },
+  {
+   "front": "What is the Blizard Institute?",
+   "back": "Queen Mary's largest biomedical research centre, working in cell biology, genomics, immunology and neuroscience. It hosts Centre of the Cell, opened in 2009 and described as \"the world's first science education centre located within a working research laboratory\". Say: \"Outreach to local schools built into a research institute is part of the same community mission.\"",
+   "source": "https://www.qmul.ac.uk/blizard/ ; https://www.qmul.ac.uk/fmd/about/our-history/"
+  },
+  {
+   "front": "What is the Wolfson Institute of Population Health?",
+   "back": "A QMUL institute with centres including Primary Care, Public Health and Policy, and Psychiatry and Mental Health. Say: \"If I intercalated, population or public health would be the direction I'd look at first.\"",
+   "source": "https://www.qmul.ac.uk/wiph/"
+  },
+  {
+   "front": "When can you intercalate?",
+   "back": "An iBSc can start after Year 2, 3 or 4, with \"Selection is based on your exam results and performance at interview\". An intercalated MSc is possible after Year 3 or 4, and there's a 3-year MB PhD. Say: \"The research route is there if I find a question I want to chase.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "Name two QMUL intercalated BScs.",
+   "back": "Experimental Pathology and Neuroscience, both based at the Blizard Institute. Only mention this if asked. Don't pretend you've already chosen one.",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine/"
+  },
+  {
+   "front": "How old are the roots of Barts and The London?",
+   "back": "St Bartholomew's Hospital was founded in 1123 \"to help the poor of West Smithfield\". The London Hospital was set up in 1740 to serve the poor of the East End. Say: \"Both started to serve the poorest Londoners, and the school still talks about serving its local community. That continuity appeals to me.\"",
+   "source": "https://www.qmul.ac.uk/fmd/about/our-history/"
+  },
+  {
+   "front": "What happened in 1785?",
+   "back": "Sir William Blizard helped found The London Hospital Medical College, which QMUL calls \"England's first official medical school\". Say it as a fact if it comes up, but don't make history your main reason for applying.",
+   "source": "https://www.qmul.ac.uk/fmd/about/our-history/"
+  },
+  {
+   "front": "How did Barts and The London come together?",
+   "back": "St Bartholomew's Hospital Medical College was established in 1843. The two colleges merged in 1992 to form Barts and The London School of Medicine and Dentistry, which joined Queen Mary and Westfield College in 1995. Use these dates from the faculty's history page. Other pages give different dates.",
+   "source": "https://www.qmul.ac.uk/fmd/about/our-history/"
+  },
+  {
+   "front": "Who was Elizabeth Blackwell?",
+   "back": "She enrolled at St Bartholomew's in 1850 and is described as the \"first woman to get a medical degree in the US\". It's a nice detail, not a reason to apply.",
+   "source": "https://www.qmul.ac.uk/fmd/about/our-history/"
+  },
+  {
+   "front": "What kind of interview does QMUL use?",
+   "back": "An online panel, not an MMI: \"Interview panels typically consist of two members of senior academic or clinical staff and sometimes a lay selector.\" Interviews run January to February, with decisions in March. Expect a conversation that follows your answers, so be ready to go two or three layers deep on any story.",
+   "source": "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/"
+  },
+  {
+   "front": "What does the QMUL interview assess?",
+   "back": "Academic ability, motivation and awareness of the role, team working and leadership, empathy and compassion, communication, integrity and resilience. Map one real story to each before the interview: cadets, rugby, placement, band night.",
+   "source": "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/"
+  },
+  {
+   "front": "What values does QMUL select for?",
+   "back": "Values-based recruitment based on the NHS core values. Use the language naturally: respect and dignity, compassion, commitment to quality of care, improving lives, everyone counts, and working together for patients.",
+   "source": "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/"
+  },
+  {
+   "front": "Does QMUL score the personal statement?",
+   "back": "No, it isn't scored at any stage. They do require people-focused care or service experience. So the interview is where your experiences count. Explain what you did and what you learned. Don't assume they know.",
+   "source": "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/"
+  },
+  {
+   "front": "How are offers decided after the interview?",
+   "back": "Offers can weigh the \"interview score, situational judgement test\" alongside UCAS tariff and UCAT. Outcomes are an offer, a rejection, or the waiting list. UCAT SJT counts, so the interview isn't the only thing, but it's the part you control now.",
+   "source": "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/"
+  },
+  {
+   "front": "How many places are there?",
+   "back": "For September 2027 entry there are 311 home places and up to 24 overseas places. Useful context only. Don't quote it unless asked.",
+   "source": "https://www.qmul.ac.uk/fmd/study/undergraduate/courses/a100/selection-criteria/"
+  },
+  {
+   "front": "What support do students get?",
+   "back": "A \"General Medical Council-commended student support and mentoring programme\". Say: \"Medicine is demanding. I like that support here has been recognised externally, not just claimed.\"",
+   "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+  },
+  {
+   "front": "Is there a London link you can genuinely use?",
+   "back": "Your EPQ is on air pollution and asthma in London, and the faculty is \"committed to addressing health inequalities\". Say: \"My EPQ made me think about how where you live shapes your lungs. QMUL trains doctors in east London, where health inequality is on the doorstep.\" Only claim what's true for you.",
+   "source": "https://www.qmul.ac.uk/fmd/about/"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "MCA 2005: the five principles (s1)?",
+   "back": "1) Assume capacity unless it's established they lack it. 2) Not unable to decide until all practicable steps to help have been tried. 3) An unwise decision isn't proof of incapacity. 4) Anything done for someone lacking capacity must be in their best interests. 5) Consider the less restrictive option.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/1"
+  },
+  {
+   "front": "MCA 2005: who lacks capacity (s2)?",
+   "back": "Someone unable to make a specific decision at the material time because of \"an impairment of, or a disturbance in the functioning of, the mind or brain\". It can be temporary or permanent. It's decided on the balance of probabilities, never by age, appearance or condition alone.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/2"
+  },
+  {
+   "front": "MCA 2005: the functional test (s3)?",
+   "back": "A person can't decide if they can't: understand the relevant information, retain it, use or weigh it, or communicate the decision (by any means). Retaining it briefly is enough. You must explain it in a way that suits them.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/3"
+  },
+  {
+   "front": "MCA 2005: what goes into best interests (s4)?",
+   "back": "Their past and present wishes, feelings, beliefs and values. Whether they're likely to regain capacity (could it wait?). Involve them as far as possible, and consult carers or attorneys. For life-sustaining treatment, never be motivated by a desire to bring about death.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/4"
+  },
+  {
+   "front": "Who can make an advance decision to refuse treatment?",
+   "back": "Someone aged 18 or over, while they have capacity (MCA s24). They can withdraw or change it any time they have capacity.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/24"
+  },
+  {
+   "front": "What makes an advance decision valid for refusing life-sustaining treatment?",
+   "back": "It must say it applies \"even if life is at risk\", be in writing, be signed, and be witnessed (MCA s25(5)-(6)). It's invalid if withdrawn, overridden by a later LPA covering that treatment, or contradicted by clearly inconsistent conduct.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/25"
+  },
+  {
+   "front": "What is a lasting power of attorney (LPA)?",
+   "back": "A person aged 18+ with capacity appoints an attorney for health and welfare and/or property decisions. It must be registered before it can be used (MCA s9).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/9"
+  },
+  {
+   "front": "When must an IMCA be instructed?",
+   "back": "Before serious medical treatment for someone lacking capacity who has nobody appropriate to consult apart from paid carers. The NHS body \"must instruct an independent mental capacity advocate\" (MCA s37).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/37"
+  },
+  {
+   "front": "DoLS or Liberty Protection Safeguards: which applies now?",
+   "back": "DoLS still operates. The Liberty Protection Safeguards were due in April 2022 but have been \"postponed with no new implementation date announced\" (gov.uk, Nov 2026).",
+   "topic": "law",
+   "source": "https://www.gov.uk/government/statistics/deprivation-of-liberty-safeguards-england-2025-to-2026/deprivation-of-liberty-safeguards-england-2025-to-2026-background-quality-and-methodology"
+  },
+  {
+   "front": "Can a 16-year-old consent to treatment without a parent?",
+   "back": "Yes. Under the Family Law Reform Act 1969 s8, consent at 16-17 \"shall be as effective as it would be if he were of full age\". They're presumed to have capacity.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1969/46/section/8"
+  },
+  {
+   "front": "What is Gillick competence?",
+   "back": "An under-16 can consent if they have \"enough intelligence, competence and understanding to fully appreciate what's involved in their treatment\" (NHS). Capacity is decision-specific. A child may be competent for simple treatment but not for complex, high-risk treatment (GMC 0-18 para 26).",
+   "topic": "law",
+   "source": "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/children/"
+  },
+  {
+   "front": "Fraser criteria: when can a doctor give an under-16 contraception without telling parents?",
+   "back": "When the young person understands the advice, can't be persuaded to tell their parents (or let you tell them), is very likely to have sex anyway, their health is likely to suffer without it, and it's in their best interests (GMC 0-18 para 63).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/contraception-abortion-and-sexually-transmitted-infections-stis"
+  },
+  {
+   "front": "If you decide not to prescribe to an under-16, can you tell the parents?",
+   "back": "Usually not. The GMC says to \"keep consultations confidential even if you decide not to provide advice or treatment\", except in exceptional circumstances such as safeguarding (0-18 para 64).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/contraception-abortion-and-sexually-transmitted-infections-stis"
+  },
+  {
+   "front": "For a child who lacks capacity, whose consent do you need?",
+   "back": "\"It is usually sufficient to have consent from one parent\" with parental responsibility. If parents disagree, seek legal advice about going to court (GMC 0-18 para 27).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/making-decisions"
+  },
+  {
+   "front": "Can parents override a competent young person?",
+   "back": "Parents can't override a competent young person's consent. In England, overriding a competent refusal is \"complex\" and usually needs legal advice or the courts. You weigh the harm of overriding their refusal against the benefit of treatment (GMC 0-18 paras 31-32).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/making-decisions"
+  },
+  {
+   "front": "Children Act 1989: what's the paramount consideration?",
+   "back": "In court decisions about a child's upbringing, \"the child's welfare shall be the court's paramount consideration\" (s1). The welfare checklist includes the child's wishes and feelings in light of their age and understanding.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1989/41/section/1"
+  },
+  {
+   "front": "Who has parental responsibility?",
+   "back": "Both parents, if married at the birth. If they weren't, the mother automatically has it, and the father only if he has acquired it (for example by registration or a court order) (Children Act 1989 s2).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1989/41/section/2"
+  },
+  {
+   "front": "Which act puts a safeguarding duty on NHS bodies?",
+   "back": "The Children Act 2004 s11. NHS trusts, ICBs and others must carry out their functions with regard to \"the need to safeguard and promote the welfare of children\".",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2004/31/section/11"
+  },
+  {
+   "front": "Montgomery (2015): the test for disclosing risk?",
+   "back": "A risk is material if a reasonable person in the patient's position would attach significance to it, or if the doctor knows (or should know) that this patient would. You must also discuss reasonable alternatives.",
+   "topic": "law",
+   "source": "https://supremecourt.uk/uploads/uksc_2013_0136_press_summary_041af54d0c.pdf"
+  },
+  {
+   "front": "What did Montgomery change?",
+   "back": "Risk disclosure is no longer judged by Bolam (what a responsible body of doctors would do). It's judged by the patient. Materiality can't be reduced to percentages, it needs dialogue, and the therapeutic exception is narrow.",
+   "topic": "law",
+   "source": "https://supremecourt.uk/uploads/uksc_2013_0136_press_summary_041af54d0c.pdf"
+  },
+  {
+   "front": "GMC Decision making and consent: the core idea?",
+   "back": "Seven principles. Decision making is \"an ongoing process focused on meaningful dialogue\": find out what matters to the patient, and discuss benefits, harms and reasonable alternatives, including doing nothing.",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent"
+  },
+  {
+   "front": "When can you break confidentiality?",
+   "back": "It's \"not absolute\". With consent, if required by law, when justified in the public interest (a risk of serious harm to others), or for the overall benefit of a patient lacking capacity. Disclose the minimum necessary (GMC Confidentiality paras 9-10).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosing-patients-personal-information-a-framework"
+  },
+  {
+   "front": "A patient with uncontrolled epilepsy keeps driving. What's the process?",
+   "back": "The driver must tell the DVLA. Tell them that, and that you may disclose if they don't. If they keep driving and others are at risk, disclose promptly to the DVLA's medical adviser. Tell the patient before if you can and in writing after, and record it (GMC paras 6-10).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva/patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva"
+  },
+  {
+   "front": "Which confidentiality breach is a legal duty for infection?",
+   "back": "Notifiable diseases. A doctor must notify the local authority's proper officer on reasonable suspicion: in writing within 3 days, or orally straight away if urgent (Health Protection (Notification) Regulations 2010).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/uksi/2010/659/regulation/2"
+  },
+  {
+   "front": "Gunshot and knife wounds: do you call the police?",
+   "back": "Usually yes for gunshot wounds, and for knife wounds from an attack. Not usually for accidental or self-harm knife injuries. Don't give the name in the first contact, and never let police delay treatment. Under-18s raise child protection concerns (GMC).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---reporting-gunshot-and-knife-wounds/reporting-gunshot-and-knife-wounds"
+  },
+  {
+   "front": "FGM: what's the mandatory reporting duty?",
+   "back": "If FGM appears to have been carried out on a girl under 18 (she tells you, or you see signs), a healthcare professional must report to the police within one month (FGM Act 2003 s5B).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2003/31/section/5B"
+  },
+  {
+   "front": "Abortion Act 1967: the main ground and limit?",
+   "back": "Two doctors must agree in good faith. Ground (a), up to 24 weeks: continuing carries greater risk to the physical or mental health of the woman or her existing children. No time limit for risk to life, grave permanent injury, or serious fetal abnormality.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1967/87/section/1"
+  },
+  {
+   "front": "Can a doctor conscientiously object to abortion?",
+   "back": "Yes, they have no duty to take part (Abortion Act s4). The exception is treatment needed to save life or prevent grave permanent injury. The GMC says objection must never block a patient's access to care.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1967/87/section/4"
+  },
+  {
+   "front": "Organ donation in England: what's the law?",
+   "back": "Deemed consent (opt-out) for adults from 20 May 2020. It doesn't apply to excepted adults, such as people resident under 12 months or those who lacked capacity for a significant period before death. Family can give information that the person wouldn't have consented.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2019/7/section/1"
+  },
+  {
+   "front": "Assisted dying in England: the law now?",
+   "back": "Still illegal. Encouraging or assisting suicide is an offence with a maximum of 14 years, and prosecution needs the DPP's consent (Suicide Act 1961 s2). The 2024-26 bill fell in the Lords. The 2026-27 bill was defeated at Commons second reading (bill page checked 3 Dec 2026).",
+   "topic": "law",
+   "source": "https://bills.parliament.uk/bills/4157"
+  },
+  {
+   "front": "Mental Health Act 1983: section 2 vs section 3?",
+   "back": "s2: assessment, up to 28 days, on two doctors' recommendations. s3: treatment, where appropriate treatment is available and it's necessary for the patient's health or safety or to protect others. The Mental Health Act 2025 got Royal Assent on 18 Dec 2025, but most changes start later by regulations.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1983/20/section/3"
+  },
+  {
+   "front": "Statutory duty of candour: what must a provider do?",
+   "back": "After a notifiable safety incident, tell the person as soon as reasonably practicable, including an apology (\"an expression of sorrow or regret\"), then follow it up in writing (Regulation 20, 2014).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/uksi/2014/2936/regulation/20"
+  },
+  {
+   "front": "What is an ICS?",
+   "back": "An integrated care system, legally established on 1 July 2022. Each one has an ICB (an NHS body that plans services and holds the budget) and an ICP (a joint committee with local councils that writes the integrated care strategy). They replaced CCGs.",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/integratedcare/what-is-integrated-care/"
+  },
+  {
+   "front": "How many ICBs are there now?",
+   "back": "36. On 1 April 2026, 12 ICBs were abolished, 6 new ones created and one boundary widened (previously 42). ICBs were asked to cut running costs by about 50% and become \"strategic commissioners\".",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/integratedcare/integrated-care-in-your-area/"
+  },
+  {
+   "front": "What's happening to NHS England?",
+   "back": "On 13 March 2025 the Prime Minister announced NHS England, an arm's-length body, would be abolished and NHS management brought into DHSC. The Health Bill to do this passed the Commons in September 2026 and has been in Lords committee stage since 28 October 2026, so it isn't law yet.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/speeches/pm-remarks-on-the-fundamental-reform-of-the-british-state-13-march-2025 ; https://bills.parliament.uk/bills/4124/stages"
+  },
+  {
+   "front": "What does the Medical Training (Prioritisation) Act 2026 do?",
+   "back": "It prioritises UK medical graduates for Foundation and specialty training. It received Royal Assent on 5 March 2026, in response to intense competition: in 2025 about 41,000 people (about 25,000 of them trained overseas) applied for 12,833 specialty posts.",
+   "topic": "nhs",
+   "source": "https://www.legislation.gov.uk/ukpga/2026/7 ; https://www.gov.uk/government/publications/impact-statement-medical-training-prioritisation-bill/medical-training-prioritisation-bill-impact-statement"
+  }
+ ],
+ "stations": [
+  {
+   "id": "qmp-01",
+   "type": "qmul",
+   "title": "Why Barts and The London?",
+   "prompt": "Why have you applied to Queen Mary?",
+   "followups": [
+    "What do you know about our patient population?",
+    "How is the course taught?",
+    "What would you do with your SSCs?"
+   ],
+   "framework": "feature-evidence-fit",
+   "mustCover": [
+    "Patient contact from Week 1, with the GP tutor group",
+    "East London's diversity and health inequalities, with the faculty's mission",
+    "Team-based learning (not PBL)",
+    "A personal link that's true for you"
+   ],
+   "medicineLink": "QMUL uses a panel, so expect the follow-up to go straight into whatever you mention. Only name things you can talk about for a minute.",
+   "modelAnswer": "Three reasons. First, you see patients from your first week, with a small GP tutor group every fortnight. Placement taught me I learn best when the science is attached to a real person. Second, the population. Barts Health serves one of the most diverse populations in the country, including some of the most deprived communities, and the faculty says it's committed to tackling health inequalities. My EPQ on air pollution and asthma in London made me see how much where you live affects your health, and QMUL is researching that on its own doorstep. Third, team-based learning in Years 1 and 2 suits me, because I work best explaining things with other people.",
+   "storyIds": [
+    "placement-journey",
+    "epq-asthma",
+    "house-official"
+   ]
+  },
+  {
+   "id": "qmp-02",
+   "type": "qmul",
+   "title": "Panel: which NHS value matters most to you?",
+   "prompt": "QMUL selects on NHS values. Pick one value and tell us when you've shown it.",
+   "followups": [
+    "Which value do you find hardest?",
+    "When have you seen a professional fall short of that value?",
+    "How would you keep that value under pressure as a junior doctor?"
+   ],
+   "framework": "starr",
+   "mustCover": [
+    "Name a real NHS value accurately",
+    "A specific example where you acted",
+    "Honest reflection",
+    "A link to being a doctor"
+   ],
+   "medicineLink": "Values-based recruitment underpins QMUL's selection. The panel will test whether your values are lived or just recited.",
+   "modelAnswer": "For me it's 'everyone counts': nobody gets left behind. As a Flight Sergeant I'm responsible for 69 cadets, and on a night navigation exercise in the rain, with torches that didn't work, the new recruits panicked. The easy thing would have been to push on with the confident ones. Instead I stopped the group, reassured them and did roll calls every few minutes so nobody drifted off in the dark. We all reached the destination together. In medicine, the patients most at risk of being left behind are often the quietest ones, who don't push for attention. I want to be the doctor who notices them.",
+   "storyIds": [
+    "night-nav",
+    "flight-sergeant"
+   ]
+  },
+  {
+   "id": "qmp-03",
+   "type": "qmul",
+   "title": "Panel: people-focused care experience",
+   "prompt": "QMUL requires people-focused care or service experience. Tell us about yours and what it taught you about the reality of medicine.",
+   "followups": [
+    "What surprised you?",
+    "What did the nurses do that the doctors didn't?",
+    "Did anything make you doubt medicine?"
+   ],
+   "framework": "starr",
+   "mustCover": [
+    "What you did, not just observed",
+    "A concrete moment",
+    "Awareness of the hard side",
+    "Respect for the whole team"
+   ],
+   "medicineLink": "The personal statement isn't scored at QMUL, so the interview is the only place this experience is heard.",
+   "modelAnswer": "My main experience was a hospital placement where I followed a patient's treatment. The doctor worked through their symptoms, picked the next test based on what came back, and explained everything with real patience. I also saw how much rests on the nurses, who were comforting patients and giving out medication. The moment that stayed with me was going with a nurse to check on a patient in pain while the team waited for results. It showed me that the reality of medicine is a lot of uncertainty and waiting, and that how you communicate during it matters as much as the answer. It didn't put me off. It made me want the responsibility.",
+   "storyIds": [
+    "placement-journey",
+    "waiting-results"
+   ]
+  },
+  {
+   "id": "qmp-04",
+   "type": "nhs",
+   "title": "East London and health inequalities",
+   "prompt": "In east London, people live many years in poorer health than people elsewhere. Why, and what can doctors do about it?",
+   "followups": [
+    "What is Core20PLUS5?",
+    "Isn't this a job for politicians, not doctors?",
+    "What would you do as a medical student?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "The wider determinants: deprivation, housing, air, access",
+    "The NHS approach, Core20PLUS5 (most deprived 20%, plus 5 clinical areas)",
+    "What a doctor can do: access, communication, prevention, advocacy",
+    "Honest limits"
+   ],
+   "medicineLink": "QMUL's faculty highlights that the gap between lifespan and healthy years is 'particularly acute' for its local population.",
+   "modelAnswer": "A lot of it comes from outside the hospital: deprivation, overcrowded housing, air pollution, and harder access to care, especially with language barriers. My EPQ is on air pollution and asthma in London, so I've thought a lot about how environment affects lungs. The NHS approach is Core20PLUS5: focus on the most deprived 20% of the population, local priority groups, and five areas, including chronic respiratory disease and early cancer diagnosis. Doctors can't fix housing, but they can make care easier to reach, use interpreters properly, catch disease earlier and speak up with evidence. As a student, the most useful thing I can do is learn to communicate well with people very different from me.",
+   "storyIds": [
+    "epq-asthma"
+   ]
+  },
+  {
+   "id": "qmp-05",
+   "type": "ethics",
+   "title": "FGM disclosure by a 15-year-old",
+   "prompt": "A 15-year-old girl tells the practice nurse, and later you, that she had FGM done when she was younger. She begs you not to tell anyone because her family will get in trouble. What happens?",
+   "followups": [
+    "What if she was 19?",
+    "What about her younger sister?",
+    "How do you keep her trust?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Under 18 and disclosed: a mandatory duty to report to the police within one month (FGM Act s5B)",
+    "Safeguarding: siblings may be at risk",
+    "Be honest with her that you can't keep this secret, and why",
+    "Support: health needs, specialist services",
+    "Over 18: no mandatory duty, but safeguarding if others are at risk"
+   ],
+   "medicineLink": "Some disclosures are legal duties, not judgement calls. Knowing which ones shows you understand where confidentiality stops.",
+   "modelAnswer": "First I'd thank her for telling me and make sure she's safe and her health needs are looked after. But I'd be honest with her: because she's under 18 and has told us FGM was done, healthcare professionals have a legal duty to report it to the police, within a month. That's not a choice I can make for her. I'd explain why, gently, including that it's about protecting her and possibly younger sisters, not punishing her. I'd involve the safeguarding lead and specialist FGM services. If she were 19 there'd be no mandatory report, but I'd still think about any girls in the family who could be at risk.",
+   "storyIds": []
+  },
+  {
+   "id": "qmp-06",
+   "type": "ethics",
+   "title": "A GP who objects to prescribing contraception",
+   "prompt": "A GP partner refuses, on religious grounds, to discuss contraception with patients and tells them to go elsewhere. Is that acceptable?",
+   "followups": [
+    "Should doctors be allowed to object at all?",
+    "What if the patient is 15?",
+    "What would you do as a junior colleague?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Conscientious objection is allowed in some areas",
+    "GMC: it must not become a barrier to access",
+    "Tell the patient and arrange a colleague promptly, without judgement",
+    "Raise concerns if patients are being obstructed"
+   ],
+   "medicineLink": "GMC Good Medical Practice says personal beliefs must never block a patient's access to appropriate care.",
+   "modelAnswer": "Doctors can hold personal beliefs, and in some areas, like abortion, the law lets them opt out. But the GMC is clear that an objection must never become a barrier to the patient getting care. So the GP can choose not to provide it themselves, but they have to tell the patient, make sure a colleague takes over quickly, and not express their beliefs in a way that causes distress. Just saying 'go elsewhere' isn't enough, especially for a 15-year-old, who may not come back. If I saw patients being turned away, I'd raise it with a senior partner, because access to care comes first.",
+   "storyIds": []
+  },
+  {
+   "id": "qmp-07",
+   "type": "qmul",
+   "title": "Panel: integrity under peer pressure",
+   "prompt": "Your friend asks you to sign them in to a compulsory teaching session they're skipping. 'Everyone does it.' What do you do?",
+   "followups": [
+    "What if it's your best friend?",
+    "Why does something so small matter?",
+    "What if you find out they're struggling?"
+   ],
+   "framework": "starr",
+   "mustCover": [
+    "Say no, kindly",
+    "Why it matters: honesty and records, linked to patient notes",
+    "Check on the friend",
+    "Escalate only if there's a pattern or a wellbeing concern"
+   ],
+   "medicineLink": "Integrity is a named QMUL interview quality. Small dishonesty on a register is the same habit as falsifying a clinical record.",
+   "modelAnswer": "I'd say no, but kindly. Signing them in is putting false information on an official record, and as doctors we'll sign things patients' safety depends on, like drug charts and notes. If I'm willing to fudge a register, that's a habit I don't want. I'd also ask why they're missing it, because 'everyone does it' sometimes hides that someone's struggling. If something was going on, I'd encourage them to speak to their personal tutor. Being a good friend here means being honest with them, not covering for them.",
+   "storyIds": [
+    "flight-sergeant"
+   ]
+  },
+  {
+   "id": "qmp-08",
+   "type": "nhs",
+   "title": "Should UK graduates be prioritised for training?",
+   "prompt": "The Medical Training (Prioritisation) Act 2026 prioritises UK graduates for Foundation and specialty training. Is that fair?",
+   "followups": [
+    "What about international doctors already working here?",
+    "What's the root problem?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "The facts: the government said nearly 40,000 applicants were competing for about 10,000 specialty places",
+    "For: the return on UK training investment, keeping doctors trained here",
+    "Against: international doctors' contribution, fairness, workforce gaps",
+    "Root cause: training posts haven't grown with medical school places"
+   ],
+   "medicineLink": "Workforce is one of the biggest NHS debates, and you'll be applying into this system.",
+   "modelAnswer": "The background is that competition has exploded. In early 2026 the government said nearly 40,000 people were competing for about 10,000 specialty places. The argument for prioritising UK graduates is that the country has invested years training them, and losing them to unemployment or abroad wastes that. The argument against is that international doctors have kept the NHS running, and many of them are already living and working here. I think prioritisation is a reasonable short-term fix, but the real problem is that training posts haven't kept up with the plan to expand medical school places. Without more posts, we're just moving the bottleneck.",
+   "storyIds": []
+  }
+ ],
+ "lawNotes": [
+  {
+   "topic": "Capacity (adults, 16+)",
+   "rule": "Presume capacity. Help people decide. Unwise is not incapable. Use the functional test: understand, retain, use or weigh, communicate. If capacity is lacking, act in best interests and choose the less restrictive option. MCA powers don't apply under 16.",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/1"
+  },
+  {
+   "topic": "Advance decisions",
+   "rule": "18+ with capacity. Refusing life-sustaining treatment needs it to be written, signed, witnessed, and to say \"even if life is at risk\". A valid, applicable advance decision binds doctors.",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/25"
+  },
+  {
+   "topic": "16-17-year-olds",
+   "rule": "They can consent like adults (FLRA 1969 s8). Overriding a competent refusal is legally complex and may need the court. Get legal advice (GMC 0-18 paras 31-32).",
+   "source": "https://www.legislation.gov.uk/ukpga/1969/46/section/8"
+  },
+  {
+   "topic": "Under-16s: Gillick",
+   "rule": "They can consent if they have enough understanding and intelligence for this specific decision. Capacity is judged per decision.",
+   "source": "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/children/"
+  },
+  {
+   "topic": "Under-16s: Fraser (contraception, STIs, abortion)",
+   "rule": "Treat without parents if they understand, won't tell their parents, are likely to have sex anyway, their health would suffer without it, and it's in their best interests. Keep it confidential even if you don't treat.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/contraception-abortion-and-sexually-transmitted-infections-stis"
+  },
+  {
+   "topic": "Child welfare",
+   "rule": "The child's welfare is paramount in court decisions (Children Act 1989 s1). NHS bodies have a safeguarding duty (Children Act 2004 s11). Safeguarding concerns override confidentiality.",
+   "source": "https://www.legislation.gov.uk/ukpga/1989/41/section/1"
+  },
+  {
+   "topic": "Consent: Montgomery",
+   "rule": "Disclose material risks (what this patient, or a reasonable person in their position, would think significant) and reasonable alternatives. It's a dialogue, not a percentage.",
+   "source": "https://supremecourt.uk/uploads/uksc_2013_0136_press_summary_041af54d0c.pdf"
+  },
+  {
+   "topic": "Confidentiality",
+   "rule": "Not absolute. Disclose with consent, if required by law, or in the public interest to prevent serious harm. Disclose the minimum, and tell the patient where you can.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosing-patients-personal-information-a-framework"
+  },
+  {
+   "topic": "Fitness to drive",
+   "rule": "The patient tells the DVLA. If they won't and others are at risk, the doctor discloses to the DVLA's medical adviser, trying to tell the patient first and writing to them afterwards.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva/patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva"
+  },
+  {
+   "topic": "Mandatory disclosures",
+   "rule": "Notifiable diseases go to the local authority's proper officer within 3 days. FGM in under-18s goes to the police within one month. Gunshot wounds and knife wounds from an attack usually go to the police.",
+   "source": "https://www.legislation.gov.uk/uksi/2010/659/regulation/2"
+  },
+  {
+   "topic": "Abortion",
+   "rule": "Two doctors, up to 24 weeks for the health ground, no limit for the serious grounds. Conscientious objection is allowed except in an emergency, and access must not be blocked.",
+   "source": "https://www.legislation.gov.uk/ukpga/1967/87/section/1"
+  },
+  {
+   "topic": "Organ donation",
+   "rule": "Opt-out (deemed consent) for adults in England since 20 May 2020. Families can give information about the person's wishes.",
+   "source": "https://www.legislation.gov.uk/ukpga/2019/7/section/1"
+  },
+  {
+   "topic": "Assisted dying",
+   "rule": "Illegal. Assisting suicide carries a maximum of 14 years under the Suicide Act 1961 s2. The 2026-27 bill was defeated at second reading. Check for any new bill before your interview.",
+   "source": "https://www.legislation.gov.uk/ukpga/1961/60/section/2"
+  },
+  {
+   "topic": "Mental Health Act",
+   "rule": "s2 is assessment for up to 28 days. s3 is treatment. The Mental Health Act 2025 has Royal Assent but is mostly not in force yet.",
+   "source": "https://www.legislation.gov.uk/ukpga/1983/20/section/2"
+  },
+  {
+   "topic": "Duty of candour",
+   "rule": "Providers must tell, apologise and follow up in writing after notifiable safety incidents (Reg 20). Apologising is not an admission of liability (GMC).",
+   "source": "https://www.legislation.gov.uk/uksi/2014/2936/regulation/20"
+  },
+  {
+   "topic": "NHS structure (England)",
+   "rule": "DHSC, then NHS England (being abolished into DHSC), then 36 ICBs as strategic commissioners, then trusts, foundation trusts and primary care. The Health and Care Act 2022 created ICSs.",
+   "source": "https://www.england.nhs.uk/integratedcare/what-is-integrated-care/"
+  }
+ ]
+}

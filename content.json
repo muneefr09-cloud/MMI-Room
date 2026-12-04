@@ -1,0 +1,2906 @@
+{
+  "updated": "2026-12-03",
+  "manchester": {
+    "format": [
+      "Multiple mini interview (MMI) with five stations.",
+      "Each station lasts 8 minutes, with a 2-minute gap between stations. That makes roughly 48 minutes of interview in total.",
+      "Each station is marked by a separate interviewer, so a bad station doesn't carry over to the next.",
+      "You start at a randomly allocated station.",
+      "No information is given in advance, and no station has a reading or writing component.",
+      "Manchester's interview pages say interviews are held either online (Zoom) or in person on campus, assessed in exactly the same way. Your invite is for in person on the Manchester campus.",
+      "What they assess: how you communicate, why you want to be a doctor, previous caring experience, medical matters (an informed layperson's view, not detailed knowledge), and ethical and other issues, where there is no single right answer.",
+      "The interview tests the values and behaviours expected of a medical student, not academic knowledge.",
+      "Interviewers can include academics, clinicians, current medical students, simulated patients and patient or lay representatives.",
+      "The Academic Lead for Admissions makes the final decision, using interviewer feedback alongside the rest of your application."
+    ],
+    "tips": [
+      "Eight minutes is long. Give a 45 to 60 second answer, then expect follow-ups that push deeper. Don't try to say everything at once.",
+      "Use the 2-minute gap to reset. Each station is a fresh start with a new marker.",
+      "With no prep material, the first 10 seconds count. Repeat the key point of the question back to yourself, pick a framework, then start.",
+      "For ethics, land on a clear decision and say what would change your mind. Balance is good. Fence-sitting isn't.",
+      "For medical topics, they want a sensible, informed layperson. Say what you understand and admit what you don't.",
+      "Have your caring and placement stories ready: the radiology placement, the waiting for results, leading 69 cadets.",
+      "If a simulated patient or actor is in the room, talk to them like a person: name, eye level, open question, check understanding.",
+      "Know why Manchester in two sentences: clinical contact from Year 1 with team-based, themed-case learning, then a big, diverse population across four clinical education campuses.",
+      "Be honest when you don't know. 'I'm not sure, but my thinking would be...' scores better than bluffing."
+    ],
+    "sources": [
+      "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/",
+      "https://www.bmh.manchester.ac.uk/study/medicine/apply/",
+      "https://www.bmh.manchester.ac.uk/study/medicine/apply/decision/",
+      "https://www.bmh.manchester.ac.uk/study/medicine/apply/ucat/",
+      "https://www.bmh.manchester.ac.uk/study/medicine/",
+      "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+    ]
+  },
+  "frameworks": [
+    {
+      "id": "starr",
+      "name": "STARR",
+      "when": "Personal experience: 'tell me about a time', teamwork, leadership, resilience, mistakes, conflict.",
+      "steps": [
+        {
+          "label": "Situation",
+          "say": "One or two sentences: where, who, what was at stake."
+        },
+        {
+          "label": "Task",
+          "say": "What was your job or responsibility?"
+        },
+        {
+          "label": "Action",
+          "say": "What you did, in 'I' not 'we'. This is the biggest part."
+        },
+        {
+          "label": "Result",
+          "say": "What happened. Use a number if you have one."
+        },
+        {
+          "label": "Reflection",
+          "say": "What you learned, what you'd change, and the link to being a doctor."
+        }
+      ],
+      "signposts": [
+        "The situation was...",
+        "My job was to...",
+        "So what I did was...",
+        "In the end...",
+        "What I took from it is...",
+        "Next time I'd...",
+        "In medicine that matters because..."
+      ],
+      "example": "On a night navigation exercise I was section commander for new recruits. It rained and our torches failed, and the recruits panicked. I stopped the group, reassured them that help was there if we needed it, and kept everyone together with roll calls while we took bearings from landmarks. We reached the destination. I learned that people look to the leader for calm, and next time I'd plan for the weather."
+    },
+    {
+      "id": "seer",
+      "name": "SEER",
+      "when": "Motivation: why medicine, why not nursing or research, what kind of doctor.",
+      "steps": [
+        {
+          "label": "Spark",
+          "say": "The moment it started. Keep it short and real."
+        },
+        {
+          "label": "Evidence",
+          "say": "What you did to test the idea: placement, reading, EPQ."
+        },
+        {
+          "label": "Exposure to the reality",
+          "say": "Show you've seen the hard bits: waiting, uncertainty, pressure."
+        },
+        {
+          "label": "Resolve",
+          "say": "Why you still want it. Name what specifically fits you."
+        }
+      ],
+      "signposts": [
+        "It started when...",
+        "To check it wasn't just an idea, I...",
+        "I also saw the harder side...",
+        "That made me more sure, because..."
+      ],
+      "example": "It started when I was nine and a doctor calmed my breathing by slowing her own. Biology made me want to understand the body, and on placement I followed a patient's whole journey, including the hard waiting. I want the mix of analysis and responsibility for people at their most vulnerable."
+    },
+    {
+      "id": "safety-first",
+      "name": "Safety first (ethics)",
+      "when": "Ethical dilemmas and 'what would you do' scenarios about patients.",
+      "steps": [
+        {
+          "label": "Safety",
+          "say": "Is anyone at immediate risk? Deal with that first."
+        },
+        {
+          "label": "Clarify",
+          "say": "What don't I know? Ask, don't assume. Hear the person out."
+        },
+        {
+          "label": "Options + pillars",
+          "say": "Weigh two or three options with autonomy, beneficence, non-maleficence and justice, and say who is affected."
+        },
+        {
+          "label": "Decision + senior",
+          "say": "Pick one, and say who you'd involve: a senior, the guidance, the law."
+        },
+        {
+          "label": "What I'd say",
+          "say": "One or two lines you'd actually say to the person."
+        }
+      ],
+      "signposts": [
+        "The first thing I'd check is...",
+        "Before deciding, I'd want to know...",
+        "On one hand... but on the other...",
+        "So on balance I'd...",
+        "What would change my mind is...",
+        "I'd say something like..."
+      ],
+      "example": "A patient asks me to keep a secret from their doctor. First I'd let them talk, but I wouldn't promise secrecy, because I can't judge on my own whether it affects their safety. I'd encourage them to tell the doctor and offer to be there. If it sounded like a risk to them or others, I'd tell the doctor and let them know I was doing it."
+    },
+    {
+      "id": "spies",
+      "name": "SPIES",
+      "when": "Concern about a colleague, friend, student or unsafe practice: drunk doctor, cheating, mistakes.",
+      "steps": [
+        {
+          "label": "Seek information",
+          "say": "What did I actually see? Don't jump to conclusions."
+        },
+        {
+          "label": "Patient safety",
+          "say": "Is a patient at risk right now? If so, act now."
+        },
+        {
+          "label": "Initiative",
+          "say": "Talk to the person privately first, if it's safe."
+        },
+        {
+          "label": "Escalate",
+          "say": "To the right senior: supervisor, consultant, personal tutor."
+        },
+        {
+          "label": "Support",
+          "say": "They may be struggling. Point them to help, and look after yourself too."
+        }
+      ],
+      "signposts": [
+        "Before anything I'd want to be sure what I saw...",
+        "The priority is the patients...",
+        "I'd speak to them privately first...",
+        "If that didn't resolve it, I'd go to...",
+        "I'd also want to support them, because..."
+      ],
+      "example": "If a colleague smelled of alcohol before a shift, patient safety comes first, so they shouldn't see patients. I'd speak to them privately, and if they still meant to work I'd tell the senior in charge. I'd also check they're okay, because it might be a sign they're struggling."
+    },
+    {
+      "id": "spikes",
+      "name": "SPIKES",
+      "when": "Role-play with a simulated patient: breaking bad news, an angry or upset person, explaining something.",
+      "steps": [
+        {
+          "label": "Setting",
+          "say": "Private, sit down, introduce yourself, check who they want there."
+        },
+        {
+          "label": "Perception",
+          "say": "'What do you understand so far?'"
+        },
+        {
+          "label": "Invitation",
+          "say": "'How much detail would you like?'"
+        },
+        {
+          "label": "Knowledge",
+          "say": "Warning shot, then small chunks in plain words. No jargon."
+        },
+        {
+          "label": "Emotions",
+          "say": "Pause. Name the feeling. Silence is fine."
+        },
+        {
+          "label": "Summary",
+          "say": "Recap, a next step, questions, and who they can contact."
+        }
+      ],
+      "signposts": [
+        "Hi, I'm..., is it okay if we sit down?",
+        "Can you tell me what you know so far?",
+        "I'm afraid I have some difficult news...",
+        "That sounds really hard.",
+        "Just to check I've explained it well...",
+        "What questions do you have?"
+      ],
+      "example": "Hi, I'm [your name]. Is it okay if we sit down somewhere quiet? Can you tell me what you've been told so far? I'm afraid I've got some disappointing news... I can see that's really upsetting. Take your time. What would help most right now?"
+    },
+    {
+      "id": "fact-sides-view",
+      "name": "Fact, Both sides, My view",
+      "when": "NHS and hot topics: 'should X be allowed', 'what do you think about', medical news.",
+      "steps": [
+        {
+          "label": "Fact",
+          "say": "One accurate fact, with a date if you can."
+        },
+        {
+          "label": "Both sides",
+          "say": "The strongest point for, then the strongest point against."
+        },
+        {
+          "label": "My view",
+          "say": "Take a position: 'on balance I think...'"
+        },
+        {
+          "label": "What it means for patients",
+          "say": "Bring it back to patients and doctors."
+        }
+      ],
+      "signposts": [
+        "As I understand it...",
+        "The case for is...",
+        "But the worry is...",
+        "So on balance I think...",
+        "For patients that would mean..."
+      ],
+      "example": "England moved to an opt-out organ donation system in May 2020. It's meant to increase the number of donors, but families can still decline, and some people don't know the law changed. On balance I support it, as long as families are well informed, because more transplants save lives."
+    },
+    {
+      "id": "feature-evidence-fit",
+      "name": "Feature, My evidence, Why it fits",
+      "when": "Why Manchester, why this course, how do you learn best.",
+      "steps": [
+        {
+          "label": "Feature",
+          "say": "A specific feature of Manchester, from the official course pages."
+        },
+        {
+          "label": "My evidence",
+          "say": "A real story of yours that shows the feature suits you."
+        },
+        {
+          "label": "Why it fits",
+          "say": "Link it to how you learn or the doctor you want to be."
+        }
+      ],
+      "signposts": [
+        "What draws me is...",
+        "I know that suits me because...",
+        "That's why I think I'd thrive here..."
+      ],
+      "example": "Two things draw me to Manchester: team-based, themed-case learning, and clinical contact from Year 1. I learn best with others, like when I lead cadets through exercises, and my radiology placement showed me how much I learn by being around patients."
+    },
+    {
+      "id": "data-read",
+      "name": "Read, Spot, Explain, Limit",
+      "when": "Spoken numbers or statistics: risk, graphs described aloud, 'what does this tell you'.",
+      "steps": [
+        {
+          "label": "Read",
+          "say": "Say back what the numbers show in plain words."
+        },
+        {
+          "label": "Spot",
+          "say": "The key pattern or the size of the difference: relative vs absolute."
+        },
+        {
+          "label": "Explain",
+          "say": "Possible reasons, including chance and confounders."
+        },
+        {
+          "label": "Limit",
+          "say": "What you'd want to know before acting: sample size, who was studied."
+        }
+      ],
+      "signposts": [
+        "So what this shows is...",
+        "The key thing is...",
+        "One explanation could be...",
+        "Before I'd trust it, I'd want to know..."
+      ],
+      "example": "If a drug cuts risk from 2% to 1%, that's a 50% relative reduction, but only 1 percentage point in absolute terms, so you'd treat 100 people to prevent one event. I'd want to know the side effects and who was in the trial."
+    }
+  ],
+  "stations": [
+    {
+      "id": "mot-01",
+      "type": "motivation",
+      "title": "Why medicine?",
+      "prompt": "Why do you want to study medicine?",
+      "followups": [
+        "What did the doctor do that stayed with you most?",
+        "Why not just be a scientist?",
+        "What will you find hardest about being a doctor?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "A short, real spark",
+        "Something you did to test it (placement)",
+        "Awareness of the hard side",
+        "A specific reason that fits you"
+      ],
+      "medicineLink": "Doctors combine scientific reasoning with responsibility for vulnerable people. Show you want both.",
+      "modelAnswer": "There are really three parts to it. The first is when I was about nine and struggling to breathe. A doctor calmed me down by slowing her own breathing so I could copy her. She was clearly sure of what she was doing, but still gentle, and once I relaxed, my mum did too. That was the start, but a childhood memory isn't enough on its own, so the second part was testing it. On placement I followed a patient's treatment: the doctor working through their concerns, choosing the next test based on the last result, and explaining it all with patience. I also saw the hard side, a patient in pain getting worse while the team waited for results. That made me more sure, not less. So the third part is the reason. Medicine combines the analysis I've enjoyed since biology with responsibility for people when they're most vulnerable, and I want both.",
+      "storyIds": [
+        "spark-breathing",
+        "placement-journey",
+        "waiting-results"
+      ]
+    },
+    {
+      "id": "mot-02",
+      "type": "motivation",
+      "title": "Why not nursing?",
+      "prompt": "Why medicine and not nursing?",
+      "followups": [
+        "Wouldn't nursing give you more of the caring side?",
+        "What does a nurse do that a doctor can't?",
+        "How would you treat a nurse who questioned your decision?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "Genuine respect for nursing",
+        "What you saw nurses do",
+        "What specifically draws you to the doctor's role",
+        "Teamwork between them"
+      ],
+      "medicineLink": "Patient care depends on doctors and nurses working as equals with different roles.",
+      "modelAnswer": "I have a lot of respect for nursing, and on placement I saw how much the two roles depend on each other. The nurses were often the ones comforting patients and giving out medication, so much of the day-to-day care rested on them. So it isn't that one role cares more. What pulled me towards medicine was a different part of what I saw: the doctor working through a patient's symptoms, deciding the next test based on the last result, and then explaining it all patiently. That loop of reasoning, deciding and explaining is the part I want to be responsible for. I enjoy understanding what's actually going on in the body, and I want that to lead to decisions for a patient. So for me it's about which responsibility I want, and either way I'd be working closely with nurses.",
+      "storyIds": [
+        "placement-journey"
+      ]
+    },
+    {
+      "id": "mot-03",
+      "type": "motivation",
+      "title": "Why not research science?",
+      "prompt": "If you love biology, why not become a research scientist?",
+      "followups": [
+        "Would you consider an MB-PhD?",
+        "What research interests you?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "Respect for research",
+        "The patient-facing part you want",
+        "An example of science used at the bedside",
+        "Openness to research within medicine"
+      ],
+      "medicineLink": "Doctors apply science to one person in front of them, under uncertainty.",
+      "modelAnswer": "I do enjoy the science, and research is where new treatments come from, so I'd never dismiss it. The difference for me is who the science is for. On placement I saw it used for one person in front of you: a doctor choosing the next test based on the last result, then explaining it to a worried patient. That mix of reasoning and responsibility is what I want. My EPQ on air pollution and asthma in London has shown me I enjoy asking research questions too, so I'd be interested in keeping some research in my career, maybe through intercalating. But I'd want it to start from patients, the way my EPQ started from my own asthma. So for me it isn't science or medicine. Medicine is where I get both.",
+      "storyIds": [
+        "placement-journey",
+        "epq-asthma"
+      ]
+    },
+    {
+      "id": "mot-04",
+      "type": "motivation",
+      "title": "Hardest part of being a doctor",
+      "prompt": "What do you think will be the hardest part of being a doctor?",
+      "followups": [
+        "How will you cope with that?",
+        "What support exists for doctors?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "A realistic challenge",
+        "Something you've seen",
+        "A coping strategy",
+        "Knowing where to find support"
+      ],
+      "medicineLink": "Burnout and emotional load are real. Self-awareness and support matter.",
+      "modelAnswer": "I think it's carrying uncertainty while someone else is suffering. On my radiology placement the team was in a separate room waiting for results, and I went with a nurse to check on the patient. They were in a lot of pain and getting worse. For me time felt like it had stopped, but for them every minute mattered. Doctors work in that gap all the time, and doing it day after day must be heavy. Two things help. From cadets, I know people look to whoever's leading for calm, so I'd want to stay steady in the moment, then talk it through with colleagues afterwards rather than carry it alone. And I'd keep the things that ground me, like rugby, and use the support that's there, like supervision and debriefs. Looking after yourself is part of being safe for patients.",
+      "storyIds": [
+        "waiting-results",
+        "night-nav",
+        "rugby-prop"
+      ]
+    },
+    {
+      "id": "mot-05",
+      "type": "motivation",
+      "title": "What makes a good doctor?",
+      "prompt": "What qualities make a good doctor, and which do you have?",
+      "followups": [
+        "Which quality do you most need to work on?",
+        "Can empathy be taught?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "Two or three qualities",
+        "Evidence from your own life",
+        "An honest area to develop",
+        "Link to patients"
+      ],
+      "medicineLink": "Good Medical Practice: knowledge, communication, teamwork, and trust.",
+      "modelAnswer": "I'd pick three: calm communication, teamwork, and honesty about what you don't know. Calm communication is the doctor who helped me breathe when I was nine. She was sure of herself but gentle, and she showed me what to do rather than just telling me. I've worked on that leading 69 cadets as a Flight Sergeant and presenting assemblies to over 350 students. For teamwork, in the front row everyone has a specific job and relies on the people next to them. For honesty, on placement I noticed a white mass on the slides that I didn't understand, and rather than stay quiet, I asked a junior doctor. As for what I'm still working on, it's planning. On a night navigation exercise I coped when our torches failed in the rain, but I should have planned for it. I'd rather prepare than just cope.",
+      "storyIds": [
+        "spark-breathing",
+        "flight-sergeant",
+        "house-official",
+        "rugby-prop",
+        "white-mass",
+        "night-nav"
+      ]
+    },
+    {
+      "id": "mot-06",
+      "type": "motivation",
+      "title": "Tell me about yourself",
+      "prompt": "Tell me a bit about yourself.",
+      "followups": [
+        "What does the AI society actually do?",
+        "What's the hardest part of leading 69 cadets?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Two or three things you do",
+        "What each taught you",
+        "A link to medicine",
+        "Keep it under a minute"
+      ],
+      "medicineLink": "Communication, pressure and looking out for others all transfer to medicine.",
+      "modelAnswer": "Outside my A-levels, the common thread is people and responsibility. At school I'm a House Official, so I plan and present assemblies to over 350 students and get very different personalities working together for House Music and Drama. Outside school I'm a Flight Sergeant in the Air Cadets, directly accountable for 69 cadets, from marksmanship and radio training to their welfare and attendance. I'm also in the Cadet 100, after placing among the top 100 marksmen across the Corps, which taught me to stay focused when it counts. I play loosehead prop for Blackheath and coach younger players there. And I co-founded my school's AI society, because I'm curious about how technology can be used ethically in medicine. Overall, these have taught me to communicate, handle pressure and look out for other people, and that's what I want to bring to medicine.",
+      "storyIds": [
+        "house-official",
+        "flight-sergeant",
+        "cadet-100",
+        "rugby-prop",
+        "coaching",
+        "ai-society"
+      ]
+    },
+    {
+      "id": "mot-07",
+      "type": "motivation",
+      "title": "What did work experience teach you?",
+      "prompt": "What was the most important thing you learned from your work experience?",
+      "followups": [
+        "What surprised you?",
+        "What did you see that you didn't like?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "One specific moment",
+        "What you observed doctors do",
+        "The lesson",
+        "How it changed your view"
+      ],
+      "medicineLink": "Reflection on placement shows insight, not just attendance.",
+      "modelAnswer": "The biggest thing was that asking costs very little when you're unsure. On my radiology placement I was looking through slides and noticed a white mass nobody had mentioned. I was the most junior person there and didn't know what it was, so I was really hesitant. I didn't want to interrupt the whole MDT, so I quietly asked a junior doctor who was sitting in. They flagged it to a radiologist, and it was later confirmed as the root of the problem. What that taught me is that speaking up doesn't mean being certain. It means getting your concern to someone who can judge it. The right person matters, but being junior is no reason to stay quiet, and I think the best teams are the ones that make that easy.",
+      "storyIds": [
+        "white-mass"
+      ]
+    },
+    {
+      "id": "mot-08",
+      "type": "motivation",
+      "title": "The hardest thing you saw",
+      "prompt": "What was the hardest thing you saw on placement?",
+      "followups": [
+        "What could you actually do at that point?",
+        "Did you talk to the patient?",
+        "How did you feel afterwards?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "The moment, described honestly",
+        "How the patient was affected",
+        "Your feelings",
+        "What it showed you about medicine"
+      ],
+      "medicineLink": "Shows realistic insight into the pressure and the patient's experience.",
+      "modelAnswer": "The hardest part was the waiting. On my radiology placement the team was in a separate room waiting for results, and I went with a nurse to check on the patient. They were in a lot of pain and getting worse. What struck me was that the same wait felt completely different depending on where you stood. For me, time felt like it had stopped. For the patient, every minute mattered. It showed me how much depends on getting the answer quickly and getting it right, and how much it matters that someone, like that nurse, is with the patient while the answer comes. Honestly, it made me more sure about medicine, not less. I want to be the person who can act on that responsibility, not just watch it.",
+      "storyIds": [
+        "waiting-results"
+      ]
+    },
+    {
+      "id": "mot-09",
+      "type": "motivation",
+      "title": "Where do you see yourself?",
+      "prompt": "What kind of doctor do you see yourself becoming in fifteen years?",
+      "followups": [
+        "What if you don't get your first-choice specialty?",
+        "Would you work in a deprived area?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "Open-mindedness",
+        "A real interest, with a reason",
+        "The kind of doctor, not just the specialty"
+      ],
+      "medicineLink": "Medical school is for exploring. Show curiosity, not a fixed plan.",
+      "modelAnswer": "Honestly, I want to keep an open mind, because I haven't seen most specialties yet. What I'm surer of is the kind of doctor I want to be: calm and clear, like the doctor who helped me breathe when I was nine. There are a few areas I'm curious about. My own asthma and my EPQ on air pollution in London have got me interested in the lungs and in public health, because so much of it comes down to where people live. On placement I was curious enough about a scan to ask about a white mass nobody had mentioned. And through co-founding our AI society, I'm interested in how technology could support diagnosis safely. In fifteen years I'd hope to be someone patients trust and juniors find easy to ask. But I'd rather let placements show me where.",
+      "storyIds": [
+        "spark-breathing",
+        "epq-asthma",
+        "white-mass",
+        "ai-society"
+      ]
+    },
+    {
+      "id": "exp-01",
+      "type": "experience",
+      "title": "Resilience",
+      "prompt": "Tell me about a time you showed resilience.",
+      "followups": [
+        "Why didn't you just call for help straight away?",
+        "How did you feel?",
+        "How will you look after your own wellbeing at medical school?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "A real setback",
+        "How you felt",
+        "What you did",
+        "What you learned for medicine"
+      ],
+      "medicineLink": "Doctors must stay steady under pressure and debrief afterwards.",
+      "modelAnswer": "For me, resilience is staying steady when things go wrong. I was section commander on a night navigation exercise with new recruits. It rained, our torches weren't water resistant, and we had almost no light. The recruits panicked and kept asking to call for help. I felt flustered too, but I knew that if I showed it, everyone would panic. So I stopped the group and told them we were in a controlled environment and help was there if we needed it, but we'd try our hardest first. We took bearings from landmarks using the roles we'd set up, and I did a roll call every few minutes so nobody drifted off. We reached the destination. What I took from it is that people borrow calm from whoever's leading, and knowing help is there lets you keep trying without being reckless. In medicine I want to be calm enough to decide and reassure, then talk it through with colleagues afterwards.",
+      "storyIds": [
+        "night-nav"
+      ]
+    },
+    {
+      "id": "exp-02",
+      "type": "experience",
+      "title": "Something went wrong",
+      "prompt": "Tell me about a time something went wrong. What did you learn?",
+      "followups": [
+        "What would you do differently?",
+        "Who else was involved?",
+        "How do doctors learn from mistakes?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Own the problem honestly",
+        "What you did in the moment",
+        "What you'd change next time",
+        "Link to learning from errors in medicine"
+      ],
+      "medicineLink": "Medicine learns from errors through reflection, not blame.",
+      "modelAnswer": "On a night navigation exercise I was section commander for new recruits. We hadn't expected rain, our torches weren't water resistant, and we ended up almost in the dark. The recruits panicked. I stayed steady, reassured them, and kept us moving with landmarks and regular roll calls, and we made it. But I don't see it as a success story, because the problem started with my planning. I hadn't checked the forecast, we had no waterproof or backup torches, and we'd never agreed what we'd do if the plan failed. Next time I'd do all three before setting off. What I learned is that coping well in the moment doesn't make up for poor preparation. Medicine works the same way. Checklists and escalation plans exist so you're not relying on calm alone, and you reflect honestly even when things turned out fine.",
+      "storyIds": [
+        "night-nav"
+      ]
+    },
+    {
+      "id": "exp-03",
+      "type": "experience",
+      "title": "Disagreement with a colleague",
+      "prompt": "Tell me about a time you disagreed with someone you were working closely with.",
+      "followups": [
+        "What if he'd refused?",
+        "Did the cadets still have to meet the standard?",
+        "What if a senior doctor disagreed with you?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Both views, described fairly",
+        "How you resolved it respectfully",
+        "The outcome",
+        "What you'd do differently"
+      ],
+      "medicineLink": "Healthy disagreement in teams improves care when handled respectfully.",
+      "modelAnswer": "I disagreed with another sergeant about how to run a night sentry exercise. He wanted to be stricter, with consequences if cadets missed details or enemies. I wanted to be more lenient so they could learn from their mistakes, because things stick when you understand why you got them wrong. I explained my reasoning, and we agreed to try it my way. The cadets made several mistakes on the first night, but they could see their own lapses, and they got a lot better over the next few nights. Looking back, though, the real problem wasn't strict versus lenient. We'd never agreed what the exercise was for. Next time I'd agree the aim and the standard with him beforehand, including what counts as a mistake, so we're working towards the same goal. I think it's the same in a clinical team: agree the plan for the patient first, and most disagreements get smaller.",
+      "storyIds": [
+        "sentry-disagreement"
+      ]
+    },
+    {
+      "id": "exp-04",
+      "type": "experience",
+      "title": "Speaking up as the junior",
+      "prompt": "Tell me about a time you spoke up when you were the most junior person.",
+      "followups": [
+        "What if you'd been wrong?",
+        "Would you speak up to a consultant?",
+        "What stops people speaking up in hospitals?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Why it was hard",
+        "How you chose who to ask",
+        "The outcome",
+        "Link to patient safety culture"
+      ],
+      "medicineLink": "Speaking up is a GMC duty and a key part of patient safety culture.",
+      "modelAnswer": "On my radiology placement I was looking through slides while the MDT were discussing a case, and I noticed a white mass nobody had mentioned. I was really hesitant. I was the most junior person in the room and I didn't know what it was. But I was genuinely curious. I didn't want to disturb the whole MDT mid-discussion, so I quietly asked a junior doctor who was sitting in. They flagged it to a radiologist, and it was later confirmed as the root of the problem. What I took from it is that speaking up isn't about being sure you're right. It's about getting a concern to someone who can judge it. Asking costs very little, the right person matters, and being junior isn't a reason to stay quiet. That's what patient safety relies on.",
+      "storyIds": [
+        "white-mass"
+      ]
+    },
+    {
+      "id": "exp-05",
+      "type": "experience",
+      "title": "Leadership",
+      "prompt": "Tell me about a time you showed leadership.",
+      "followups": [
+        "What's the hardest part of leading 69 cadets?",
+        "What kind of leader are you?",
+        "When should a leader step back?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "A specific leadership moment",
+        "Actions, not titles",
+        "Looking after people",
+        "Reflection"
+      ],
+      "medicineLink": "Doctors lead teams and must stay calm and listen.",
+      "modelAnswer": "As a Flight Sergeant I'm directly accountable for 69 cadets, from their training to their welfare. A clear test of that was a night navigation exercise where I was section commander for new recruits. It rained, our torches weren't water resistant, and the recruits panicked. My job was to get everyone there safely. So I stopped the group, reassured them that help was there if we needed it, got everyone into the roles we'd agreed beforehand, and did roll calls every few minutes so nobody drifted off. We reached the destination. I learned two things about leading. First, people take their cue from you, so staying calm is part of the job. Second, leadership starts before the event, and I hadn't planned for the weather. Next time I would. I think leading a clinical team under pressure needs both.",
+      "storyIds": [
+        "flight-sergeant",
+        "night-nav"
+      ]
+    },
+    {
+      "id": "exp-06",
+      "type": "experience",
+      "title": "Teamwork and problem solving",
+      "prompt": "Tell me about a time you worked in a team to solve a problem.",
+      "followups": [
+        "What was your own part?",
+        "How did you keep track of the money?",
+        "What would you do differently?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "The team and your role",
+        "The problem",
+        "How you solved it, including asking for help",
+        "Result and reflection"
+      ],
+      "medicineLink": "Knowing when to ask for help is central to safe medicine.",
+      "modelAnswer": "I was on the lead team for our charity band night, with bands from our school and the girls' school down the road. I was involved in the funds, the tech and organising the venue. Just before the event, the amps wouldn't work with one of the electric guitars. Rather than guess, I went straight to the music department and asked a teacher, and together we got it working in time for the band to play. Overall we raised just under £7,000 for MSF, BHF and Sanctus. Looking back, the quick fix came from asking someone who knew more than me. Next time I'd ask everyone beforehand whether they have any specific tech needs. In medicine I think both halves matter: ask for help early, and check in advance so problems turn up before the patient's in front of you.",
+      "storyIds": [
+        "band-night"
+      ]
+    },
+    {
+      "id": "exp-07",
+      "type": "experience",
+      "title": "Communicating with different people",
+      "prompt": "Tell me about a time you had to adapt how you communicated.",
+      "followups": [
+        "How would you explain something to a frightened child?",
+        "What did coaching teach you?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Different audiences",
+        "What you changed",
+        "Result",
+        "Link to patients"
+      ],
+      "medicineLink": "Doctors adapt explanations to each patient's understanding.",
+      "modelAnswer": "Coaching has taught me this the most. I coach younger rugby players at Blackheath and help coach Year 8s in basketball. It's taught me to explain things clearly and be patient, and that if someone hasn't understood, it's my explanation that needs to change. That's quite different from presenting assemblies to over 350 students as a House Official, where it's about being clear and confident in front of a big group. And getting very different personalities working together for House Music and Drama is different again, because you have to work out what each person needs. I think patients need all three: plain explanations, patience, and someone who adapts to them rather than the other way round.",
+      "storyIds": [
+        "coaching",
+        "house-official"
+      ]
+    },
+    {
+      "id": "exp-08",
+      "type": "experience",
+      "title": "Working under pressure",
+      "prompt": "Tell me about a time you performed under pressure.",
+      "followups": [
+        "How do you manage nerves?",
+        "What happens when you don't perform?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "The pressure moment",
+        "Your technique",
+        "Result",
+        "Transfer to medicine"
+      ],
+      "medicineLink": "Emergencies need focus and calm.",
+      "modelAnswer": "Marksmanship is my clearest example. I was put in the Cadet 100 after placing among the top 100 marksmen across the Corps internationally. Shooting at that level comes down to staying focused when it counts, and that's what it taught me. But I've also seen what pressure looks like from the patient's side. When I was about nine and struggling to breathe, the doctor in front of me stayed calm enough to slow her own breathing so I could copy her. She was sure of herself and still gentle. That's the version of performing under pressure I want in medicine. It isn't just keeping my own focus on the task. It's staying calm enough that the patient can borrow some of it.",
+      "storyIds": [
+        "cadet-100",
+        "spark-breathing"
+      ]
+    },
+    {
+      "id": "exp-09",
+      "type": "experience",
+      "title": "Your EPQ",
+      "prompt": "Tell me about your EPQ. Why did you choose it?",
+      "followups": [
+        "What's your research question?",
+        "What have you found so far?",
+        "How would you judge whether a source is reliable?"
+      ],
+      "framework": "seer",
+      "mustCover": [
+        "Personal reason",
+        "Public health link",
+        "What you've learned about research",
+        "Don't claim findings yet"
+      ],
+      "medicineLink": "Environment shapes health. Doctors can push for prevention.",
+      "modelAnswer": "I chose it because of my own asthma diagnosis. I wanted to understand what causes it and what makes it worse, and that led me to air pollution in London. The Ella Kissi-Debrah case made it real for me. She was a nine-year-old with asthma in London, and in 2020 an inquest found air pollution contributed to her death, the first time that had been recorded in the UK. The project is still in progress, so I don't want to claim findings yet. But it's already changed how I think about illness. Some of what makes a patient worse is decided by the street they live on, and an inhaler can't fix that. So I see a doctor's role as including prevention and speaking up for public health, not only treatment.",
+      "storyIds": [
+        "epq-asthma"
+      ]
+    },
+    {
+      "id": "exp-10",
+      "type": "experience",
+      "title": "Caring responsibility",
+      "prompt": "Tell me about a time you looked after someone's welfare.",
+      "followups": [
+        "How do you know when someone isn't okay?",
+        "What would you do if a cadet told you something worrying?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Responsibility for others",
+        "Noticing and acting",
+        "Boundaries and escalation",
+        "Link to patient care"
+      ],
+      "medicineLink": "Caring includes spotting when someone is struggling and knowing when to escalate.",
+      "modelAnswer": "As a Flight Sergeant I'm responsible for 69 cadets' welfare as well as their training, which means keeping an eye on attendance and how people are doing, not just how they perform. A clear example was a night navigation exercise. It was raining, our torches weren't water resistant, and the new recruits were scared and wanted to call for help. So I dealt with that first. I stopped the group and told them help was there if we needed it, then kept a roll call going every few minutes so nobody got left behind in the dark. We all got there. The other part of welfare is knowing your limits. If a cadet told me something serious, I'd pass it to the adult staff, because that's what safeguarding is for. Medicine is the same: you care for the person in front of you, and you know when to bring someone else in.",
+      "storyIds": [
+        "flight-sergeant",
+        "night-nav"
+      ]
+    },
+    {
+      "id": "eth-01",
+      "type": "ethics",
+      "title": "Gillick: 14-year-old wants contraception",
+      "prompt": "A 14-year-old girl asks her GP for the contraceptive pill and doesn't want her parents told. What should the GP do?",
+      "followups": [
+        "What if she was 12?",
+        "What if her partner is 25?",
+        "Should the GP try to involve her parents?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Safeguarding check (age and situation of partner, coercion)",
+        "Gillick competence and the Fraser guidelines",
+        "Encourage, don't force, parental involvement",
+        "Confidentiality unless there's a risk of serious harm"
+      ],
+      "medicineLink": "Under-16s can consent if Gillick competent. The Fraser guidelines apply to contraception specifically.",
+      "modelAnswer": "The first thing I'd want to check is that she's safe. Is the relationship consensual, and how old is her partner? If there were signs of exploitation, that becomes a safeguarding issue that overrides confidentiality. If not, in England the GP would assess whether she's Gillick competent, meaning she understands the advice and its risks. For contraception there are the Fraser guidelines too: she can't be persuaded to tell her parents, she's likely to have sex anyway, her health would suffer without it, and it's in her best interests. The GP should encourage her to involve her parents, but if she meets those criteria, I think they should prescribe and keep it confidential, because otherwise she may just not come back, and she'd be at more risk.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-02",
+      "type": "ethics",
+      "title": "Jehovah's Witness refuses blood",
+      "prompt": "An adult Jehovah's Witness who has lost a lot of blood refuses a transfusion. What would you do?",
+      "followups": [
+        "What if they were unconscious?",
+        "What if it was their 8-year-old child?",
+        "What if you suspect family pressure?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Assess capacity",
+        "Make sure the decision is informed and voluntary",
+        "Respect a capacitous refusal",
+        "Alternatives (cell salvage, iron, volume expanders)",
+        "Check for an advance decision"
+      ],
+      "medicineLink": "Adults with capacity can refuse even life-saving treatment (autonomy).",
+      "modelAnswer": "The priority is to keep them as safe as possible while making sure it's genuinely their decision. I'd want the team to check they have capacity: can they understand, retain and weigh up the information, and communicate a choice? I'd want to see them privately, away from family, to be sure there's no pressure. If they have capacity, the refusal has to be respected, even if they might die. That's hard, but forcing treatment would be assault. What we can do is offer every alternative they'll accept, like fluids, medicines to reduce bleeding, or cell salvage, and keep talking. If they were unconscious, the team would check for a valid advance decision. For a child, it's different, and the court can authorise blood in their best interests.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-03",
+      "type": "ethics",
+      "title": "Confidentiality: epileptic driver",
+      "prompt": "A patient with uncontrolled epilepsy tells you they're still driving and won't tell the DVLA. What should happen?",
+      "followups": [
+        "When can a doctor break confidentiality?",
+        "Should you tell the patient first?",
+        "What about a patient who is HIV positive and won't tell their partner?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Risk to the public",
+        "Try persuasion first",
+        "GMC guidance: tell the DVLA if they keep driving",
+        "Tell the patient before disclosing",
+        "Record it"
+      ],
+      "medicineLink": "Confidentiality isn't absolute. Disclosure can be justified in the public interest.",
+      "modelAnswer": "This is a real risk to the patient and to the public, so I don't think it can just be left. Confidentiality matters a lot, because patients need to trust us. So first the doctor would explain clearly that it's the patient's legal duty to tell the DVLA, and why: if they have a seizure at the wheel, they could kill someone. Most people will listen. But if they keep driving, GMC guidance says the doctor should tell the DVLA, ideally letting the patient know first, and document it. On balance I agree with that, because the risk to others outweighs the breach of confidence. As a student, I'd raise it with the doctor I'm working with rather than act alone.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-04",
+      "type": "ethics",
+      "title": "Montgomery: consent and risks",
+      "prompt": "A surgeon doesn't mention a 1% risk of a serious complication because they think it'll scare the patient. Is that okay?",
+      "followups": [
+        "What is a 'material risk'?",
+        "What was the Montgomery case?",
+        "How do you explain risk to someone with low health literacy?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Informed consent",
+        "Montgomery 2015: material risk to this patient",
+        "Patients decide what matters",
+        "Explain clearly and check understanding"
+      ],
+      "medicineLink": "Since Montgomery (2015), doctors must disclose risks a reasonable patient, or this patient, would find significant.",
+      "modelAnswer": "No, I don't think it is. It's well meant, but it takes the decision away from the patient. Since the Montgomery case in 2015, doctors have to tell patients about any material risk, meaning one that a reasonable person in their position would want to know, or that this particular patient would care about. In Montgomery, a diabetic mother wasn't told about the risk of shoulder dystocia, and the court said she should have been. A 1% risk of something serious could easily matter to someone. The answer is to explain it calmly, in plain language, with alternatives including doing nothing, and check they've understood, rather than hold it back.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-05",
+      "type": "ethics",
+      "title": "Capacity: refusing treatment",
+      "prompt": "An elderly man with mild dementia refuses to go into hospital for his chest infection. His daughter insists he should go. What do you do?",
+      "followups": [
+        "Does dementia mean he lacks capacity?",
+        "What is 'best interests'?",
+        "What if he had a Lasting Power of Attorney?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Assess how unwell he is",
+        "Assume capacity: Mental Capacity Act 2005",
+        "Capacity is decision-specific",
+        "Best interests if he lacks capacity, involving family",
+        "Check for an LPA or advance decision"
+      ],
+      "medicineLink": "MCA 2005: presume capacity, support the decision, unwise doesn't mean incapable, best interests, least restrictive.",
+      "modelAnswer": "First I'd want to know how unwell he is, because if he's deteriorating quickly that changes the urgency. Then the key thing is that dementia doesn't automatically mean he lacks capacity. In England, under the Mental Capacity Act, we start by assuming he has it, and it's specific to this decision. Can he understand what we're saying, retain it, weigh it up, and tell us his choice? I'd also want to know why he's refusing. Maybe he's scared of hospital. If he has capacity, his choice stands, even if his daughter disagrees, but we could offer treatment at home. If he lacks capacity, we decide in his best interests, involving his daughter and what he would have wanted.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-06",
+      "type": "ethics",
+      "title": "Colleague smells of alcohol",
+      "prompt": "You're a junior doctor and you notice a colleague smells of alcohol before a shift. What would you do?",
+      "followups": [
+        "What if they were your friend?",
+        "What if they were your consultant?",
+        "What if it happened again a week later?"
+      ],
+      "framework": "spies",
+      "mustCover": [
+        "Check what you've observed",
+        "Patient safety first: they shouldn't see patients",
+        "Speak to them privately",
+        "Escalate to the senior",
+        "Support: occupational health, they may be struggling"
+      ],
+      "medicineLink": "GMC: you must act if patient safety is at risk. A doctor's health problem is also a welfare issue.",
+      "modelAnswer": "Patient safety has to come first, so the main thing is they shouldn't be seeing patients while they might be impaired. I'd want to be sure of what I'd noticed, so I'd speak to them privately and kindly. Maybe there's an explanation, like mouthwash. But if they seemed impaired, or still planned to work, I'd go straight to the senior in charge, even if they were a friend. That isn't about getting them in trouble. Doctors who drink before work are often struggling with something, so I'd want them to get support from occupational health or the practitioner health service. I'd also make sure I wasn't the only one carrying it, and talk to my own supervisor.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-07",
+      "type": "ethics",
+      "title": "Friend cheating on an exam",
+      "prompt": "You see a fellow medical student cheating in an exam. What do you do?",
+      "followups": [
+        "Why does it matter in medicine?",
+        "What if they say they're struggling at home?",
+        "Would you report a best friend?"
+      ],
+      "framework": "spies",
+      "mustCover": [
+        "Be sure what you saw",
+        "Probity matters because patients trust doctors' competence",
+        "Talk to them first",
+        "Escalate if needed",
+        "Support for their underlying struggle"
+      ],
+      "medicineLink": "Honesty (probity) is core to GMC fitness to practise. An exam is a check on patient safety.",
+      "modelAnswer": "I'd first make sure I'd really seen what I thought I had, because accusing someone wrongly is serious too. If I was sure, I'd talk to them privately and ask what's going on. Often people cheat because they're overwhelmed. But I'd also be honest: exams in medicine exist so patients can trust that doctors know what they're doing, and honesty is a big part of being fit to practise. I'd encourage them to go to the course team themselves and get support, and if they didn't, I'd raise it with a personal tutor. It's hard if they're a friend, but covering for them wouldn't really be helping them or their future patients.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-08",
+      "type": "ethics",
+      "title": "You made a mistake",
+      "prompt": "As a junior doctor, you realise you gave a patient the wrong dose of a medicine. What do you do?",
+      "followups": [
+        "What is the duty of candour?",
+        "Should you apologise if it might be used against you?",
+        "How does the NHS learn from errors?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Check the patient and act on harm now",
+        "Tell a senior immediately",
+        "Be open and apologise: duty of candour",
+        "Report it (incident reporting)",
+        "Reflect and learn"
+      ],
+      "medicineLink": "Duty of candour: be open and honest when things go wrong. Apologising isn't admitting legal liability.",
+      "modelAnswer": "The first thing is the patient's safety: check how they are, and get a senior involved straight away so any harm is dealt with. Then I'd be honest with the patient, explaining what happened and apologising. Doctors have a professional duty of candour, and saying sorry isn't the same as admitting legal liability. I'd report it through the hospital's incident system, not to blame anyone, but because errors often come from systems, like similar-looking drugs or a rushed handover. Finally, I'd reflect on it with my supervisor. It would feel awful, but hiding it would be far worse, because trust is everything in medicine.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-09",
+      "type": "ethics",
+      "title": "Patient asks you to keep a secret",
+      "prompt": "As a medical student, a patient tells you something and asks you not to tell the doctors. What do you do?",
+      "followups": [
+        "What if it was about self-harm?",
+        "What if it was something minor?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Don't promise secrecy",
+        "Let them talk",
+        "Encourage them to tell the team",
+        "Escalate if there's risk, and tell them you're doing it"
+      ],
+      "medicineLink": "Students are part of the care team. Confidentiality is shared within the team, not with outsiders.",
+      "modelAnswer": "The first thing I'd do is let them talk, but I wouldn't promise to keep it secret, because as a student I can't judge on my own whether it affects their safety. I'd gently explain that, and that anything they tell me stays within the team looking after them. I'd encourage them to tell the doctor themselves and offer to be there when they do. If it sounded like a risk to them or anyone else, I'd tell the doctor straight away and let the patient know I was doing it, so they don't feel betrayed. Being honest about what I can and can't keep is better than breaking a promise later.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-10",
+      "type": "ethics",
+      "title": "Rationing: who gets the bed?",
+      "prompt": "There's one ICU bed and two patients who need it: a 30-year-old injured while drunk-driving, and a 75-year-old with pneumonia. Who should get it?",
+      "followups": [
+        "Should lifestyle affect treatment?",
+        "Who should make that decision?",
+        "Is age a fair factor?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Justice: decide on clinical need and benefit",
+        "Don't judge on blame or social worth",
+        "Seniors and clinical criteria make the decision",
+        "Look for other options (transfer)"
+      ],
+      "medicineLink": "Justice means allocating by clinical need and likelihood of benefit, not by moral judgement.",
+      "modelAnswer": "I don't think the decision should be about who deserves it more. Doctors aren't there to judge how someone got ill, otherwise we'd be refusing smokers or rugby players. The fair way is clinical: who needs it most urgently and who's most likely to benefit, based on things like how sick they are and how likely ICU is to help. Age by itself isn't a fair reason, although overall health might affect benefit. In reality, a senior ICU consultant would make the call, and the team would look for alternatives, like transferring one patient to another hospital. So my answer is: whoever benefits most clinically, decided by seniors, without judging them.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-11",
+      "type": "ethics",
+      "title": "Assisted dying",
+      "prompt": "Should assisted dying be legal in the UK?",
+      "followups": [
+        "What safeguards would you want?",
+        "How might it affect the doctor-patient relationship?",
+        "What about palliative care?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "Current law: assisting suicide is illegal in England and Wales",
+        "The 2025 bill, which fell in the Lords in 2026",
+        "Autonomy and relief of suffering",
+        "Risks to vulnerable people, and palliative care",
+        "A balanced but clear view"
+      ],
+      "medicineLink": "Raises autonomy vs protecting the vulnerable, and doctors' role and conscience.",
+      "modelAnswer": "It's one of the most difficult questions in medicine. Right now, assisting suicide is a crime in England and Wales. MPs voted in 2025 to back a bill allowing it for terminally ill adults, but it ran out of time in the Lords in 2026, and a new bill was defeated in the Commons in September 2026. Scotland's Parliament voted down its own bill in March 2026. The case for it is autonomy: people with a few months to live should be able to choose how they die, and avoid suffering. The worry is pressure on vulnerable people, feeling like a burden, and the fact that palliative care isn't equally good everywhere. On balance, I can see the case for it for terminally ill adults with capacity, but only with strong safeguards, the right for doctors to opt out, and proper investment in palliative care, so nobody chooses it because the care isn't there.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-12",
+      "type": "ethics",
+      "title": "16-year-old refuses treatment",
+      "prompt": "A 16-year-old refuses a life-saving operation that their doctors recommend. What happens?",
+      "followups": [
+        "Is it different from a 16-year-old consenting?",
+        "What would you say to the parents?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "16-17s are presumed able to consent (Family Law Reform Act 1969, and the MCA applies)",
+        "A refusal of life-saving treatment can be overridden by the court",
+        "Explore the reasons",
+        "Involve family, seniors and possibly the court"
+      ],
+      "medicineLink": "In England, the law treats consent and refusal differently for under-18s.",
+      "modelAnswer": "First I'd want to understand why they're refusing. It might be fear or a misunderstanding we can address. Legally, at 16 they can consent to treatment themselves. But in England, a refusal of life-saving treatment by someone under 18 can be overridden, usually by the court, because the law leans towards protecting life until adulthood. That doesn't mean we just ignore them. Their view matters a lot, and forcing treatment can be really harmful. So I'd want the team to spend time talking, involve their parents if they agree, get senior and legal advice, and only go to court as a last resort if their life is genuinely at risk.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-13",
+      "type": "ethics",
+      "title": "Patient wants antibiotics for a cold",
+      "prompt": "A patient demands antibiotics for what's clearly a viral cold. How do you handle it?",
+      "followups": [
+        "Why is antimicrobial resistance a big deal?",
+        "What if they threaten to complain?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Explore their concerns",
+        "Explain why antibiotics won't help and the harms",
+        "Antimicrobial resistance (justice to future patients)",
+        "Offer a plan and safety-netting"
+      ],
+      "medicineLink": "Non-maleficence and justice: unnecessary antibiotics cause side effects and resistance.",
+      "modelAnswer": "I'd start by finding out why they want antibiotics. Maybe they've got an important event, or last time antibiotics seemed to work. Then I'd explain kindly that a cold is caused by a virus, so antibiotics won't help and can cause side effects. They also feed antibiotic resistance, which means they might not work when someone really needs them. I wouldn't just say no and leave it there. I'd give them a plan, like rest, fluids and painkillers, and safety-netting: when to come back, like if they get short of breath. If they still disagreed, I'd stay polite and explain how they can get a second opinion, but I wouldn't prescribe something that isn't needed.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-14",
+      "type": "ethics",
+      "title": "Gifts from patients",
+      "prompt": "A grateful patient offers you, a junior doctor, an expensive watch. Should you accept?",
+      "followups": [
+        "What about a box of chocolates?",
+        "What if refusing would offend them?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Small gifts are usually fine",
+        "Large gifts can affect trust and judgement",
+        "GMC: don't let gifts affect care",
+        "Decline kindly and declare it"
+      ],
+      "medicineLink": "Probity: gifts mustn't affect, or appear to affect, how you treat patients.",
+      "modelAnswer": "I'd politely decline the watch. Small gifts like chocolates for the ward are usually fine, and refusing them could seem rude. But an expensive gift is different. It could make other patients feel they need to pay for good care, or make it look like it affects my judgement, and GMC guidance is clear that gifts shouldn't influence care. I'd thank them warmly, explain that I'm not allowed to accept something that valuable, and maybe suggest they write a card or donate to the hospital charity. I'd also tell my senior and follow the hospital's policy on declaring gifts.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-15",
+      "type": "ethics",
+      "title": "Social media",
+      "prompt": "A medical student posts photos from a placement on social media. What's the problem?",
+      "followups": [
+        "What if no patient is identifiable?",
+        "Can doctors share opinions online?"
+      ],
+      "framework": "spies",
+      "mustCover": [
+        "Patient confidentiality and consent",
+        "Professionalism applies online",
+        "Talk to the student first",
+        "Remove the posts; escalate if serious"
+      ],
+      "medicineLink": "GMC guidance applies on social media. Patients' trust depends on privacy.",
+      "modelAnswer": "The main problem is confidentiality. Even if a face isn't shown, something like a bed number, a screen in the background or the date could identify a patient, and they never agreed to it. It also affects trust: patients need to know they won't end up online. I'd speak to the student privately first, because they may not have realised, and ask them to take the posts down straight away. If there was identifiable patient information, or they refused, I'd let the placement lead know. GMC guidance applies to medical students too, so it's a good reminder that being a medical student doesn't stop when you leave the hospital.",
+      "storyIds": []
+    },
+    {
+      "id": "eth-16",
+      "type": "ethics",
+      "title": "Treating a family member",
+      "prompt": "Your mum asks you, a newly qualified doctor, to prescribe her sleeping tablets. What do you do?",
+      "followups": [
+        "What about an emergency?",
+        "Why does GMC guidance discourage it?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "GMC: avoid treating yourself or family except in emergencies",
+        "Objectivity and missing things",
+        "Point her to her GP",
+        "Explain kindly"
+      ],
+      "medicineLink": "Doctors should avoid treating people close to them because emotions affect objectivity.",
+      "modelAnswer": "I'd say no, kindly. GMC guidance says doctors should avoid treating themselves or people close to them wherever possible, except in an emergency. The reason is objectivity. I might not ask the awkward questions, I wouldn't have her full records, and sleeping tablets have real risks, like falls or dependence. There might also be something underneath, like anxiety or pain, that her GP is better placed to explore. So I'd explain that it's because I care about her that I want her seen properly, and help her get an appointment with her own GP.",
+      "storyIds": []
+    },
+    {
+      "id": "nhs-01",
+      "type": "nhs",
+      "title": "Biggest challenge facing the NHS",
+      "prompt": "What do you think is the biggest challenge facing the NHS?",
+      "followups": [
+        "How would you fix it?",
+        "What can a junior doctor do about it?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "One clear challenge, with a fact",
+        "Its causes",
+        "Its effect on patients",
+        "A realistic solution"
+      ],
+      "medicineLink": "Shows awareness of the system you'll work in.",
+      "modelAnswer": "I'd say demand outgrowing capacity, and it shows most in waiting lists, which in England have been above seven million for the last few years. There are a few causes: an ageing population with more long-term conditions, staff shortages and burnout, and social care struggling, so patients who are well enough to leave can't be discharged and beds stay full. The cost lands on patients, who often get sicker while they wait. On placement I saw how hard even a short wait was for a patient in pain who was getting worse. For them every minute mattered. There's no single fix. Funding helps in the short term, but I think the long-term answer is moving care into the community and towards prevention, which is the direction of the 10 Year Health Plan, while keeping the staff we have.",
+      "storyIds": [
+        "waiting-results"
+      ]
+    },
+    {
+      "id": "nhs-02",
+      "type": "nhs",
+      "title": "Founding principles of the NHS",
+      "prompt": "What are the founding principles of the NHS, and are they still realistic?",
+      "followups": [
+        "Should the NHS charge for anything?",
+        "What's in the NHS Constitution?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "Founded 5 July 1948, Aneurin Bevan",
+        "Meet everyone's needs, free at the point of use, based on clinical need not ability to pay",
+        "Pressures today",
+        "Your view"
+      ],
+      "medicineLink": "These principles underpin equity of access.",
+      "modelAnswer": "The NHS was founded on 5 July 1948, with Aneurin Bevan as health minister. The three core principles were that it meets everyone's needs, it's free at the point of use, and it's based on clinical need, not ability to pay. Some things like prescriptions and dental care in England do have charges, so it's not completely free. Today the pressure on funding is huge, and some people argue for charges or insurance. But on balance I think the principles are still right, because charging tends to put off the people who need care most. The challenge is making it sustainable, mainly through prevention and using resources well.",
+      "storyIds": []
+    },
+    {
+      "id": "nhs-03",
+      "type": "nhs",
+      "title": "Resident doctor strikes",
+      "prompt": "Is it ever right for doctors to go on strike?",
+      "followups": [
+        "How should patients be protected during a strike?",
+        "What are the doctors asking for?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "Context: resident doctors in England struck repeatedly from July 2025 over pay, until a deal in June 2026",
+        "Right to strike, staff retention",
+        "Harm to patients, cancelled appointments",
+        "Emergency cover and a clear view"
+      ],
+      "medicineLink": "Balancing duty to patients now against long-term workforce and patient safety.",
+      "modelAnswer": "It's a hard one. Resident doctors in England, the BMA's new name for junior doctors, went on strike several times from July 2025, mainly over pay, which they say has fallen in real terms since 2008. In June 2026 they accepted a government offer that ended the action. The case for striking is that if doctors leave for abroad or other careers, patients suffer in the long run. The case against is the immediate harm: thousands of cancelled appointments and longer waits. On balance, I think it can be justified as a last resort, as long as emergency and urgent care are protected, because doctors have rights as workers too. But it should always be the last option after negotiation.",
+      "storyIds": []
+    },
+    {
+      "id": "nhs-04",
+      "type": "nhs",
+      "title": "Opt-out organ donation",
+      "prompt": "What do you think of the opt-out system for organ donation?",
+      "followups": [
+        "Should families be able to override?",
+        "Should people who opt out be lower on transplant lists?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "England went opt-out in May 2020 (Max and Keira's Law)",
+        "More potential donors",
+        "Autonomy and awareness concerns",
+        "Families are still consulted"
+      ],
+      "medicineLink": "Shows beneficence against autonomy at the population level.",
+      "modelAnswer": "England moved to an opt-out system in May 2020, known as Max and Keira's Law, so adults are considered donors unless they've opted out, with some exceptions. Wales did it first, in 2015. The case for is that most people support donation but never register, so it could save more lives. The worries are that some people, especially in certain communities, might not know the law changed, and that it could feel like the state assumes ownership. In practice, families are still consulted. On balance, I support it, but it needs good public awareness so it's a real choice, and families should be supported in those conversations.",
+      "storyIds": []
+    },
+    {
+      "id": "nhs-05",
+      "type": "nhs",
+      "title": "AI in healthcare",
+      "prompt": "How do you think AI will change medicine?",
+      "followups": [
+        "Would you trust an AI diagnosis?",
+        "Who's responsible if AI gets it wrong?",
+        "Will AI replace doctors?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "Real uses: image analysis, admin, note-taking",
+        "Benefits: speed, workload",
+        "Risks: bias, errors, accountability, data privacy",
+        "Doctors stay responsible; human connection"
+      ],
+      "medicineLink": "Doctors will need to use AI critically and ethically.",
+      "modelAnswer": "I'm genuinely interested in this, which is partly why I co-founded our school's AI society. AI is already being used in areas like reading scans and helping with notes, which could save time and catch things people miss. On my radiology placement I noticed a white mass that nobody had mentioned, so I've seen how a finding can go unremarked. A second pair of eyes could help. But there are real risks. AI trained on biased data can work worse for some groups, it can be confidently wrong, and it's not always clear who's accountable when it fails. So on balance I think AI will support doctors rather than replace them. The doctor still has to check it, explain it to the patient and take responsibility, and patients will still want a person.",
+      "storyIds": [
+        "ai-society",
+        "white-mass"
+      ]
+    },
+    {
+      "id": "nhs-06",
+      "type": "nhs",
+      "title": "Health inequalities",
+      "prompt": "What are health inequalities, and what can doctors do about them?",
+      "followups": [
+        "Give an example in the UK.",
+        "Isn't it a political issue rather than a medical one?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "Definition: avoidable, unfair differences in health between groups",
+        "An example: the life expectancy gap between rich and poor areas",
+        "Causes: social determinants",
+        "What doctors can do"
+      ],
+      "medicineLink": "Where people live shapes their health as much as healthcare does.",
+      "modelAnswer": "Health inequalities are unfair, avoidable differences in health between groups of people. In England, people in the most deprived areas live several years less than those in the least deprived, and spend more of their lives in poor health. A lot of the cause sits outside the hospital: housing, income, education and air quality. That's what drew me to my EPQ on air pollution and asthma in London. The Ella Kissi-Debrah case showed how where a child lives can affect her lungs. So what can doctors do? They can't fix poverty, but they can make care easier to reach, use interpreters, ask about things like housing, and speak up for prevention. Some of it is political, but doctors see the effects first-hand, so I think they have a real role in pointing to the causes.",
+      "storyIds": [
+        "epq-asthma"
+      ]
+    },
+    {
+      "id": "nhs-07",
+      "type": "nhs",
+      "title": "Sugar tax and public health",
+      "prompt": "Should the government tax unhealthy food to reduce obesity?",
+      "followups": [
+        "Isn't that nanny state?",
+        "What else could work?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "The Soft Drinks Industry Levy (2018) led manufacturers to cut sugar",
+        "Obesity costs and health harms",
+        "Autonomy and the regressive effect on poorer people",
+        "A view: part of a wider approach"
+      ],
+      "medicineLink": "Prevention vs personal choice: public health ethics.",
+      "modelAnswer": "The UK introduced a tax on sugary drinks, the Soft Drinks Industry Levy, in 2018, and a lot of manufacturers reduced the sugar in their drinks to avoid it. So it can work. The case for wider taxes is that obesity drives diabetes, heart disease and some cancers, and costs the NHS billions. The case against is that it limits choice and hits poorer families hardest, because they spend more of their income on food. On balance, I support taxes that push companies to change their products, but alongside things that make healthy choices easier, like better school food, rather than just making life more expensive.",
+      "storyIds": []
+    },
+    {
+      "id": "nhs-08",
+      "type": "nhs",
+      "title": "Physician associates",
+      "prompt": "What do you know about physician associates, and the debate around them?",
+      "followups": [
+        "How should teams make sure roles are clear to patients?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "PAs are trained over two years after a degree and work under doctors' supervision",
+        "Benefits: workforce support",
+        "Concerns: patient confusion, scope, safety, training opportunities",
+        "2025 Leng review: renaming to 'physician assistant', clearer limits"
+      ],
+      "medicineLink": "Patients must know who's treating them. Clear roles keep teams safe.",
+      "modelAnswer": "Physician associates usually have a science degree and then train for two years, and they work under a doctor's supervision. They were introduced to help with workforce pressures. The controversy is that some patients didn't realise they weren't seeing a doctor, and some doctors worried about PAs working beyond their training or taking training opportunities. In 2025 an independent review, the Leng review, recommended renaming them 'physician assistants' and making their role clearer. My view is that they can be a valuable part of the team, but patients must always know who they're seeing, and the role has to be clearly defined and supervised, because that's about safety and trust.",
+      "storyIds": []
+    },
+    {
+      "id": "nhs-09",
+      "type": "nhs",
+      "title": "Prevention and smoking",
+      "prompt": "Should the sale of cigarettes be phased out for younger generations?",
+      "followups": [
+        "What about vaping?",
+        "Will it just create a black market?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "The Tobacco and Vapes Act 2026: no tobacco sales to anyone born on or after 1 January 2009",
+        "Smoking remains a leading cause of preventable death",
+        "Autonomy and black-market concerns",
+        "A view"
+      ],
+      "medicineLink": "Prevention is better than cure, which is a central NHS shift.",
+      "modelAnswer": "The Tobacco and Vapes Act 2026 means that anyone born on or after 1 January 2009 will never legally be able to buy tobacco. Smoking is still one of the biggest causes of preventable death and illness, so the case for it is strong: most smokers start as teenagers, and if a generation never starts, you prevent huge amounts of cancer and lung disease. The arguments against are personal freedom and the risk of a black market. On balance, I support it, because nicotine is addictive, so it's not really a free choice once you start, and it fits the move towards preventing illness rather than treating it. It will need proper enforcement, though.",
+      "storyIds": []
+    },
+    {
+      "id": "rp-01",
+      "type": "roleplay",
+      "title": "Breaking bad news: cancelled operation",
+      "prompt": "Role-play: you're a junior doctor. Tell Mr Patel (an actor) that his hip operation today has been cancelled because there are no beds.",
+      "followups": [
+        "How did you think that went?",
+        "What would you do differently?"
+      ],
+      "framework": "spikes",
+      "mustCover": [
+        "Introduce yourself; sit down",
+        "Check what he knows",
+        "Warning shot, then clear news",
+        "Apologise; acknowledge frustration",
+        "Plan: new date, pain relief, who to contact",
+        "Check understanding"
+      ],
+      "medicineLink": "Communication when things go wrong keeps trust, even when it's not your fault.",
+      "modelAnswer": "Hi Mr Patel, I'm [name], one of the junior doctors. Is it okay if I sit down? Can I just check what you've been told about today so far? ... Okay. I'm really sorry, but I've got some disappointing news. Your operation today has had to be cancelled, because there isn't a bed available for you after surgery. ... I can see that's really frustrating, especially after you've waited this long and prepared for today. That's completely understandable. What's worrying you most? ... I'll make sure you're prioritised for the next available date, and I'll check your pain relief is working in the meantime. Here's who to contact if things get worse. Just so I know I've explained it clearly, can you tell me what happens next?",
+      "storyIds": []
+    },
+    {
+      "id": "rp-02",
+      "type": "roleplay",
+      "title": "Angry relative",
+      "prompt": "Role-play: a daughter (actor) is angry that her father has been waiting six hours in A&E without seeing a doctor.",
+      "followups": [
+        "What made her calm down?",
+        "What if she'd become aggressive?"
+      ],
+      "framework": "spikes",
+      "mustCover": [
+        "Stay calm, don't argue",
+        "Listen fully",
+        "Acknowledge and apologise for the experience",
+        "Find out the facts; check if he's deteriorating",
+        "Explain honestly; give a next step",
+        "Your safety if she becomes aggressive"
+      ],
+      "medicineLink": "Defusing anger: listen, empathise, act. Patient safety comes first: is he getting worse?",
+      "modelAnswer": "Hi, I'm [name], I'm a student working with the team. I can see you're really upset. Would you like to tell me what's happened? ... Six hours is a really long time to wait, especially when you're worried about your dad, and I'm sorry you've been left without updates. Can I ask how he seems right now? Has anything changed, like his breathing or how alert he is? ... Okay. I don't want to promise something I can't deliver, but I will speak to the nurse in charge right now, make sure they know about these changes, and come back and tell you where he is in the queue. Is there anything else he needs right now, like water or pain relief?",
+      "storyIds": []
+    },
+    {
+      "id": "rp-03",
+      "type": "roleplay",
+      "title": "Explaining a simple concept",
+      "prompt": "Role-play: explain to a patient (actor) with newly diagnosed asthma how to use an inhaler and why it matters.",
+      "followups": [
+        "How did you check they understood?",
+        "What if they couldn't read English?"
+      ],
+      "framework": "spikes",
+      "mustCover": [
+        "Find out what they already know",
+        "Plain language and small chunks",
+        "Check understanding (teach-back)",
+        "Address worries",
+        "Safety-netting: when to get help"
+      ],
+      "medicineLink": "Patient education improves outcomes. Teach-back is the gold standard.",
+      "modelAnswer": "Hi, I'm [name], one of the medical students. Is it okay if I talk you through your inhalers? ... First, can I ask what you already know about asthma? ... That's a good start. So asthma means the airways in your lungs get sensitive and narrow, which is why you feel wheezy or tight in the chest. The blue inhaler is your reliever. It opens the airways quickly when you're struggling. If you're given a preventer, often a brown one, that calms the airways down over time, so you take it every day even when you feel fine. That's the bit people most often forget. Does any of that worry you? ... Would you mind showing me how you'd use it, just so I know I've explained it well? ... That's great. One important thing: if your reliever isn't helping, or you can't finish a sentence, call 999. Is there anything you'd like me to go over again?",
+      "storyIds": [
+        "spark-breathing",
+        "epq-asthma"
+      ]
+    },
+    {
+      "id": "rp-04",
+      "type": "roleplay",
+      "title": "Friend in difficulty",
+      "prompt": "Role-play: your friend and fellow student (actor) tells you they're behind on work and want to quit medicine.",
+      "followups": [
+        "When would you be worried enough to tell someone?",
+        "What support exists at university?"
+      ],
+      "framework": "spies",
+      "mustCover": [
+        "Listen without judging",
+        "Explore what's behind it",
+        "Check they're safe (mood, self-harm)",
+        "Point to support: personal tutor, wellbeing services, GP",
+        "Don't promise total secrecy if there's a risk"
+      ],
+      "medicineLink": "Medical students and doctors have high stress. Peer support and signposting save careers and lives.",
+      "modelAnswer": "Hey, thanks for telling me. That sounds like a lot. Do you want to tell me what's been going on? ... It sounds like you've been really overwhelmed, and that's not the same as not being cut out for medicine. Can I ask how you've been feeling in yourself, like sleeping and eating? Have you had any thoughts of harming yourself? ... Okay, thanks for being honest. I think talking to your personal tutor could really help, because they can sort extensions or support. Would you like me to come with you? And the student wellbeing service or your GP are there too. I'm not going to let you deal with this alone.",
+      "storyIds": []
+    },
+    {
+      "id": "rp-05",
+      "type": "roleplay",
+      "title": "Apologising for a mistake",
+      "prompt": "Role-play: you're a pharmacist's assistant. A customer (actor) was given the wrong tablets yesterday. Speak to them.",
+      "followups": [
+        "Why is being open important?",
+        "What happens next in the system?"
+      ],
+      "framework": "spikes",
+      "mustCover": [
+        "Check they're safe: did they take any?",
+        "Apologise sincerely",
+        "Explain honestly what happened, without blaming",
+        "What happens now: correct medicine, report it",
+        "Involve the pharmacist"
+      ],
+      "medicineLink": "Duty of candour in action.",
+      "modelAnswer": "Hello, I'm [name]. Thank you for coming back in. First, can I ask whether you've taken any of those tablets, and how you're feeling? ... Okay. I'm really sorry. You were given the wrong medicine yesterday, and that shouldn't have happened. I'm going to get the pharmacist now so they can check whether there's anything we need to do for your health, and we'll make sure you get the correct tablets today. We'll also report it properly so we can find out how it happened and stop it happening again. I completely understand if you're upset. Is there anything you'd like to ask me?",
+      "storyIds": []
+    },
+    {
+      "id": "rp-06",
+      "type": "roleplay",
+      "title": "Patient who won't take medication",
+      "prompt": "Role-play: a patient (actor) has stopped taking their blood pressure tablets. Find out why.",
+      "followups": [
+        "Would you try to persuade them?",
+        "What if they had capacity and still refused?"
+      ],
+      "framework": "spikes",
+      "mustCover": [
+        "Open questions; no lecturing",
+        "Ideas, concerns, expectations",
+        "Respect autonomy",
+        "Offer options (other drugs, lifestyle)",
+        "Agree a plan"
+      ],
+      "medicineLink": "Shared decision-making: patients have the final say if they have capacity.",
+      "modelAnswer": "Hi, I'm [name]. I noticed you've stopped your blood pressure tablets, and I just wanted to understand what's been going on. It's not to tell you off. ... Ah, so they were making you feel dizzy and tired. That sounds really unpleasant. What were you hoping would happen when you stopped? ... That makes sense. The worry with high blood pressure is that you can't feel it, but it slowly increases the risk of strokes and heart attacks. The good news is there are other tablets that might suit you better, and things like cutting salt can help too. Would you be open to talking to your doctor about trying a different one? It's your decision, and I want it to work for you.",
+      "storyIds": []
+    },
+    {
+      "id": "rp-07",
+      "type": "roleplay",
+      "title": "Calming a frightened child's parent",
+      "prompt": "Role-play: a parent (actor) is panicking because their child is struggling to breathe in the waiting room.",
+      "followups": [
+        "What's your first priority?",
+        "How do you calm someone down?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Get help immediately (safety first)",
+        "Stay calm yourself",
+        "Clear, short instructions",
+        "Reassure without false promises",
+        "Stay with them"
+      ],
+      "medicineLink": "Calm communication in an emergency. Escalation comes first.",
+      "modelAnswer": "Hi, I'm [name]. I'm getting a nurse for you right now. ... Help's on the way. While we wait, can you sit him upright on your lap? That makes breathing easier for him. Does he have asthma, or an inhaler with him? ... Okay, if he does, let's use it now. Any allergies I should tell them about? ... He'll copy you, so let's keep calm for him. Can we slow our breathing down together? Breathe in... and out. You're doing really well, both of you. ... The nurse is here now. I'll tell her what's happened, and you can stay right next to him.",
+      "storyIds": [
+        "spark-breathing"
+      ]
+    },
+    {
+      "id": "rp-08",
+      "type": "roleplay",
+      "title": "Interpreter and cultural sensitivity",
+      "prompt": "Role-play: a patient (actor) with limited English needs to understand they need a blood test. Their teenage son offers to interpret.",
+      "followups": [
+        "Why not use the son?",
+        "What if no interpreter is available?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Use a professional interpreter where possible",
+        "Risks of family interpreting: accuracy, confidentiality, burden on a child",
+        "Short, clear sentences",
+        "Check understanding",
+        "Respect their wishes"
+      ],
+      "medicineLink": "Equal access is part of justice. Professional interpreters reduce errors.",
+      "modelAnswer": "Thank you so much for offering to help. That's really kind. For something medical, though, we usually use a professional interpreter, because it's important that everything is translated exactly, and your mum might want some things to stay private. It also isn't fair to put that pressure on you. I'll get a telephone interpreter now. It only takes a few minutes. ... Hello, I'm [name]. I'd like to explain why we'd like to take a small blood sample. I'll keep my sentences short. Please stop me if anything's unclear. ... Could you tell me in your own words what the test is for? Do you have any questions?",
+      "storyIds": []
+    },
+    {
+      "id": "dat-01",
+      "type": "data",
+      "title": "Relative vs absolute risk",
+      "prompt": "A newspaper says a new drug 'halves the risk of heart attack'. In the trial, risk fell from 2% to 1%. How would you explain this to a patient?",
+      "followups": [
+        "What is 'number needed to treat'?",
+        "What else would you want to know?"
+      ],
+      "framework": "data-read",
+      "mustCover": [
+        "Relative risk reduction 50%",
+        "Absolute risk reduction 1 percentage point",
+        "NNT = 100",
+        "Side effects and trial population",
+        "Plain-language explanation"
+      ],
+      "medicineLink": "Explaining risk honestly is part of informed consent (Montgomery).",
+      "modelAnswer": "So the headline isn't wrong, but it's misleading. Going from 2% to 1% is a 50% relative drop, which sounds huge. But in absolute terms, it's only one percentage point. Put another way, if 100 people take the drug, about one heart attack is prevented, and 99 people either would have been fine anyway or still have one. That's called the number needed to treat. To explain it to a patient, I'd say something like: 'out of 100 people like you, about two would have a heart attack without it, and about one with it.' Before recommending it, I'd want to know the side effects and whether the trial included people like them.",
+      "storyIds": []
+    },
+    {
+      "id": "dat-02",
+      "type": "data",
+      "title": "Correlation vs causation",
+      "prompt": "Areas with more fast-food shops have higher rates of obesity. Does that mean fast food shops cause obesity?",
+      "followups": [
+        "How could you test it properly?",
+        "What is a confounder?"
+      ],
+      "framework": "data-read",
+      "mustCover": [
+        "Correlation isn't causation",
+        "Confounders: deprivation and income",
+        "Reverse causation",
+        "Better study designs"
+      ],
+      "medicineLink": "Doctors need to judge evidence critically before acting on it.",
+      "modelAnswer": "Not necessarily. It shows a link, but not that one causes the other. The most likely confounder is deprivation. Poorer areas tend to have more fast food shops, but also less money for healthy food, fewer safe places to exercise, and more stress, and all of those affect weight. It could also run partly the other way, with shops opening where the demand already is. To test it, you'd compare similar areas over time, or see what happens when an area restricts new outlets. It's the same problem I have to think about in my EPQ. Air pollution and asthma are linked, but polluted areas often differ in other ways too, so you have to be careful what you claim. So I'd say fast food probably plays some part, but this data alone can't prove it.",
+      "storyIds": [
+        "epq-asthma"
+      ]
+    },
+    {
+      "id": "dat-03",
+      "type": "data",
+      "title": "Screening test accuracy",
+      "prompt": "A screening test is 90% accurate. If someone tests positive, does that mean they have a 90% chance of having the disease?",
+      "followups": [
+        "Why do we screen if there are false positives?",
+        "What harms can screening cause?"
+      ],
+      "framework": "data-read",
+      "mustCover": [
+        "It depends on how common the disease is",
+        "False positives when a disease is rare",
+        "Example numbers",
+        "Harms: anxiety and overdiagnosis"
+      ],
+      "medicineLink": "Understanding screening helps you counsel patients honestly.",
+      "modelAnswer": "No, and that surprises a lot of people. It depends on how common the disease is. Say 1 in 100 people have it, and you test 1,000 people. About 10 have the disease, and the test catches 9. But of the 990 who don't, 10% test positive by mistake, which is about 99 people. So of roughly 108 positives, only 9 actually have it, which is less than 10%. That's why a positive screening test is usually followed by a more accurate test, and why screening can cause anxiety or overdiagnosis. I'd want to explain that carefully so patients don't panic.",
+      "storyIds": []
+    },
+    {
+      "id": "tw-01",
+      "type": "teamwork",
+      "title": "What makes a good team?",
+      "prompt": "What makes a team work well? Use an example.",
+      "followups": [
+        "What's the role of a leader?",
+        "How is a hospital team different from a sports team?"
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Clear roles",
+        "Trust and communication",
+        "Shared goal",
+        "An example from your life",
+        "Link to MDTs"
+      ],
+      "medicineLink": "MDTs depend on clear roles, trust and speaking up.",
+      "modelAnswer": "For me it comes down to three things: clear roles, trust, and making it safe to speak up. Rugby shows the first two clearly. As loosehead prop I rely on the people either side of me, and they rely on me. If one of us doesn't do our specific job, the scrum doesn't work. On placement I saw the same in a hospital team: the doctor working through results, the nurses comforting the patient and giving medication, and the team walking through findings together. The third one I learned as the most junior person in the room. I noticed a white mass on the slides that nobody had mentioned and quietly asked a junior doctor, who flagged it, and it turned out to be the root of the problem. A team where the junior person can't ask is a team that misses things.",
+      "storyIds": [
+        "rugby-prop",
+        "placement-journey",
+        "white-mass"
+      ]
+    },
+    {
+      "id": "tw-02",
+      "type": "teamwork",
+      "title": "A team member isn't pulling their weight",
+      "prompt": "You're in a group project and one member isn't doing their share. What would you do?",
+      "followups": [
+        "What if they're going through something at home?",
+        "When would you tell the supervisor?"
+      ],
+      "framework": "spies",
+      "mustCover": [
+        "Don't assume; find out why",
+        "Talk privately and kindly",
+        "Agree clear roles and deadlines",
+        "Escalate if it continues",
+        "Support"
+      ],
+      "medicineLink": "In clinical teams, unclear roles and silence lead to errors.",
+      "modelAnswer": "I wouldn't assume they're lazy. First I'd talk to them privately and ask how they're getting on, because something could be going on that I don't know about. If they're struggling, we could adjust what they're doing or support them. If it's more that roles were never clear, I'd get the group together to agree who's doing what and by when. I learned that from a disagreement with another cadet sergeant: a lot of our tension came from never agreeing the aim beforehand. If it still didn't improve, I'd tell whoever supervises the project. Not to get them in trouble, but because everyone's work depends on it, and they might need support I can't give. In a clinical team the steps are the same, but with patients involved you'd escalate sooner.",
+      "storyIds": [
+        "sentry-disagreement"
+      ]
+    },
+    {
+      "id": "tw-03",
+      "type": "teamwork",
+      "title": "Leading vs following",
+      "prompt": "Are you better as a leader or a team member?",
+      "followups": [
+        "When should a leader step back?",
+        "Tell me about a time you followed someone else's lead."
+      ],
+      "framework": "starr",
+      "mustCover": [
+        "Both have value",
+        "An example of each",
+        "Self-awareness",
+        "Link to hierarchy in medicine"
+      ],
+      "medicineLink": "Junior doctors follow, then lead. Both need communication and humility.",
+      "modelAnswer": "Honestly, I'm comfortable with both, and I think medicine needs both. I lead as a Flight Sergeant with 69 cadets, and as a House Official getting teams together for House Music and Drama. But in rugby, as a prop, I've got a specific job in a bigger plan, and doing that well matters more than being in charge. And on placement I was the most junior person in the room. When I noticed a white mass on the slides, I didn't take over. I quietly asked a junior doctor, who took it to a radiologist. That's what following well looks like to me: you contribute what you've seen, through the right person. So I'd say a good doctor leads when they know best, follows when someone else does, and can tell the difference.",
+      "storyIds": [
+        "flight-sergeant",
+        "house-official",
+        "rugby-prop",
+        "white-mass"
+      ]
+    },
+    {
+      "id": "tw-04",
+      "type": "teamwork",
+      "title": "Interprofessional respect",
+      "prompt": "A nurse questions a doctor's prescription in front of the patient. How should the doctor respond?",
+      "followups": [
+        "What if the nurse was wrong?",
+        "Why do hierarchies cause harm?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Patient safety: check the prescription",
+        "Welcome the challenge",
+        "Discuss away from the patient if possible",
+        "Thank the nurse",
+        "Speak-up culture"
+      ],
+      "medicineLink": "Flattened hierarchies prevent errors. Anyone should be able to challenge.",
+      "modelAnswer": "The doctor should welcome it, even if it feels awkward. Safety comes first, so they should double-check the prescription straight away, because the nurse may have caught an error. If it isn't urgent, they could step aside to talk it through so the patient doesn't lose confidence, but never at the cost of delaying something important. If the nurse was right, thank them, correct it, and be open with the patient if it affected them. If the nurse was wrong, explain the reasoning and still thank them for checking. A lot of patient safety failures happen because someone noticed something but felt too junior to say it. I felt that hesitation myself on placement before I asked about a white mass on the slides. So doctors should make challenging easy, not something people pay for.",
+      "storyIds": [
+        "white-mass"
+      ]
+    },
+    {
+      "id": "tw-05",
+      "type": "teamwork",
+      "title": "Handover and communication",
+      "prompt": "Why is good handover between shifts so important, and how would you make it safe?",
+      "followups": [
+        "What could go wrong?",
+        "Have you ever had to hand over responsibility?"
+      ],
+      "framework": "safety-first",
+      "mustCover": [
+        "Errors happen at transitions",
+        "A structured format (e.g. SBAR)",
+        "Clear priorities and pending results",
+        "Space for questions",
+        "Written and verbal"
+      ],
+      "medicineLink": "Communication failures are a leading cause of preventable harm.",
+      "modelAnswer": "Handover is where information is most likely to get lost, and patients can come to harm if a pending result or a deteriorating patient isn't passed on. To make it safe I'd use a structured format like SBAR: situation, background, assessment, recommendation. I'd start with the sickest patients, list outstanding jobs and results to chase, and leave time for questions, ideally face to face with a written copy too. It reminds me of a night navigation exercise I led in cadets. We coped when our torches failed in the rain, but the real lesson was that we'd never agreed the 'what if' beforehand. A good handover is that agreement. The structure means nothing depends on someone's memory at the end of a long shift.",
+      "storyIds": [
+        "night-nav"
+      ]
+    },
+    {
+      "id": "man-01",
+      "type": "manchester",
+      "title": "Why Manchester?",
+      "prompt": "Why do you want to study medicine at Manchester?",
+      "followups": [
+        "What do you know about our course structure?",
+        "How do you learn best?"
+      ],
+      "framework": "feature-evidence-fit",
+      "mustCover": [
+        "Two specific, official features",
+        "Your evidence for each",
+        "Why it fits you",
+        "Avoid generic praise"
+      ],
+      "medicineLink": "Shows you've researched the course and know how you learn.",
+      "modelAnswer": "Two things really draw me. First, the team-based learning in Years 1 and 2, working through cases in a group. Leading cadets, I've seen that people learn more when they work through problems themselves than when they're just told, and getting very different people working together as House Official is something I already enjoy. Second, the early clinical contact, with GP and hospital placements from Year 1 and then placements across four clinical education campuses. My radiology placement showed me how much you learn just by being in the room. I noticed a white mass on the slides that nobody had mentioned, asked about it, and it mattered. And Manchester serves a big, diverse population. After my EPQ on air pollution and asthma, I'm interested in how where people live affects their health, and I'd see that first-hand here.",
+      "storyIds": [
+        "flight-sergeant",
+        "house-official",
+        "white-mass",
+        "epq-asthma"
+      ]
+    },
+    {
+      "id": "man-02",
+      "type": "manchester",
+      "title": "Team-based learning",
+      "prompt": "Our course uses team-based, case-led learning rather than mostly lectures. How would you cope?",
+      "followups": [
+        "What if someone in your group dominates?",
+        "What if you fall behind?"
+      ],
+      "framework": "feature-evidence-fit",
+      "mustCover": [
+        "Show you understand self-directed, case-based learning",
+        "Evidence of working in teams",
+        "Evidence of independent work (EPQ)",
+        "How you'd handle problems"
+      ],
+      "medicineLink": "Doctors are lifelong, self-directed learners who work in teams.",
+      "modelAnswer": "I think it'd suit me. Case-based learning means working through a patient's problem in a group, then doing your own reading around it. My EPQ on air pollution and asthma is the independent part: following a question I care about on my own. The group part is something I do all the time, leading cadets, in the front row, and as House Official, where I get very different personalities working together. If someone dominated the group, I'd try to draw quieter people in by asking them directly what they think. And from a disagreement I had with another cadet sergeant, I've learned to agree what the group is aiming for at the start. It saves a lot of arguing later.",
+      "storyIds": [
+        "epq-asthma",
+        "flight-sergeant",
+        "rugby-prop",
+        "house-official",
+        "sentry-disagreement"
+      ]
+    },
+    {
+      "id": "man-03",
+      "type": "manchester",
+      "title": "Diverse patient population",
+      "prompt": "Our students train across Greater Manchester, with a very diverse population. What challenges and opportunities does that bring?",
+      "followups": [
+        "How would you build trust with communities who distrust healthcare?",
+        "What are some health inequalities here?"
+      ],
+      "framework": "fact-sides-view",
+      "mustCover": [
+        "Variety of conditions and backgrounds",
+        "Language and cultural barriers",
+        "Health inequalities",
+        "Your openness and communication skills"
+      ],
+      "medicineLink": "Culturally competent care reduces inequality.",
+      "modelAnswer": "I think it's mostly an opportunity. Training across a big, diverse area means seeing a wider range of people and conditions, and learning early how background, language and income shape health. The challenges are real, though: language barriers, different beliefs about illness, and some communities trusting healthcare less, often for understandable reasons. More deprived areas also tend to have worse health, which links to my EPQ on air pollution and asthma, where where you live affects your lungs. I'd approach it by listening first, using professional interpreters rather than family, and not making assumptions. As a House Official, getting very different personalities working together is something I already practise, and I'd want to build on that with patients.",
+      "storyIds": [
+        "epq-asthma",
+        "house-official"
+      ]
+    },
+    {
+      "id": "man-04",
+      "type": "manchester",
+      "title": "What will you contribute?",
+      "prompt": "What would you contribute to the Manchester medical school community?",
+      "followups": [
+        "Which society would you join or start?",
+        "How will you balance it with study?"
+      ],
+      "framework": "feature-evidence-fit",
+      "mustCover": [
+        "Specific things you'd bring",
+        "Evidence from your past",
+        "Balance and wellbeing"
+      ],
+      "medicineLink": "Medical schools value students who support peers and stay well.",
+      "modelAnswer": "A few things. I'd love to keep playing rugby. The front row has taught me a lot about trust, and I'd enjoy helping coach newer players, like I do now at Blackheath. I'd also want to get involved in anything around technology and ethics in medicine, building on co-founding our school's AI society. And from our charity band night, where we raised just under £7,000 for MSF, BHF and Sanctus, I know I can help organise events and fundraising, and I've learned to check what people need in advance. Beyond the activities, I think what I'd really contribute is getting different people working together, because that's what all of these have in common.",
+      "storyIds": [
+        "rugby-prop",
+        "coaching",
+        "ai-society",
+        "band-night"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "spark-breathing",
+      "label": "Age nine: the doctor who slowed her breathing",
+      "summary": "At about nine I was struggling to breathe. A doctor calmed me by slowing her own breathing so I could copy her. She was sure of herself and still gentle, and my mum relaxed once I did.",
+      "situation": "I was about nine and struggling to breathe, with my mum there.",
+      "whatIDid": "I was the patient. The doctor slowed her own breathing so I could copy her. It worked: I calmed down, and once I did, my mum relaxed too.",
+      "insight": "She didn't tell me to calm down; she showed me how. Calm is something a doctor can hand to a patient, and it reaches the family too.",
+      "reflection": "Suggested (only say it if true): I now see reassurance as something you do, not something you say. On the night navigation exercise I tried the same thing: I stayed steady because I knew the recruits would copy whatever I showed them.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC Good Medical Practice, 'Patients, partnership and communication': treat patients with kindness and communicate in a way they can understand. Her technique was clinical and kind at once, and it settled the parent as well as the child.",
+      "bestFor": [
+        "why medicine",
+        "the kind of doctor I want to be",
+        "communication",
+        "empathy",
+        "calming a distressed patient",
+        "role-play: anxious parent"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What did the doctor do that stayed with you most?",
+          "a": "She slowed her own breathing so I could copy her. She was clearly sure of what she was doing, but she stayed gentle with me. It's that combination that stuck."
+        },
+        {
+          "q": "Isn't a childhood memory a weak reason to choose medicine?",
+          "a": "On its own, yes, which is why I tested it. It's where the interest started, but placement is what made me sure. I saw the whole process, including the hard moments, and wanted it more, not less."
+        },
+        {
+          "q": "How did your mum react?",
+          "a": "She relaxed once I did. That's part of what I remember: calming the patient calmed the family too."
+        }
+      ]
+    },
+    {
+      "id": "placement-journey",
+      "label": "Placement: following one patient's treatment",
+      "summary": "On placement I followed a patient's treatment. The doctor worked through their concerns and symptoms, chose the next test based on what came back, worked with the team, and explained it all with compassion and patience. The nurses comforted patients and gave out medication.",
+      "situation": "On placement I followed one patient's treatment through the process.",
+      "whatIDid": "I watched the doctor work through the patient's concerns and symptoms, decide the next test based on what came back, work with the team, and explain it all with compassion and patience. I also saw that the nurses were often the ones comforting patients and giving out medication.",
+      "insight": "Diagnosis is a loop, not a moment: each result changes the next decision, and the patient needs it explained at every turn.",
+      "reflection": "Seeing the whole process, hard moments included, made me more sure this is what I want. Suggested (only say it if true): next time I'd ask the doctor to talk me through why they chose each test, so I understand the reasoning and not just the order of events.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Knowledge, skills and development': make clinical decisions based on the evidence in front of you. 'Patients, partnership and communication': share information so patients can take part in decisions about their care. Doctors and nurses depend on each other ('Colleagues, culture and safety').",
+      "bestFor": [
+        "why medicine",
+        "why not nursing",
+        "why not research",
+        "what you learned on work experience",
+        "teamwork in healthcare",
+        "role of a doctor"
+      ],
+      "followupPrepared": [
+        {
+          "q": "Why not nursing, then?",
+          "a": "I have huge respect for nursing. On placement the nurses comforted patients and gave out medication, so a lot of the day-to-day care rests on them. What drew me was the reasoning, deciding the next test, and being responsible for that, while working closely with the nurses."
+        },
+        {
+          "q": "What did the doctor do well?",
+          "a": "They worked through the patient's concerns as well as their symptoms, and then explained everything with patience. The reasoning and the explaining went together."
+        },
+        {
+          "q": "Why not just be a scientist?",
+          "a": "I enjoy the science, but on placement I saw it used for one person in front of you, with the responsibility that comes with that. That combination is what I want."
+        }
+      ]
+    },
+    {
+      "id": "white-mass",
+      "label": "Radiology: spotting the white mass",
+      "summary": "On a radiology placement I noticed a white mass on slides that nobody had mentioned. As the most junior person I was hesitant, so I quietly asked a junior doctor rather than interrupt the MDT. They flagged it to a radiologist, and it was confirmed as the root of the problem.",
+      "situation": "On a radiology placement I was looking through slides while the MDT discussed a case, and I noticed a white mass nobody had mentioned.",
+      "whatIDid": "I was the most junior person there and didn't know what it was, so I was very hesitant. But I was curious, and I didn't want to disturb the whole MDT, so I quietly asked a junior doctor who was sitting in. They flagged it to a radiologist, and it was later confirmed to be the root of the problem.",
+      "insight": "Speaking up isn't about being sure you're right. It's about getting a concern to someone who can judge it.",
+      "reflection": "Asking costs very little when you're unsure. The right person to ask matters, but being junior is no reason to stay quiet. Suggested (only say it if true): if something looked urgent and the person I asked didn't act, I'd take it higher myself.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Colleagues, culture and safety': raise patient safety concerns promptly, and help build a culture where everyone, including the most junior, feels able to speak up. Choosing the right route (junior doctor, then radiologist) is part of doing it well.",
+      "bestFor": [
+        "speaking up",
+        "patient safety",
+        "being junior",
+        "curiosity",
+        "raising concerns",
+        "work experience",
+        "AI and diagnosis"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What if you'd been wrong?",
+          "a": "Then I'd have learned what it was, and it would have cost the junior doctor a minute. That's the point: asking costs very little compared with staying quiet about something real."
+        },
+        {
+          "q": "Would you speak up to a consultant?",
+          "a": "Yes, if it mattered for the patient. I went to a junior doctor here because the MDT was mid-discussion and I didn't know what I was looking at. If it were urgent, or nothing happened, I'd go to the senior directly."
+        },
+        {
+          "q": "Why not just say it to the whole room?",
+          "a": "I wasn't sure what I was seeing, and I didn't want to disturb the MDT. Asking someone who could judge it got it to the right person without derailing the discussion."
+        }
+      ]
+    },
+    {
+      "id": "waiting-results",
+      "label": "Radiology: the patient waiting in pain",
+      "summary": "The team was waiting for results in a separate room. I went with a nurse to check on the patient, who was in a lot of pain and getting worse. For them every minute mattered. It made me more sure about medicine, not less.",
+      "situation": "On my radiology placement the team was in a separate room waiting for a patient's results.",
+      "whatIDid": "I went with a nurse to check on the patient. They were in a lot of pain and getting worse. Time felt like it had stopped for me, but for them every minute mattered.",
+      "insight": "The same wait looks completely different from each side: for the team it's a pause, for the patient it's the illness getting worse.",
+      "reflection": "It showed me how much depends on getting the answer quickly and correctly. It made me more sure about medicine, not less, because I want to be the person who can act on that responsibility. Suggested (only say it if true): I now think of waiting as part of care, not a gap in it. Someone checking in, like the nurse did, matters while the answer comes.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Patients, partnership and communication': treat patients with kindness and keep them informed, including while things are uncertain. 'Knowledge, skills and development': recognise and respond promptly to a patient who is getting worse.",
+      "bestFor": [
+        "hardest thing you saw",
+        "reality of medicine",
+        "uncertainty",
+        "empathy",
+        "NHS waiting times",
+        "why medicine"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What could you actually do at that point?",
+          "a": "Not much clinically. I went with the nurse to check on them. What it showed me is that even when you can't speed up a result, someone being with the patient still matters."
+        },
+        {
+          "q": "Did it put you off?",
+          "a": "No, it made me more sure. I want to be the person who can act on that responsibility, not just watch it."
+        }
+      ]
+    },
+    {
+      "id": "night-nav",
+      "label": "Cadets: night navigation in the rain",
+      "summary": "As section commander on a night navigation exercise with new recruits, rain and non-waterproof torches left us nearly in the dark. The recruits panicked. I felt flustered but stayed steady, reassured them help was there, used pre-set roles and landmarks, and did roll calls. We reached the destination. Next time: check the forecast, backup torches, a 'what if' plan.",
+      "situation": "I was section commander on a night navigation exercise with new recruits. It rained, our torches weren't water resistant, and we had almost no light. The recruits panicked and kept asking to call for help.",
+      "whatIDid": "I felt flustered too, but knew that if I showed it, everyone would panic. I stopped the group and told them we were in a controlled environment and help was there if we needed it, but we'd try our hardest first. We used what light we had to take bearings from landmarks, using roles we'd set up beforehand, and I did a roll call every few minutes so nobody drifted off. We reached the destination.",
+      "insight": "People borrow calm from whoever is leading, and knowing help is there is what makes it safe to keep trying.",
+      "reflection": "I coped in the moment, but the problem started with my planning. Next time I'd check the forecast, bring waterproof or backup torches, and agree a 'what if the plan fails' step with the group before setting off. In medicine I'll feel pressure too, and I want to be calm enough to decide and reassure people, then talk it through with colleagues afterwards.",
+      "reflectionIsSuggestion": false,
+      "medicineLink": "GMC 'Knowledge, skills and development': recognise the limits of your competence and know when to call for help. 'Colleagues, culture and safety': plan for things going wrong (checklists, escalation plans) and reflect honestly even when it turned out fine.",
+      "bestFor": [
+        "resilience",
+        "leadership",
+        "pressure",
+        "something went wrong",
+        "mistakes and planning",
+        "staying calm",
+        "welfare",
+        "handover"
+      ],
+      "followupPrepared": [
+        {
+          "q": "Why didn't you just call for help straight away?",
+          "a": "Because we were in a controlled environment, help was there if we needed it, and we had a safe way to keep going. If someone had been hurt or we'd been properly lost, I'd have called."
+        },
+        {
+          "q": "How did you feel?",
+          "a": "Flustered, honestly. But I knew if I showed it the recruits would panic more, so I kept steady and focused on the next step."
+        },
+        {
+          "q": "What would you do differently?",
+          "a": "Plan better. Check the forecast, take waterproof or backup torches, and agree a 'what if the plan fails' step with the group before we set off."
+        }
+      ]
+    },
+    {
+      "id": "sentry-disagreement",
+      "label": "Cadets: sentry exercise disagreement",
+      "summary": "Another sergeant wanted to be stricter on a night sentry exercise. I wanted cadets to learn from their mistakes. I explained my reasoning and we tried my way. The cadets made mistakes the first night but improved over the next few. Lesson: agree the aim and standard beforehand.",
+      "situation": "Another sergeant and I were running a night sentry exercise. He wanted to be stricter, with consequences if cadets missed details or enemies. I wanted to be more lenient so they could learn from their mistakes.",
+      "whatIDid": "I explained my reasoning: things stick when you understand why you got them wrong. We agreed to try it my way. The cadets made several mistakes on the first night, but they could see their own lapses in judgement and focus, and they got a lot better over the next few nights.",
+      "insight": "The real disagreement wasn't strict versus lenient. We had never agreed what the exercise was for.",
+      "reflection": "Next time I'd agree the aim and the standard with him beforehand, including what counts as a mistake, so we're working towards the same goal instead of arguing on the night.",
+      "reflectionIsSuggestion": false,
+      "medicineLink": "GMC 'Colleagues, culture and safety': work collaboratively and respect colleagues' views. In clinical teams that means agreeing the plan and the goal of care first, so disagreements are about the patient, not personalities.",
+      "bestFor": [
+        "conflict",
+        "disagreement",
+        "teamwork",
+        "teaching",
+        "leadership",
+        "group work"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What if he'd refused?",
+          "a": "Then I'd have suggested we agree the aim first, and maybe try his way one night and mine the next and compare. The point wasn't to win; it was whatever helped the cadets learn."
+        },
+        {
+          "q": "Was he wrong?",
+          "a": "Not completely. Consequences matter, and in some settings mistakes can't be allowed. That's why the real fix was agreeing beforehand what the exercise was for."
+        }
+      ]
+    },
+    {
+      "id": "flight-sergeant",
+      "label": "Cadets: Flight Sergeant for 69 cadets",
+      "summary": "As a Flight Sergeant in the Air Cadets I'm directly accountable for 69 cadets, from marksmanship and radio training to their welfare, attendance and standards.",
+      "situation": "I'm a Flight Sergeant in the Air Cadets.",
+      "whatIDid": "I'm directly accountable for 69 cadets: marksmanship and radio training, and also their welfare, attendance and standards.",
+      "insight": "Being accountable for people means watching how they're doing, not only how they perform.",
+      "reflection": "Suggested (only say it if true): with that many cadets you can't rely on noticing problems by chance, so attendance and standards are partly how you spot when someone isn't okay. And welfare has limits: anything serious goes to the adult staff, because that's what safeguarding is for.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Trust and professionalism' and safeguarding duties: doctors are responsible for vulnerable people's welfare and must know when and how to pass a concern on, rather than handle it alone.",
+      "bestFor": [
+        "leadership",
+        "responsibility",
+        "welfare",
+        "safeguarding",
+        "tell me about yourself",
+        "team-based learning"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What would you do if a cadet told you something worrying?",
+          "a": "Listen, not promise to keep it secret, and pass it to the adult staff straight away, because that's what safeguarding is for."
+        }
+      ]
+    },
+    {
+      "id": "cadet-100",
+      "label": "Cadet 100 marksman",
+      "summary": "I was put in the Cadet 100 after placing among the top 100 marksmen across the Corps internationally. It taught me to stay focused when it counts.",
+      "situation": "Marksmanship in the Air Cadets.",
+      "whatIDid": "I was put in the Cadet 100 after placing among the top 100 marksmen across the Corps internationally.",
+      "insight": "Focus under pressure is a skill you train, not a personality trait.",
+      "reflection": "It taught me to stay focused when it counts.",
+      "reflectionIsSuggestion": false,
+      "medicineLink": "GMC 'Knowledge, skills and development': keep your practice safe under pressure. Precise, steady technique under stress is what procedures and emergencies need.",
+      "bestFor": [
+        "focus under pressure",
+        "achievement",
+        "attention to detail",
+        "tell me about yourself"
+      ],
+      "followupPrepared": [
+        {
+          "q": "Isn't shooting an odd hobby for a future doctor?",
+          "a": "What it's trained in me is precision and staying focused when it counts, and that carries straight over."
+        }
+      ]
+    },
+    {
+      "id": "house-official",
+      "label": "School: House Official",
+      "summary": "As a House Official I plan and present assemblies to over 350 students and get teams going for House Music and Drama. It built my confidence speaking in front of people and getting very different personalities to work together.",
+      "situation": "I'm a House Official at school.",
+      "whatIDid": "I plan and present assemblies to over 350 students and get teams going for House Music and Drama, which means getting very different personalities working together.",
+      "insight": "Talking to 350 people and getting a small mixed group to work together are different skills: one needs clarity, the other needs listening.",
+      "reflection": "It's given me confidence speaking in front of people and getting very different personalities working together.",
+      "reflectionIsSuggestion": false,
+      "medicineLink": "GMC 'Patients, partnership and communication' and 'Colleagues, culture and safety': communicate clearly with different audiences, and work well with colleagues whose styles differ from yours.",
+      "bestFor": [
+        "communication",
+        "leadership",
+        "teamwork",
+        "diversity",
+        "tell me about yourself"
+      ],
+      "followupPrepared": [
+        {
+          "q": "Which is harder, the assembly or the team?",
+          "a": "They're different. The assembly is about being clear and confident in front of a lot of people. The team is harder to get right, because you have to get people who work very differently pulling the same way."
+        }
+      ]
+    },
+    {
+      "id": "rugby-prop",
+      "label": "Rugby: loosehead prop at Blackheath FC",
+      "summary": "I play loosehead prop at a high level for Blackheath FC. In the front row I rely on the people either side of me and they rely on me. Trust matters when everyone has a specific job, and teamwork is how we bond off the pitch too.",
+      "situation": "I play loosehead prop at a high level for Blackheath FC.",
+      "whatIDid": "In the front row I rely on the people either side of me, and they rely on me. Everyone has a specific job, and teamwork carries on off the pitch, because it's how we bond.",
+      "insight": "Trust comes from everyone doing their own job reliably, not from everyone trying to do everything.",
+      "reflection": "Suggested (only say it if true): it's made me value doing a defined role well as much as leading. On placement I saw the same in a hospital team, where the doctor and the nurses each had a job and depended on each other.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Colleagues, culture and safety': work effectively in multidisciplinary teams, understand your role and others', and support colleagues. A team that bonds off the pitch looks after each other on it.",
+      "bestFor": [
+        "teamwork",
+        "trust",
+        "roles in a team",
+        "leading vs following",
+        "hobbies",
+        "wellbeing"
+      ],
+      "followupPrepared": [
+        {
+          "q": "Will you keep playing at university?",
+          "a": "I'd like to. Teamwork goes beyond the pitch for us, it's how we bond, and I'd want that at medical school too."
+        }
+      ]
+    },
+    {
+      "id": "coaching",
+      "label": "Coaching younger players",
+      "summary": "I coach younger rugby players at Blackheath and help coach Year 8s in basketball. It taught me to explain things clearly and be patient.",
+      "situation": "I coach younger rugby players at Blackheath and help coach Year 8s in basketball.",
+      "whatIDid": "I explain skills to players younger and less experienced than me.",
+      "insight": "If someone hasn't understood, it's the explanation that needs to change, not the listener.",
+      "reflection": "It's taught me to explain things clearly and be patient. Suggested (only say it if true): I check understanding by getting them to show me, not by asking 'got it?', which is the same idea as teach-back with patients.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Patients, partnership and communication': give information in a way patients can understand, and check they have. Doctors also have a duty to teach and support students and junior colleagues.",
+      "bestFor": [
+        "teaching",
+        "communication",
+        "patience",
+        "explaining simply",
+        "role-play: explaining"
+      ],
+      "followupPrepared": [
+        {
+          "q": "How is coaching like talking to patients?",
+          "a": "In both you're explaining something to someone who doesn't share your background, so you keep it clear, go at their pace, and check it's landed."
+        }
+      ]
+    },
+    {
+      "id": "band-night",
+      "label": "Charity band night (about £7,000)",
+      "summary": "I was on the lead team for a charity band night with bands from my school and the girls' school nearby, involved in the funds, the tech and the venue. Just before the event the amps wouldn't work with a guitar. I asked a music teacher for help and we fixed it in time. We raised just under £7,000 for MSF, BHF and Sanctus. Next time I'd ask about tech needs in advance.",
+      "situation": "I was on the lead team for our charity band night, with bands from my school and the girls' school down the road. I was involved in the funds, the tech and organising the venue.",
+      "whatIDid": "Just before the event the amps wouldn't work with one of the electric guitars. I went to the music department and asked a teacher for help, and we got it working in time for the band to play. We raised just under £7,000 for MSF, BHF and Sanctus.",
+      "insight": "The fix was quick because I asked someone who knew more than me. Asking the bands about their tech needs beforehand could have caught it earlier.",
+      "reflection": "Next time I'd ask everyone beforehand whether they have any specific tech needs, so problems turn up before the night, not minutes before.",
+      "reflectionIsSuggestion": false,
+      "medicineLink": "GMC 'Knowledge, skills and development': recognise the limits of what you know and get help from someone who knows more. 'Colleagues, culture and safety': check needs and equipment in advance, the way a team does before a procedure.",
+      "bestFor": [
+        "teamwork",
+        "problem solving",
+        "organisation",
+        "asking for help",
+        "fundraising",
+        "what you'd contribute"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What was your own part?",
+          "a": "I was on the lead team, involved in the funds, the tech and the venue. Just before the event, I was the one who went to the music department and got a teacher to help fix the amps."
+        }
+      ]
+    },
+    {
+      "id": "ai-society",
+      "label": "Co-founded the school AI society",
+      "summary": "I co-founded my school's AI society with friends, because I'm curious about how technology can be used ethically in medicine and learning.",
+      "situation": "I co-founded my school's AI society with friends.",
+      "whatIDid": "We set it up because I'm curious about how technology can be used ethically in medicine and learning.",
+      "insight": "The real question about AI in medicine isn't how clever it is; it's who checks it and who is accountable when it's wrong.",
+      "medicineLink": "GMC 'Trust and professionalism' and 'Knowledge, skills and development': doctors stay responsible for decisions made with any tool, keep up to date with new technology, and protect patient data and confidentiality.",
+      "bestFor": [
+        "AI in healthcare",
+        "initiative",
+        "interests",
+        "what you'd contribute",
+        "tell me about yourself"
+      ],
+      "followupPrepared": [
+        {
+          "q": "Would you trust AI to read a scan?",
+          "a": "As a second pair of eyes, yes. On my radiology placement I saw a finding go unmentioned until I asked about it. But a doctor still has to check it, explain it to the patient and take responsibility."
+        }
+      ]
+    },
+    {
+      "id": "epq-asthma",
+      "label": "EPQ: air pollution and asthma in London",
+      "summary": "My EPQ is on air pollution and asthma in London, chosen because of my own asthma diagnosis. The Ella Kissi-Debrah case showed me it's a real medical and public health question. Don't quote findings until it's finished.",
+      "situation": "My EPQ is on air pollution and asthma in London. It's still in progress.",
+      "whatIDid": "I chose it because of my own asthma diagnosis: I wanted to know what causes it and what makes it worse. That led me to air pollution in London, and the Ella Kissi-Debrah case showed me it's a real medical and public health question.",
+      "insight": "Some of what makes a patient ill is decided by the street they live on, and a prescription can't change that.",
+      "reflection": "It's still in progress, so don't claim findings. Suggested (only say it if true): it's taught me to judge sources and to be careful about link versus cause, and it's made me see prevention as part of a doctor's job.",
+      "reflectionIsSuggestion": true,
+      "medicineLink": "GMC 'Knowledge, skills and development', and the doctor's wider duty to protect and promote the health of patients and the public: notice social and environmental causes of illness and support prevention, not only treatment.",
+      "bestFor": [
+        "academic interest",
+        "public health",
+        "health inequalities",
+        "prevention",
+        "research",
+        "correlation vs causation",
+        "role-play: asthma"
+      ],
+      "followupPrepared": [
+        {
+          "q": "What have you found so far?",
+          "a": "It's still in progress, so I don't want to claim findings yet. What I can say is why the question matters to me: my own asthma, and the Ella Kissi-Debrah case."
+        },
+        {
+          "q": "Who was Ella Kissi-Debrah?",
+          "a": "A nine-year-old girl in London with severe asthma who died in 2013. In 2020 an inquest found air pollution contributed to her death, the first time it was recorded on a death certificate in the UK."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "use": "Buying thinking time",
+      "say": "That's a really interesting one. Can I take a second to think about it?"
+    },
+    {
+      "use": "Buying thinking time",
+      "say": "Just to make sure I've understood, you're asking whether..."
+    },
+    {
+      "use": "Opening an ethics answer",
+      "say": "The first thing I'd want to check is whether anyone's at immediate risk."
+    },
+    {
+      "use": "Opening an ethics answer",
+      "say": "I don't think there's one right answer here, but my starting point would be..."
+    },
+    {
+      "use": "Gathering facts",
+      "say": "Before deciding, I'd want to find out a bit more about..."
+    },
+    {
+      "use": "Weighing sides",
+      "say": "On one hand I'd want to respect their choice, but I'd also be worried about..."
+    },
+    {
+      "use": "Landing a decision",
+      "say": "So on balance, I think the right thing to do would be..."
+    },
+    {
+      "use": "Landing a decision",
+      "say": "What would change my mind is if..."
+    },
+    {
+      "use": "Involving seniors",
+      "say": "As a student I wouldn't make that call alone. I'd involve my supervisor or the senior doctor."
+    },
+    {
+      "use": "Admitting a gap",
+      "say": "I'm honestly not sure of the detail, but my understanding is..."
+    },
+    {
+      "use": "Admitting a gap",
+      "say": "I don't know the exact figure, but I know it's been a big issue because..."
+    },
+    {
+      "use": "Linking to medicine",
+      "say": "I think that matters in medicine because..."
+    },
+    {
+      "use": "Linking to medicine",
+      "say": "That's something I'd want to carry into being a doctor."
+    },
+    {
+      "use": "Reflecting",
+      "say": "Looking back, the thing I'd do differently is..."
+    },
+    {
+      "use": "Reflecting",
+      "say": "What I took from it is..."
+    },
+    {
+      "use": "Role-play opening",
+      "say": "Hi, I'm [your name]. Is it okay if we sit down and have a chat?"
+    },
+    {
+      "use": "Role-play: checking understanding",
+      "say": "Can you tell me what you know so far?"
+    },
+    {
+      "use": "Role-play: warning shot",
+      "say": "I'm afraid I've got some news that isn't what we'd hoped for."
+    },
+    {
+      "use": "Role-play: empathy",
+      "say": "That sounds really difficult. I can see why you'd feel that way."
+    },
+    {
+      "use": "Role-play: angry person",
+      "say": "I'm really sorry this has happened. Can you tell me what's upset you most?"
+    },
+    {
+      "use": "Role-play: closing",
+      "say": "Just to check I've explained that clearly, could you tell me what you'll do next?"
+    },
+    {
+      "use": "Role-play: closing",
+      "say": "Is there anything else worrying you, or anyone you'd like me to call?"
+    },
+    {
+      "use": "Recovering a stumble",
+      "say": "Sorry, let me put that more clearly."
+    },
+    {
+      "use": "Handling a challenge",
+      "say": "That's a fair point. I'd still lean towards..., but it would make me more careful about..."
+    },
+    {
+      "use": "Why Manchester",
+      "say": "What draws me to Manchester is the clinical contact from Year 1 alongside team-based learning."
+    },
+    {
+      "use": "Hot topic opener",
+      "say": "As I understand it, the main issue is..."
+    },
+    {
+      "use": "Data opener",
+      "say": "So what these numbers show is..."
+    },
+    {
+      "use": "Closing a station",
+      "say": "So to sum up, I'd..."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What are the four pillars of medical ethics?",
+      "back": "Autonomy, beneficence, non-maleficence and justice (Beauchamp and Childress).",
+      "topic": "ethics"
+    },
+    {
+      "front": "Autonomy",
+      "back": "Respecting a competent person's right to make their own decisions about their body and care, even ones doctors disagree with.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Beneficence",
+      "back": "Acting in the patient's best interests and doing good.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Non-maleficence",
+      "back": "'First, do no harm.' Avoid causing harm, or make sure benefits outweigh harms.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Justice",
+      "back": "Fairness: distribute resources fairly and treat similar cases alike, without discrimination.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Distributive justice",
+      "back": "Fair allocation of limited resources (beds, drugs, time), usually by clinical need and likely benefit.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Paternalism",
+      "back": "Overriding someone's choices 'for their own good'. Modern medicine favours shared decision-making instead.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Shared decision-making",
+      "back": "Doctor and patient decide together: the doctor brings evidence and options, the patient brings their values and preferences.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Double effect",
+      "back": "An action with a good intended effect (e.g. relieving pain) can be acceptable even if it has a foreseen bad effect (e.g. possibly shortening life), as long as harm isn't the aim.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Conscientious objection",
+      "back": "Doctors may decline some procedures (e.g. abortion) on moral grounds, but must tell the patient they can see another doctor, and must not obstruct care or object in emergencies.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Euthanasia vs assisted dying",
+      "back": "Euthanasia: a doctor deliberately ends life. Assisted dying or suicide: the patient takes the final action themselves, with help. Both are illegal in England and Wales today.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Is withdrawing futile treatment the same as euthanasia?",
+      "back": "No. Stopping treatment that isn't helping lets the underlying illness take its course. It's lawful and is decided in the patient's best interests.",
+      "topic": "ethics"
+    },
+    {
+      "front": "What should you say if an ethics question has no right answer?",
+      "back": "Weigh both sides, then still land on a decision, say why, and name what would change your mind.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Is an 'unwise' decision proof of lacking capacity?",
+      "back": "No. MCA principle 3: a person isn't treated as lacking capacity just because they make an unwise decision.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Lifestyle and treatment: should smokers be denied surgery?",
+      "back": "Not as punishment. Treatment is based on clinical benefit. Smoking may be considered only where it genuinely affects the outcome or risk.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Resource allocation tool used by NICE",
+      "back": "QALYs (quality-adjusted life years). NICE's threshold was about £20,000 to £30,000 per QALY. In 2026 it rose to £25,000 to £35,000 for technology appraisals.",
+      "topic": "ethics"
+    },
+    {
+      "front": "What is a QALY?",
+      "back": "A quality-adjusted life year: one year of life in perfect health. It combines length and quality of life to compare treatments.",
+      "topic": "ethics"
+    },
+    {
+      "front": "Criticism of QALYs",
+      "back": "They can disadvantage older and disabled people, and don't capture everything people value.",
+      "topic": "ethics"
+    },
+    {
+      "front": "What is the GMC?",
+      "back": "The General Medical Council: the UK regulator for doctors (and since December 2024, PAs and AAs). It keeps the medical register, sets standards, and runs fitness to practise.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Good Medical Practice: current version",
+      "back": "Updated version in effect from 30 January 2024. It sets out the standards expected of all doctors.",
+      "topic": "gmc"
+    },
+    {
+      "front": "The four domains of Good Medical Practice (2024)",
+      "back": "1) Knowledge, skills and development. 2) Patients, partnership and communication. 3) Colleagues, culture and safety. 4) Trust and professionalism.",
+      "topic": "gmc"
+    },
+    {
+      "front": "GMC student guidance",
+      "back": "'Achieving good medical practice': guidance for medical students on professional behaviour, including online.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Probity",
+      "back": "Being honest and trustworthy: in records, exams, research, CVs, finances and conflicts of interest.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Raising concerns: GMC duty",
+      "back": "Doctors must act promptly if patient safety, dignity or comfort is compromised, raising it with the right person and escalating if needed.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Professional duty of candour",
+      "back": "Be open and honest with patients when something goes wrong: tell them, apologise, offer a remedy, and explain the effects.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Does an apology admit legal liability?",
+      "back": "No. Saying sorry is not an admission of legal liability (Compensation Act 2006, s2 in England and Wales; Apologies (Scotland) Act 2016 in Scotland).",
+      "topic": "gmc"
+    },
+    {
+      "front": "Treating yourself or family",
+      "back": "GMC: avoid it wherever possible, except in emergencies, because of a loss of objectivity.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Gifts from patients",
+      "back": "Don't accept gifts that could affect, or appear to affect, your care. Small tokens are usually OK. Follow local policy.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Personal beliefs and care",
+      "back": "Don't let your personal beliefs affect care in a discriminatory way. Don't express them in ways that distress patients.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Fitness to practise",
+      "back": "Whether a doctor is safe to practise. It can be impaired by misconduct, poor performance, ill health or criminal convictions.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Medical students and fitness to practise",
+      "back": "Medical schools have their own fitness to practise procedures. Dishonesty such as cheating is taken very seriously.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Doctors' own health",
+      "back": "Doctors should be registered with a GP and not self-treat. If their health could affect patients, they must get help and follow advice.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Social media: GMC guidance",
+      "back": "Standards apply online. Protect confidentiality, keep boundaries with patients, and be honest about who you are when giving health advice.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Sexual or improper relationships with patients",
+      "back": "Never pursue sexual or improper emotional relationships with patients, or with people close to them.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Chaperones",
+      "back": "Offer a chaperone for intimate examinations and record the offer and the outcome.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Making a mistake as a junior doctor: steps",
+      "back": "Make the patient safe, tell a senior, be open with the patient, report it, and reflect and learn.",
+      "topic": "gmc"
+    },
+    {
+      "front": "Gillick competence",
+      "back": "From Gillick v West Norfolk and Wisbech AHA (1985): an under-16 can consent to treatment if they have enough understanding and intelligence to fully understand what's proposed.",
+      "topic": "law"
+    },
+    {
+      "front": "Fraser guidelines: what are they for?",
+      "back": "Specifically for giving contraceptive (and sexual health) advice or treatment to under-16s without parental consent.",
+      "topic": "law"
+    },
+    {
+      "front": "Fraser criteria (5)",
+      "back": "1) They understand the advice. 2) They can't be persuaded to tell their parents. 3) They're likely to have sex anyway. 4) Their health will suffer without it. 5) It's in their best interests.",
+      "topic": "law"
+    },
+    {
+      "front": "Can a Gillick-competent child refuse treatment?",
+      "back": "Their refusal can be overridden by a parent or the court if it's in their best interests, especially for life-saving treatment (e.g. Re W 1992).",
+      "topic": "law"
+    },
+    {
+      "front": "Consent at 16 and 17",
+      "back": "Presumed able to consent (Family Law Reform Act 1969 s8). The MCA applies from 16. A refusal of life-saving treatment can still be overridden by the court.",
+      "topic": "law"
+    },
+    {
+      "front": "Age of sexual consent in the UK",
+      "back": "16. A child under 13 can't legally consent: sexual activity with them is always a safeguarding matter.",
+      "topic": "law"
+    },
+    {
+      "front": "Montgomery v Lanarkshire Health Board (2015)",
+      "back": "Doctors must take reasonable care to make sure patients know about any material risks and reasonable alternatives. This replaced Bolam for consent.",
+      "topic": "law"
+    },
+    {
+      "front": "What is a 'material risk' (Montgomery)?",
+      "back": "A risk a reasonable person in the patient's position would think significant, OR one the doctor knows or should know this patient would think significant.",
+      "topic": "law"
+    },
+    {
+      "front": "Facts of Montgomery",
+      "back": "A diabetic mother wasn't told about the risk of shoulder dystocia during vaginal delivery. Her son was born with serious disabilities. The Supreme Court ruled she should have been told.",
+      "topic": "law"
+    },
+    {
+      "front": "Bolam test (1957)",
+      "back": "A doctor isn't negligent if they acted in line with a responsible body of medical opinion. It's still used for diagnosis and treatment, but not for consent.",
+      "topic": "law"
+    },
+    {
+      "front": "Bolitho (1997)",
+      "back": "Adds to Bolam: the medical opinion relied on must also be logical and stand up to scrutiny.",
+      "topic": "law"
+    },
+    {
+      "front": "Three elements of valid consent",
+      "back": "Informed (enough information), voluntary (no coercion), and the person has capacity.",
+      "topic": "law"
+    },
+    {
+      "front": "Treating without consent",
+      "back": "Treating someone with capacity without consent can be battery or assault, even if it helps them.",
+      "topic": "law"
+    },
+    {
+      "front": "Mental Capacity Act 2005: who does it apply to?",
+      "back": "People aged 16 and over in England and Wales.",
+      "topic": "law"
+    },
+    {
+      "front": "MCA: the 5 principles",
+      "back": "1) Assume capacity. 2) Help them make the decision. 3) An unwise decision doesn't mean lacking capacity. 4) Act in best interests. 5) Choose the least restrictive option.",
+      "topic": "law"
+    },
+    {
+      "front": "MCA functional test: 4 abilities",
+      "back": "Can they Understand, Retain, Use or weigh the information, and Communicate a decision? Failing any one means they lack capacity for that decision.",
+      "topic": "law"
+    },
+    {
+      "front": "Capacity is ... and ...",
+      "back": "Decision-specific and time-specific. Someone can have capacity for one decision but not another, and it can change.",
+      "topic": "law"
+    },
+    {
+      "front": "Best interests (MCA)",
+      "back": "Consider the person's past and present wishes, beliefs and values. Consult family, carers and any LPA. Encourage participation. Don't decide on age or appearance alone.",
+      "topic": "law"
+    },
+    {
+      "front": "Lasting Power of Attorney (LPA)",
+      "back": "A legal document letting someone chosen in advance make health and welfare decisions if the person loses capacity. It must be registered with the Office of the Public Guardian.",
+      "topic": "law"
+    },
+    {
+      "front": "Advance decision to refuse treatment (ADRT)",
+      "back": "Made by someone 18+ with capacity, refusing specific treatment in future. For life-sustaining treatment it must be written, signed, witnessed, and say it applies 'even if life is at risk'.",
+      "topic": "law"
+    },
+    {
+      "front": "IMCA",
+      "back": "An Independent Mental Capacity Advocate: represents people lacking capacity who have no family or friends to consult about serious decisions.",
+      "topic": "law"
+    },
+    {
+      "front": "Deprivation of Liberty Safeguards (DoLS)",
+      "back": "Legal authorisation needed to deprive a person who lacks capacity of their liberty in a hospital or care home. To be replaced by the Liberty Protection Safeguards (delayed).",
+      "topic": "law"
+    },
+    {
+      "front": "Mental Health Act 1983",
+      "back": "Allows detention and treatment of a mental disorder without consent when someone is a risk to themselves or others. It's separate from the MCA. It's being amended by the Mental Health Act 2025, phased in over several years.",
+      "topic": "law"
+    },
+    {
+      "front": "Can relatives consent for an adult?",
+      "back": "No, unless they hold a valid health and welfare LPA. Otherwise doctors decide in best interests after consulting family.",
+      "topic": "law"
+    },
+    {
+      "front": "Children of Jehovah's Witnesses needing blood",
+      "back": "Doctors can seek a court order (or act in an emergency) to give blood in the child's best interests.",
+      "topic": "law"
+    },
+    {
+      "front": "Children Act 1989: key principle",
+      "back": "The child's welfare is paramount.",
+      "topic": "law"
+    },
+    {
+      "front": "Abortion Act 1967",
+      "back": "Abortion is legal up to 24 weeks with two doctors' agreement on set grounds, and later in some cases (e.g. serious risk to life or severe fetal abnormality).",
+      "topic": "law"
+    },
+    {
+      "front": "Suicide Act 1961",
+      "back": "Suicide is no longer a crime, but encouraging or assisting suicide is (England and Wales).",
+      "topic": "law"
+    },
+    {
+      "front": "Human Tissue Act 2004",
+      "back": "Consent is required for removing, storing and using human tissue and organs (England, Wales and NI). It's overseen by the Human Tissue Authority.",
+      "topic": "law"
+    },
+    {
+      "front": "Organ Donation (Deemed Consent) Act 2019",
+      "back": "Max and Keira's Law: opt-out organ donation in England from 20 May 2020. Wales was 2015, Scotland 2021, Northern Ireland 2023.",
+      "topic": "law"
+    },
+    {
+      "front": "Duty of candour (statutory)",
+      "back": "Regulation 20 (Health and Social Care Act 2008 regulations, 2014): organisations must be open with patients about notifiable safety incidents. Introduced after the Mid Staffordshire inquiry.",
+      "topic": "law"
+    },
+    {
+      "front": "Equality Act 2010",
+      "back": "Bans discrimination based on protected characteristics such as age, disability, race, religion, sex, sexual orientation, pregnancy and gender reassignment.",
+      "topic": "law"
+    },
+    {
+      "front": "Why does confidentiality matter?",
+      "back": "Trust. Without it, patients may hide information or avoid care, harming themselves and the public.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Is confidentiality absolute?",
+      "back": "No. It can be broken with consent, when the law requires it, or in the public interest (risk of death or serious harm).",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Sharing within the care team",
+      "back": "Information can be shared with the team directly caring for the patient (implied consent), unless the patient objects.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "DVLA: GMC guidance",
+      "back": "Tell the patient it's their duty to inform the DVLA. If they keep driving when unfit, make reasonable efforts to persuade them, then tell the DVLA, ideally telling the patient first, and record it.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Notifiable diseases",
+      "back": "Doctors must legally report certain infections (e.g. measles, TB, meningitis) to public health authorities (UKHSA in England; the NHS board in Scotland). Patient consent isn't needed.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Gunshot and knife wounds",
+      "back": "GMC: tell the police when someone arrives with a gunshot or knife wound (not usually self-inflicted), without necessarily giving identifying details at first.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Serious communicable disease and a partner (e.g. HIV)",
+      "back": "Encourage the patient to tell their partner. Disclosure without consent may be justified to protect someone at serious risk. Tell the patient first if possible.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Confidentiality after death",
+      "back": "The duty continues after a patient dies.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Safeguarding and confidentiality",
+      "back": "Concerns about a child or vulnerable adult at risk of serious harm justify sharing with safeguarding services, even without consent.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Caldicott principles",
+      "back": "Principles for handling patient-identifiable information: justify the purpose, use the minimum necessary, access only on a need-to-know basis. Principle 7: the duty to share can be as important as the duty to protect.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "Data Protection Act 2018 / UK GDPR",
+      "back": "Health data is 'special category' data and needs extra protection.",
+      "topic": "confidentiality"
+    },
+    {
+      "front": "When was the NHS founded and by whom?",
+      "back": "5 July 1948. Aneurin (Nye) Bevan was the Health Minister.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Three core founding principles",
+      "back": "Meets the needs of everyone; free at the point of delivery; based on clinical need, not ability to pay.",
+      "topic": "nhs"
+    },
+    {
+      "front": "NHS Constitution",
+      "back": "Sets out patients' and staff rights and responsibilities, and the NHS's 7 principles and values (England, 2009, regularly updated).",
+      "topic": "nhs"
+    },
+    {
+      "front": "10 Year Health Plan (July 2025): the three shifts",
+      "back": "Hospital to community; analogue to digital; sickness to prevention.",
+      "topic": "nhs"
+    },
+    {
+      "front": "NHS England abolition",
+      "back": "Announced in March 2025: NHS England is being merged into the Department of Health and Social Care.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Integrated Care Systems (ICSs)",
+      "back": "Partnerships in England that bring NHS, councils and others together to plan local health and care (statutory since July 2022). There were 42, but ICB mergers from April 2026 have reduced the number.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Waiting list scale",
+      "back": "The elective waiting list in England has been above 7 million for several years. The 18-week referral-to-treatment standard is widely missed.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Resident doctors",
+      "back": "The BMA renamed 'junior doctors' as 'resident doctors' in 2024. In England they took strike action from July 2025, mainly over pay restoration, until they accepted a government offer in June 2026.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Social care and delayed discharge",
+      "back": "Patients who are well enough to leave hospital often can't, because care at home or in care homes isn't available. This blocks beds and slows A&E flow.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Physician associates: 2025 Leng review",
+      "back": "Recommended renaming PAs as 'physician assistants', and that they shouldn't see undifferentiated patients except within clearly defined national protocols.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Who regulates PAs?",
+      "back": "The GMC, since 13 December 2024.",
+      "topic": "nhs"
+    },
+    {
+      "front": "NICE",
+      "back": "The National Institute for Health and Care Excellence: produces guidelines and decides whether treatments are cost-effective for the NHS in England.",
+      "topic": "nhs"
+    },
+    {
+      "front": "CQC",
+      "back": "The Care Quality Commission: the independent regulator that inspects and rates health and social care services in England.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Mid Staffordshire scandal",
+      "back": "Poor care and high death rates in 2005 to 2009. The Francis Report (2013) led to the duty of candour and a focus on openness and compassionate care.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Lucy Letby case: lessons",
+      "back": "A neonatal nurse convicted of murdering babies. The Thirlwall Inquiry looked at how concerns raised by doctors were handled, which highlights the importance of listening to people who speak up.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Freedom to Speak Up Guardians",
+      "back": "Staff in every NHS trust who support colleagues to raise concerns safely. They followed the Francis 'Freedom to Speak Up' review (2015).",
+      "topic": "nhs"
+    },
+    {
+      "front": "Antimicrobial resistance (AMR)",
+      "back": "Bacteria evolving resistance to antibiotics, made worse by overuse. It's a major global threat. The answer is stewardship: prescribe only when needed.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Soft Drinks Industry Levy",
+      "back": "The UK 'sugar tax', introduced in April 2018. Many manufacturers reformulated their drinks to reduce sugar.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Tobacco and Vapes Act 2026",
+      "back": "Became law on 29 April 2026. 'Smokefree generation': no tobacco sales to anyone born on or after 1 January 2009, plus vape restrictions.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Disposable vapes",
+      "back": "Single-use vapes were banned from sale in England from 1 June 2025.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Assisted dying bill (England and Wales)",
+      "back": "The Terminally Ill Adults (End of Life) Bill passed the House of Commons in June 2025, but it ran out of time in the Lords and fell at the end of the session in spring 2026, so it didn't become law. A new bill was defeated at second reading in the Commons, 286 to 270, on 11 September 2026.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Health inequalities: definition",
+      "back": "Unfair and avoidable differences in health between groups of people.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Marmot Review (2010)",
+      "back": "'Fair Society, Healthy Lives': showed a social gradient in health and argued for action on the social determinants of health.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Social determinants of health",
+      "back": "Non-medical factors that shape health, such as income, housing, education, employment, environment and air quality.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Ella Kissi-Debrah",
+      "back": "In 2020 she became the first person in the UK to have air pollution listed as a cause of death, after dying of asthma in 2013 aged 9 in south London.",
+      "topic": "nhs"
+    },
+    {
+      "front": "AI in healthcare: key risks",
+      "back": "Biased training data, errors with false confidence, unclear accountability, data privacy, and deskilling. Doctors stay responsible.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Ageing population: why it pressures the NHS",
+      "back": "More people living with several long-term conditions at once (multimorbidity). That means more appointments, medicines and social care needs.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Burnout in doctors",
+      "back": "Emotional exhaustion, detachment and a reduced sense of achievement. Linked to workload. Support includes supervision, debriefs and NHS Practitioner Health.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Multidisciplinary team (MDT)",
+      "back": "Professionals from different roles (doctors, nurses, radiologists, pharmacists, AHPs) meeting to plan a patient's care together.",
+      "topic": "nhs"
+    },
+    {
+      "front": "SBAR",
+      "back": "Situation, Background, Assessment, Recommendation: a structured way to hand over or escalate concerns.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Human factors",
+      "back": "How people, systems and environments interact to cause or prevent errors, e.g. fatigue, hierarchy, poor design. Checklists like the WHO Surgical Safety Checklist help.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Never events",
+      "back": "Serious, wholly preventable patient safety incidents, e.g. wrong-site surgery or a retained swab.",
+      "topic": "nhs"
+    },
+    {
+      "front": "Devolved health in Greater Manchester",
+      "back": "Since April 2016, Greater Manchester has had devolved control of its health and social care budget (often called 'Devo Manc').",
+      "topic": "nhs"
+    },
+    {
+      "front": "ICE",
+      "back": "Ideas, Concerns, Expectations: ask what the patient thinks is going on, what worries them, and what they hope for.",
+      "topic": "communication"
+    },
+    {
+      "front": "Teach-back",
+      "back": "Ask the patient to explain in their own words, so you can check they've understood you, not to test them.",
+      "topic": "communication"
+    },
+    {
+      "front": "Warning shot",
+      "back": "A short phrase before bad news, like 'I'm afraid I have some difficult news', to prepare the person.",
+      "topic": "communication"
+    },
+    {
+      "front": "Safety-netting",
+      "back": "Telling patients which symptoms mean they should come back or seek urgent help, and when.",
+      "topic": "communication"
+    },
+    {
+      "front": "Professional interpreters vs family",
+      "back": "Use professional interpreters where possible: they're more accurate and protect confidentiality. Avoid using children.",
+      "topic": "communication"
+    },
+    {
+      "front": "Defusing anger: steps",
+      "back": "Stay calm, listen without interrupting, acknowledge feelings, apologise for the experience, find out the facts, agree an action, and protect your own safety.",
+      "topic": "communication"
+    },
+    {
+      "front": "Relative vs absolute risk",
+      "back": "Going from 2% to 1% is a 50% relative reduction but only a 1 percentage-point absolute reduction.",
+      "topic": "stats"
+    },
+    {
+      "front": "Number needed to treat (NNT)",
+      "back": "1 divided by the absolute risk reduction. With an ARR of 1% (0.01), NNT = 100.",
+      "topic": "stats"
+    },
+    {
+      "front": "Sensitivity",
+      "back": "The proportion of people WITH the disease who test positive. High sensitivity means few false negatives, so it's good for ruling out.",
+      "topic": "stats"
+    },
+    {
+      "front": "Specificity",
+      "back": "The proportion of people WITHOUT the disease who test negative. High specificity means few false positives, so it's good for ruling in.",
+      "topic": "stats"
+    },
+    {
+      "front": "Why can a positive screening test still usually be wrong?",
+      "back": "When a disease is rare, false positives can outnumber true positives, so the positive predictive value is low.",
+      "topic": "stats"
+    },
+    {
+      "front": "Confounder",
+      "back": "A third factor linked to both the exposure and the outcome that creates a false association (e.g. deprivation linking fast food shops and obesity).",
+      "topic": "stats"
+    },
+    {
+      "front": "Randomised controlled trial (RCT)",
+      "back": "Participants are randomly allocated to treatment or control, which balances confounders. It's the strongest single study design for testing treatments.",
+      "topic": "stats"
+    },
+    {
+      "front": "Placebo effect",
+      "back": "Improvement caused by expecting treatment rather than the treatment itself. That's why trials use placebos and blinding.",
+      "topic": "stats"
+    },
+    {
+      "front": "Manchester MMI format",
+      "back": "Five stations, 8 minutes each, with 2-minute gaps. Each station has a separate interviewer and you start at a random station.",
+      "topic": "manchester"
+    },
+    {
+      "front": "Is there reading or written prep at the Manchester MMI?",
+      "back": "No. No information is given in advance, and no station has a reading or writing component.",
+      "topic": "manchester"
+    },
+    {
+      "front": "What does the Manchester interview assess?",
+      "back": "Communication, motivation to be a doctor, previous caring experience, medical matters at an informed-layperson level, and ethical issues. It tests values and behaviours, not academic knowledge.",
+      "topic": "manchester"
+    },
+    {
+      "front": "How is learning structured in Years 1 and 2 at Manchester?",
+      "back": "Team-based learning (TBL) with themed cases. Clinical experience from Year 1, with GP and hospital placements and a consultation skills centre.",
+      "topic": "manchester"
+    },
+    {
+      "front": "Manchester clinical years",
+      "back": "From Year 3, you're immersed in clinical placements around four Clinical Education Campuses.",
+      "topic": "manchester"
+    },
+    {
+      "front": "Manchester extras",
+      "back": "Whole-body dissection, intercalation (BSc, master's or MB-PhD), Personal Excellence Path, and a Year 5 student assistantship. It's the UK's largest medical school (over 2,500 students).",
+      "topic": "manchester"
+    },
+    {
+      "front": "Manchester UCAT use",
+      "back": "UCAT threshold plus an SJT band of 1 or 2 to be likely invited to interview. Bands 3 and 4 aren't considered.",
+      "topic": "manchester"
+    }
+  ]
+}

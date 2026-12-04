@@ -1,0 +1,736 @@
+{
+ "id": "manchester",
+ "name": "Manchester",
+ "nation": "england",
+ "interview": {
+  "format": [
+   "Five-station MMI. Each station is 8 minutes, with a 2-minute gap. A different interviewer marks each one, and you start at a random station.",
+   "Nothing is given in advance, and there's no reading or writing at any station.",
+   "Online (Zoom) or in person on campus, according to Manchester's interview pages. Both are assessed identically. Your invite is for in person. Each session is roughly 48 minutes of interview.",
+   "Assessed: communication, motivation for medicine, caring experience, medical matters (current news, at an informed layperson's level) and ethics. It's not a test of academic knowledge.",
+   "Interviewers can include staff, clinicians, patient and lay representatives, medical students and simulated patients. Scores are independent between stations.",
+   "Manchester said it might replace one station with a group task for 2026/7. Check your invitation for the final format.",
+   "No decision on the day. The personal statement isn't normally read, and the reference is read after the interview."
+  ],
+  "sources": [
+   "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/",
+   "https://www.bmh.manchester.ac.uk/study/medicine/interviews/interview/",
+   "https://www.bmh.manchester.ac.uk/study/medicine/interviews/structure/",
+   "https://www.bmh.manchester.ac.uk/study/medicine/apply/decision/",
+   "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/",
+   "https://www.bmh.manchester.ac.uk/study/medicine/apply/ucas/"
+  ]
+ },
+ "whyUni": [
+  {
+   "front": "What is 'the key Manchester approach' to learning?",
+   "back": "Themed case discussions in small, facilitated groups. You learn the science through a patient's story, not in separate subject blocks. Say: \"I like that the science is always hung on a patient. On placement I remembered things because they were attached to someone's case, and the themed cases work the same way.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "How are Years 1 and 2 taught?",
+   "back": "Team-based learning (TBL): \"themed cases are used as the basis for the Team-based learning (TBL) approach\". Say: \"TBL makes you accountable to your team, not just yourself. That's how the front row works for me in rugby. If I don't do my job, the people next to me feel it.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/teaching-learning/"
+  },
+  {
+   "front": "How does Manchester teach communication before you're on the wards?",
+   "back": "Consultation skills sessions with simulated patients played by actors. Years 1 and 2 have a dedicated Consultation Skills Learning Centre. Say: \"You can practise a difficult conversation and get feedback before a real patient is on the other end. I'd value that, because explaining things is a skill I've had to work on coaching younger players.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/teaching-learning/"
+  },
+  {
+   "front": "Does Manchester have lab teaching?",
+   "back": "Yes. There are hands-on physiology and pharmacology lab sessions alongside the case-based work. Say: \"It's not just discussion. You get to see the physiology yourself, which is the side of biology that first pulled me in.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/teaching-learning/"
+  },
+  {
+   "front": "What anatomy teaching does Manchester offer?",
+   "back": "Dissection. The medical school's own page says it is \"one of the only medical schools in the UK to offer whole body dissection\". Say: \"Learning anatomy on a real body, from a person who chose to donate it, teaches the anatomy and the respect at the same time.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/"
+  },
+  {
+   "front": "Manchester is huge. How big are the groups?",
+   "back": "It's the largest medical school in the UK, with over 2,500 undergraduate medical students. It still says it has \"some of the smallest class sizes\". Say: \"You get the resources of a big school but you learn in small groups, where you can't hide and you get to know your tutors.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/ ; https://www.bmh.manchester.ac.uk/study/medicine/"
+  },
+  {
+   "front": "What is the Personal Excellence Path (PEP)?",
+   "back": "A strand that runs through the course and gives you \"flexibility to create a bespoke education\": an Applied PEP project in Year 3 and a Quality and Evidence PEP in Year 5. Say: \"I'd use PEP to follow up my EPQ interest in air pollution and asthma. I like that the course expects you to build your own interests, not just tick boxes.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "What are Student Selected Career Placements?",
+   "back": "The course page lists them as a special feature next to PEP, and Year 3 includes a four-week student-selected placement. Say: \"Having some choice means I can test areas I'm curious about before I commit.\" Don't claim more detail than that unless you've read it.",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "Where are you based in Years 1 and 2?",
+   "back": "Mostly the Stopford Building on the Oxford Road campus, with an anatomy dissection room, a Consultation Skills Learning Centre, IT clusters and a dedicated library. There are clinical visits across the North West. Say: \"One base for the science years, with regular trips out to real clinical settings.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "What themes come up in Year 1?",
+   "back": "Themes include the life cycle, cardiorespiratory fitness and the immune system, taught over four semesters across Years 1 and 2. Say: \"Cardiorespiratory is the one I'd be most excited about, given my own asthma and my EPQ.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "What is 'Mind and Movement'?",
+   "back": "One of the Years 1 and 2 themes, covering neuroscience and neuropsychiatry. Other themes include nutrition, metabolism and excretion. Say: \"I like that mental health and neuroscience are taught together early, not left as an afterthought.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "When do you get clinical contact at Manchester?",
+   "back": "From Year 1. Early placements happen \"in both the hospital and general practice setting\", and clinical experience runs \"throughout the five years\". Say: \"Seeing patients early keeps the science anchored in why it matters. That was the main thing my placement taught me.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/clinical-experience-placements/ ; https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "What happens in Year 3?",
+   "back": "Clinical immersion at your campus and GP practices: five placements, an Applied PEP project and a four-week student-selected placement. From Year 3 \"you will predominantly learn at your teaching hospital\". Say: \"Year 3 is the jump from case discussions to being part of a team on the wards.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/ ; https://www.bmh.manchester.ac.uk/study/medicine/your-studies/clinical-experience-placements/"
+  },
+  {
+   "front": "What does Year 4 cover?",
+   "back": "Fourteen specialities, then a student elective, \"commonly an overseas experience of medical practice\". Say: \"The elective is a chance to see how medicine works where resources are different. That links to why I fundraised for MSF.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "How does Year 5 prepare you to be a doctor?",
+   "back": "It's built around preparing for foundation practice: the Prescribing Safety Assessment, the MLA, a Quality and Evidence PEP and a four-week student assistantship. Say: \"The assistantship means your first job as an FY1 isn't the first time you've done the role.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "How is the national licensing exam handled?",
+   "back": "Manchester says \"the MLA is fully integrated into the assessments that you will normally take during the course\". Say: \"It isn't a separate hurdle bolted on at the end. It's built into how they already assess you.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "How are you assessed?",
+   "back": "Summative assessment \"normally\" at the end of each year: written exams, Clinical Competency Assessments (OSCEs), workplace-based assessments, written reports for personalised modules, and professional behaviour. Formative tests give feedback along the way. Say: \"I like that professional behaviour is assessed formally, because that's what patients notice first.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "What are Manchester's four Clinical Education Campuses?",
+   "back": "MFT Oxford Road, MFT Wythenshawe, Lancashire Teaching Hospitals (Preston), and the Northern Care Alliance (formerly Salford Royal). Say: \"Four very different settings, from central Manchester to Lancashire, so you see city and town populations.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
+  },
+  {
+   "front": "What exactly is a Clinical Education Campus?",
+   "back": "\"A main teaching hospital partnered with a network of secondary and primary healthcare facilities and services.\" Students are \"predominantly based\" there for the final three years. Say: \"You belong to one hospital community for three years, so the staff get to know you. That's how you get trusted with more.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/facilities/"
+  },
+  {
+   "front": "When do you find out your campus?",
+   "back": "Allocation is told at the end of the first semester of Year 1, and in Years 3 to 5 students live within \"easily commutable distance\" of their campus. Say: \"I'd be happy at any of them. Each gives a different patient population.\"",
+   "source": "https://www.mbchbhandbook.manchester.ac.uk/progression-transition/transition-from-year-2-to-year-3/ ; https://www.bmh.manchester.ac.uk/study/medicine/your-studies/clinical-experience-placements/"
+  },
+  {
+   "front": "Is it all big teaching hospitals?",
+   "back": "No. District General Hospital attendance is a required part of the programme, and some specialties may need travel to other sites. Say: \"I'd see everyday district hospital medicine as well as specialist centres, which is the range I'll need as an FY1.\"",
+   "source": "https://www.mbchbhandbook.manchester.ac.uk/progression-transition/transition-from-year-2-to-year-3/"
+  },
+  {
+   "front": "Name a specialist site students can be placed at.",
+   "back": "The Christie NHS Foundation Trust is listed among the placement sites, as are the Northern Care Alliance Neurology and Dermatology Centres. Say: \"Specialist cancer care at the Christie, as well as general hospitals, gives a real range.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/clinical-experience-placements/"
+  },
+  {
+   "front": "What community and GP placements are there?",
+   "back": "Placements in \"General Practices in Greater Manchester, the community and beyond\". Years 3 to 5 include GP practices and \"community integrated care services\". Say: \"Most care happens outside hospital. If I'm going to understand things like asthma control, I need to see it in GP.\"",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/ ; https://www.bmh.manchester.ac.uk/study/medicine/your-studies/clinical-experience-placements/"
+  },
+  {
+   "front": "When can you intercalate at Manchester?",
+   "back": "After your second, third or fourth year. You can do a BSc, a master's or an MB-PhD. Say: \"I like the flexibility. I could decide once I know which area I want to dig into.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/intercalation/"
+  },
+  {
+   "front": "What intercalation options are there?",
+   "back": "Eight BSc courses (for example Global Health, Neuroscience and Medical Physiology), 25 MSc, MPH or MA courses, and one MRes in Public Health. Say: \"The MRes in Public Health stands out for me, because my EPQ is on air pollution and asthma.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/intercalation/"
+  },
+  {
+   "front": "Is there an MB-PhD?",
+   "back": "Yes, including an MB-PhD in Cancer Sciences funded by Cancer Research UK. Say: \"It shows research isn't separate from the medical course here.\"",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/your-studies/intercalation/"
+  },
+  {
+   "front": "Why is Greater Manchester a good place to learn medicine?",
+   "back": "The University describes it as \"a living lab at the scale of three million people\". Say: \"A big, varied population means a wide range of conditions and backgrounds. You learn to communicate with everyone, not one type of patient.\"",
+   "source": "https://www.manchester.ac.uk/about/bicentenary/talk-200/talking-health-innovation/"
+  },
+  {
+   "front": "What's Manchester's link to the start of the NHS?",
+   "back": "A University health researcher describes Greater Manchester as \"more or less, in the birthplace of the NHS\", because Trafford General was the first NHS hospital. Say: \"Training where the NHS started feels meaningful, especially now, when the NHS is being reorganised.\"",
+   "source": "https://www.manchester.ac.uk/about/bicentenary/talk-200/talking-health-innovation/"
+  },
+  {
+   "front": "What is 'Devo Manc' in health?",
+   "back": "Greater Manchester was \"one of the first places, if not the first place\" to have NHS resources devolved to local control. Say: \"It means health and social care can be planned together for one region. That interests me because my EPQ on air pollution and asthma got me thinking about health outside hospital.\"",
+   "source": "https://www.manchester.ac.uk/about/bicentenary/talk-200/talking-health-innovation/"
+  },
+  {
+   "front": "What big research resource is coming to Manchester?",
+   "back": "UK Biobank is moving its headquarters from Stockport to the University campus. Say: \"It's a sign of how much population health research is happening right next to the medical school.\"",
+   "source": "https://www.manchester.ac.uk/about/bicentenary/talk-200/talking-health-innovation/"
+  },
+  {
+   "front": "How old is Manchester Medical School?",
+   "back": "Its origins go back to 1824, celebrated in the bicentenary. Thomas Henry Huxley opened a new medical school building in 1874. Say \"origins in 1824\". Don't say it was founded in 1874.",
+   "source": "https://www.manchester.ac.uk/about/magazine/features/a-vintage-year/ ; https://www.manchester.ac.uk/about/history-heritage/history/buildings/medical-school/"
+  },
+  {
+   "front": "Who was Catherine Chisholm?",
+   "back": "In 1904 she became the first female student to qualify as a doctor at Manchester. Say it as a fact if it comes up, but don't make history the centre of your 'why Manchester' answer.",
+   "source": "https://www.manchester.ac.uk/about/magazine/features/a-vintage-year/"
+  },
+  {
+   "front": "Who is the Stopford Building named after?",
+   "back": "Lord (John Sebastian Bach) Stopford: Professor of Anatomy, then Dean of Medicine, then Vice-Chancellor. The medical school moved there in 1974, and it's still the base for Years 1 and 2. Only use this if asked. It's a nice detail, not a reason to apply.",
+   "source": "https://www.manchester.ac.uk/about/history-heritage/history/buildings/medical-school/"
+  },
+  {
+   "front": "Does Manchester read your personal statement?",
+   "back": "\"We do not normally read the personal statement\", and the reference is read after your interview. So the MMI carries your story. Say your examples out loud. Don't assume they've seen them.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/ucas/"
+  },
+  {
+   "front": "Can you get a Manchester offer without an interview?",
+   "back": "No: \"We do not make any offers without interview.\" The final decision is made by the Academic Lead for Admissions, and there's no decision on the day. Treat every station as if it's the one that counts.",
+   "source": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/ ; https://www.bmh.manchester.ac.uk/study/medicine/apply/decision/"
+  },
+  {
+   "front": "What do they want from work experience?",
+   "back": "\"We are not looking for a particular number of hours\", and shadowing isn't required. They want caring experience and what you learned from it. Talk about what you noticed and how it changed you, not how many days you did.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/faqs/"
+  },
+  {
+   "front": "What does the Manchester MMI look like?",
+   "back": "Five stations, eight minutes each, with a two-minute gap between them. Each has a different interviewer, and you start at a random station. Nothing is given in advance and there's no reading or writing. Eight minutes means follow-ups. Give a clear first answer, then go deeper.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/"
+  },
+  {
+   "front": "What do the stations assess?",
+   "back": "Communication, why you want to be a doctor, caring experience, medical matters (current news, at an informed layperson's level) and ethics. \"The interview is not a test of your academic knowledge.\" Prepare stories and one or two current topics, not textbook facts.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/"
+  },
+  {
+   "front": "How are the ethics stations marked?",
+   "back": "No particular viewpoint is expected. They look at how \"coherently you express the ethical dilemmas\". Show both sides, give a reasoned view, and say what would change your mind.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/interviews/interview/"
+  },
+  {
+   "front": "Who might be interviewing you?",
+   "back": "University and clinical staff, patient and lay representatives, current medical students and simulated patients. Talk to everyone as if they're a patient or a colleague. A lay rep notices jargon.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/"
+  },
+  {
+   "front": "Is each station scored separately?",
+   "back": "Yes. Scores are entered on an iPad, and interviewers \"do not see the scores from any other stations\". A shaky station doesn't carry over, so reset in the two-minute gap.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/interviews/interview/"
+  },
+  {
+   "front": "Is there a group task?",
+   "back": "Manchester said it was \"potentially replacing one MMI interview station with a group task for the 2026/7 application cycle\", with the format confirmed to applicants. Check your invitation email. If there is one, include quieter people and summarise for the group.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/"
+  },
+  {
+   "front": "What does Manchester say about interview coaching?",
+   "back": "Be conversational and don't over-rehearse. The school doesn't endorse commercial interview courses. Know your stories, but don't recite scripts.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/interviews/"
+  },
+  {
+   "front": "What is MAP?",
+   "back": "The Manchester Access Programme is \"the University's award-winning widening participation scheme for local Year 12 students in Greater Manchester\", with its own MMI preparation day. Useful if asked about widening access. It shows the school invests in its local community.",
+   "source": "https://www.bmh.manchester.ac.uk/study/medicine/apply/widening-access/"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "MCA 2005: the five principles (s1)?",
+   "back": "1) Assume capacity unless it's established they lack it. 2) Not unable to decide until all practicable steps to help have been tried. 3) An unwise decision isn't proof of incapacity. 4) Anything done for someone lacking capacity must be in their best interests. 5) Consider the less restrictive option.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/1"
+  },
+  {
+   "front": "MCA 2005: who lacks capacity (s2)?",
+   "back": "Someone unable to make a specific decision at the material time because of \"an impairment of, or a disturbance in the functioning of, the mind or brain\". It can be temporary or permanent. It's decided on the balance of probabilities, never by age, appearance or condition alone.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/2"
+  },
+  {
+   "front": "MCA 2005: the functional test (s3)?",
+   "back": "A person can't decide if they can't: understand the relevant information, retain it, use or weigh it, or communicate the decision (by any means). Retaining it briefly is enough. You must explain it in a way that suits them.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/3"
+  },
+  {
+   "front": "MCA 2005: what goes into best interests (s4)?",
+   "back": "Their past and present wishes, feelings, beliefs and values. Whether they're likely to regain capacity (could it wait?). Involve them as far as possible, and consult carers or attorneys. For life-sustaining treatment, never be motivated by a desire to bring about death.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/4"
+  },
+  {
+   "front": "Who can make an advance decision to refuse treatment?",
+   "back": "Someone aged 18 or over, while they have capacity (MCA s24). They can withdraw or change it any time they have capacity.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/24"
+  },
+  {
+   "front": "What makes an advance decision valid for refusing life-sustaining treatment?",
+   "back": "It must say it applies \"even if life is at risk\", be in writing, be signed, and be witnessed (MCA s25(5)-(6)). It's invalid if withdrawn, overridden by a later LPA covering that treatment, or contradicted by clearly inconsistent conduct.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/25"
+  },
+  {
+   "front": "What is a lasting power of attorney (LPA)?",
+   "back": "A person aged 18+ with capacity appoints an attorney for health and welfare and/or property decisions. It must be registered before it can be used (MCA s9).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/9"
+  },
+  {
+   "front": "When must an IMCA be instructed?",
+   "back": "Before serious medical treatment for someone lacking capacity who has nobody appropriate to consult apart from paid carers. The NHS body \"must instruct an independent mental capacity advocate\" (MCA s37).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/37"
+  },
+  {
+   "front": "DoLS or Liberty Protection Safeguards: which applies now?",
+   "back": "DoLS still operates. The Liberty Protection Safeguards were due in April 2022 but have been \"postponed with no new implementation date announced\" (gov.uk, Nov 2026).",
+   "topic": "law",
+   "source": "https://www.gov.uk/government/statistics/deprivation-of-liberty-safeguards-england-2025-to-2026/deprivation-of-liberty-safeguards-england-2025-to-2026-background-quality-and-methodology"
+  },
+  {
+   "front": "Can a 16-year-old consent to treatment without a parent?",
+   "back": "Yes. Under the Family Law Reform Act 1969 s8, consent at 16-17 \"shall be as effective as it would be if he were of full age\". They're presumed to have capacity.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1969/46/section/8"
+  },
+  {
+   "front": "What is Gillick competence?",
+   "back": "An under-16 can consent if they have \"enough intelligence, competence and understanding to fully appreciate what's involved in their treatment\" (NHS). Capacity is decision-specific. A child may be competent for simple treatment but not for complex, high-risk treatment (GMC 0-18 para 26).",
+   "topic": "law",
+   "source": "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/children/"
+  },
+  {
+   "front": "Fraser criteria: when can a doctor give an under-16 contraception without telling parents?",
+   "back": "When the young person understands the advice, can't be persuaded to tell their parents (or let you tell them), is very likely to have sex anyway, their health is likely to suffer without it, and it's in their best interests (GMC 0-18 para 63).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/contraception-abortion-and-sexually-transmitted-infections-stis"
+  },
+  {
+   "front": "If you decide not to prescribe to an under-16, can you tell the parents?",
+   "back": "Usually not. The GMC says to \"keep consultations confidential even if you decide not to provide advice or treatment\", except in exceptional circumstances such as safeguarding (0-18 para 64).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/contraception-abortion-and-sexually-transmitted-infections-stis"
+  },
+  {
+   "front": "For a child who lacks capacity, whose consent do you need?",
+   "back": "\"It is usually sufficient to have consent from one parent\" with parental responsibility. If parents disagree, seek legal advice about going to court (GMC 0-18 para 27).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/making-decisions"
+  },
+  {
+   "front": "Can parents override a competent young person?",
+   "back": "Parents can't override a competent young person's consent. In England, overriding a competent refusal is \"complex\" and usually needs legal advice or the courts. You weigh the harm of overriding their refusal against the benefit of treatment (GMC 0-18 paras 31-32).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/making-decisions"
+  },
+  {
+   "front": "Children Act 1989: what's the paramount consideration?",
+   "back": "In court decisions about a child's upbringing, \"the child's welfare shall be the court's paramount consideration\" (s1). The welfare checklist includes the child's wishes and feelings in light of their age and understanding.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1989/41/section/1"
+  },
+  {
+   "front": "Who has parental responsibility?",
+   "back": "Both parents, if married at the birth. If they weren't, the mother automatically has it, and the father only if he has acquired it (for example by registration or a court order) (Children Act 1989 s2).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1989/41/section/2"
+  },
+  {
+   "front": "Which act puts a safeguarding duty on NHS bodies?",
+   "back": "The Children Act 2004 s11. NHS trusts, ICBs and others must carry out their functions with regard to \"the need to safeguard and promote the welfare of children\".",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2004/31/section/11"
+  },
+  {
+   "front": "Montgomery (2015): the test for disclosing risk?",
+   "back": "A risk is material if a reasonable person in the patient's position would attach significance to it, or if the doctor knows (or should know) that this patient would. You must also discuss reasonable alternatives.",
+   "topic": "law",
+   "source": "https://supremecourt.uk/uploads/uksc_2013_0136_press_summary_041af54d0c.pdf"
+  },
+  {
+   "front": "What did Montgomery change?",
+   "back": "Risk disclosure is no longer judged by Bolam (what a responsible body of doctors would do). It's judged by the patient. Materiality can't be reduced to percentages, it needs dialogue, and the therapeutic exception is narrow.",
+   "topic": "law",
+   "source": "https://supremecourt.uk/uploads/uksc_2013_0136_press_summary_041af54d0c.pdf"
+  },
+  {
+   "front": "GMC Decision making and consent: the core idea?",
+   "back": "Seven principles. Decision making is \"an ongoing process focused on meaningful dialogue\": find out what matters to the patient, and discuss benefits, harms and reasonable alternatives, including doing nothing.",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent"
+  },
+  {
+   "front": "When can you break confidentiality?",
+   "back": "It's \"not absolute\". With consent, if required by law, when justified in the public interest (a risk of serious harm to others), or for the overall benefit of a patient lacking capacity. Disclose the minimum necessary (GMC Confidentiality paras 9-10).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosing-patients-personal-information-a-framework"
+  },
+  {
+   "front": "A patient with uncontrolled epilepsy keeps driving. What's the process?",
+   "back": "The driver must tell the DVLA. Tell them that, and that you may disclose if they don't. If they keep driving and others are at risk, disclose promptly to the DVLA's medical adviser. Tell the patient before if you can and in writing after, and record it (GMC paras 6-10).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva/patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva"
+  },
+  {
+   "front": "Which confidentiality breach is a legal duty for infection?",
+   "back": "Notifiable diseases. A doctor must notify the local authority's proper officer on reasonable suspicion: in writing within 3 days, or orally straight away if urgent (Health Protection (Notification) Regulations 2010).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/uksi/2010/659/regulation/2"
+  },
+  {
+   "front": "Gunshot and knife wounds: do you call the police?",
+   "back": "Usually yes for gunshot wounds, and for knife wounds from an attack. Not usually for accidental or self-harm knife injuries. Don't give the name in the first contact, and never let police delay treatment. Under-18s raise child protection concerns (GMC).",
+   "topic": "law",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---reporting-gunshot-and-knife-wounds/reporting-gunshot-and-knife-wounds"
+  },
+  {
+   "front": "FGM: what's the mandatory reporting duty?",
+   "back": "If FGM appears to have been carried out on a girl under 18 (she tells you, or you see signs), a healthcare professional must report to the police within one month (FGM Act 2003 s5B).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2003/31/section/5B"
+  },
+  {
+   "front": "Abortion Act 1967: the main ground and limit?",
+   "back": "Two doctors must agree in good faith. Ground (a), up to 24 weeks: continuing carries greater risk to the physical or mental health of the woman or her existing children. No time limit for risk to life, grave permanent injury, or serious fetal abnormality.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1967/87/section/1"
+  },
+  {
+   "front": "Can a doctor conscientiously object to abortion?",
+   "back": "Yes, they have no duty to take part (Abortion Act s4). The exception is treatment needed to save life or prevent grave permanent injury. The GMC says objection must never block a patient's access to care.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1967/87/section/4"
+  },
+  {
+   "front": "Organ donation in England: what's the law?",
+   "back": "Deemed consent (opt-out) for adults from 20 May 2020. It doesn't apply to excepted adults, such as people resident under 12 months or those who lacked capacity for a significant period before death. Family can give information that the person wouldn't have consented.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/2019/7/section/1"
+  },
+  {
+   "front": "Assisted dying in England: the law now?",
+   "back": "Still illegal. Encouraging or assisting suicide is an offence with a maximum of 14 years, and prosecution needs the DPP's consent (Suicide Act 1961 s2). The 2024-26 bill fell in the Lords. The 2026-27 bill was defeated at Commons second reading (bill page checked 3 Dec 2026).",
+   "topic": "law",
+   "source": "https://bills.parliament.uk/bills/4157"
+  },
+  {
+   "front": "Mental Health Act 1983: section 2 vs section 3?",
+   "back": "s2: assessment, up to 28 days, on two doctors' recommendations. s3: treatment, where appropriate treatment is available and it's necessary for the patient's health or safety or to protect others. The Mental Health Act 2025 got Royal Assent on 18 Dec 2025, but most changes start later by regulations.",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/ukpga/1983/20/section/3"
+  },
+  {
+   "front": "Statutory duty of candour: what must a provider do?",
+   "back": "After a notifiable safety incident, tell the person as soon as reasonably practicable, including an apology (\"an expression of sorrow or regret\"), then follow it up in writing (Regulation 20, 2014).",
+   "topic": "law",
+   "source": "https://www.legislation.gov.uk/uksi/2014/2936/regulation/20"
+  },
+  {
+   "front": "What is an ICS?",
+   "back": "An integrated care system, legally established on 1 July 2022. Each one has an ICB (an NHS body that plans services and holds the budget) and an ICP (a joint committee with local councils that writes the integrated care strategy). They replaced CCGs.",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/integratedcare/what-is-integrated-care/"
+  },
+  {
+   "front": "How many ICBs are there now?",
+   "back": "36. On 1 April 2026, 12 ICBs were abolished, 6 new ones created and one boundary widened (previously 42). ICBs were asked to cut running costs by about 50% and become \"strategic commissioners\".",
+   "topic": "nhs",
+   "source": "https://www.england.nhs.uk/integratedcare/integrated-care-in-your-area/"
+  },
+  {
+   "front": "What's happening to NHS England?",
+   "back": "On 13 March 2025 the Prime Minister announced NHS England, an arm's-length body, would be abolished and NHS management brought into DHSC. The Health Bill to do this passed the Commons in September 2026 and has been in Lords committee stage since 28 October 2026, so it isn't law yet.",
+   "topic": "nhs",
+   "source": "https://www.gov.uk/government/speeches/pm-remarks-on-the-fundamental-reform-of-the-british-state-13-march-2025 ; https://bills.parliament.uk/bills/4124/stages"
+  },
+  {
+   "front": "What does the Medical Training (Prioritisation) Act 2026 do?",
+   "back": "It prioritises UK medical graduates for Foundation and specialty training. It received Royal Assent on 5 March 2026, in response to intense competition: in 2025 about 41,000 people (about 25,000 of them trained overseas) applied for 12,833 specialty posts.",
+   "topic": "nhs",
+   "source": "https://www.legislation.gov.uk/ukpga/2026/7 ; https://www.gov.uk/government/publications/impact-statement-medical-training-prioritisation-bill/medical-training-prioritisation-bill-impact-statement"
+  }
+ ],
+ "stations": [
+  {
+   "id": "manp-01",
+   "type": "manchester",
+   "title": "Why Manchester?",
+   "prompt": "Why do you want to study medicine at Manchester specifically?",
+   "followups": [
+    "What do you know about how Years 1 and 2 are taught?",
+    "Which Clinical Education Campus would you want, and why?",
+    "What would you do with the Personal Excellence Path?"
+   ],
+   "framework": "feature-evidence-fit",
+   "mustCover": [
+    "Two official features, named accurately (themed cases or TBL, Year 1 clinical contact, CECs, PEP)",
+    "Evidence from your own life for each",
+    "Why it fits how you learn",
+    "No league tables or generic praise"
+   ],
+   "medicineLink": "Manchester doesn't normally read the personal statement, so this station is where your research and your fit both have to come across.",
+   "modelAnswer": "Two things stand out for me. First, the way it's taught: themed case discussions in small groups, with team-based learning in Years 1 and 2. I learn best when I'm accountable to other people. In the front row at rugby, if I don't do my job the people next to me feel it, and TBL works the same way. Second, the clinical side starts in Year 1, then from Year 3 you're based at one Clinical Education Campus for three years. On my radiology placement I learned most by being part of the team, so belonging to one hospital community appeals to me. And the Personal Excellence Path would let me follow up my EPQ on air pollution and asthma properly.",
+   "storyIds": [
+    "rugby-prop",
+    "white-mass",
+    "epq-asthma"
+   ]
+  },
+  {
+   "id": "manp-02",
+   "type": "manchester",
+   "title": "Manchester-style station: caring experience, eight minutes deep",
+   "prompt": "Tell me about a time you looked after someone, or saw someone being cared for. (The interviewer will keep asking 'why?' and 'what next?' for the full eight minutes.)",
+   "followups": [
+    "What did you actually do, rather than watch?",
+    "How did the patient feel, and how do you know?",
+    "What would you have done if you were the doctor?",
+    "What did that change about how you see medicine?"
+   ],
+   "framework": "starr",
+   "mustCover": [
+    "A specific moment, not a CV list",
+    "Your own action, however small",
+    "The patient's perspective",
+    "A reflection that links to being a doctor",
+    "Room left for follow-ups (60-second first answer)"
+   ],
+   "medicineLink": "Caring experience is one of Manchester's named assessment areas. They don't count hours, they look for what you noticed and learned.",
+   "modelAnswer": "On my radiology placement, the team was in a separate room waiting for results, and I went with a nurse to check on the patient. They were in a lot of pain, and it was getting worse. I couldn't do anything clinical, but I was there with the nurse while we waited. What stayed with me was the gap in time. Time felt like it had stopped for me, but for them every minute mattered. It made me more sure about medicine, because I want to be the person who can act on that responsibility.",
+   "storyIds": [
+    "waiting-results",
+    "placement-journey"
+   ]
+  },
+  {
+   "id": "manp-03",
+   "type": "nhs",
+   "title": "Medical matters: the 10 Year Health Plan",
+   "prompt": "The government says it wants to move care 'from hospital to community'. What does that mean, and is it realistic?",
+   "followups": [
+    "What's a neighbourhood health centre?",
+    "What could go wrong?",
+    "How does this affect a patient with asthma?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "The three shifts named correctly",
+    "One concrete example",
+    "Both sides: benefits and risks (staff, social care, funding)",
+    "A clear view as an informed layperson"
+   ],
+   "medicineLink": "Manchester tests 'medical matters' at an informed-layperson level. Accuracy and balance beat detail.",
+   "modelAnswer": "The 10 Year Health Plan, from July 2025, has three shifts: hospital to community, analogue to digital, and sickness to prevention. The first means more care in neighbourhood health centres and GP, starting where healthy life expectancy is lowest. For something like asthma that makes sense. Most of the work is control and inhalers, which should happen near home, not in A&E. The risk is that care moves out before staff and money do. Lord Darzi's 2024 report said the NHS was in 'critical condition', with about 13% of beds taken by people waiting for care elsewhere. So I think the direction is right, but it only works if community and social care are funded first.",
+   "storyIds": [
+    "epq-asthma"
+   ]
+  },
+  {
+   "id": "manp-04",
+   "type": "ethics",
+   "title": "Advance decision refusing treatment",
+   "prompt": "An unconscious 70-year-old arrives in A&E needing a life-saving blood transfusion. His daughter shows you a signed, witnessed document he wrote two years ago refusing transfusion 'even if my life is at risk'. What do you do?",
+   "followups": [
+    "What if it wasn't witnessed?",
+    "What if his daughter begs you to treat him?",
+    "What if he'd recently been talking about wanting every treatment?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Check validity: 18+, capacity at the time, written, signed, witnessed, 'even if life is at risk'",
+    "Check applicability and whether it's been withdrawn or contradicted",
+    "A valid decision must be respected even if the outcome is death",
+    "Senior and legal advice if in doubt, and treat while you check if genuinely uncertain"
+   ],
+   "medicineLink": "Advance decisions are where autonomy is tested hardest. The MCA makes a valid, applicable one binding.",
+   "modelAnswer": "My first step would be to check the document is real and valid, while keeping him stable with everything except the transfusion. Under the Mental Capacity Act, a refusal of life-sustaining treatment has to be in writing, signed, witnessed, and say it applies even if life is at risk. This one seems to. I'd also check it applies to this situation and that he hasn't withdrawn it or acted clearly against it since. If it's valid, I think we have to respect it, even though it's hard, because it's his decision made while he had capacity. I'd support his daughter, explain why, and involve a senior. If there was real doubt about validity, I'd treat while we resolved it.",
+   "storyIds": []
+  },
+  {
+   "id": "manp-05",
+   "type": "ethics",
+   "title": "Gunshot wound and confidentiality",
+   "prompt": "A 24-year-old comes into A&E with a gunshot wound to the leg. He begs you not to tell the police. What should happen?",
+   "followups": [
+    "What would you tell the police?",
+    "What if he was 16?",
+    "What if it was a knife wound he says was an accident?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Treat first, and police must never delay treatment",
+    "GMC: police should usually be informed for gunshot wounds",
+    "Initial contact without his name or address",
+    "Tell him what you're doing and why, and the public safety rationale",
+    "Under-18: child protection"
+   ],
+   "medicineLink": "Confidentiality isn't absolute. The GMC gives specific guidance for weapon injuries because of the risk to others.",
+   "modelAnswer": "The first priority is treating his wound, and nothing the police want should delay that. On confidentiality, the GMC says the police should usually be told when someone comes in with a gunshot wound, because there may be an ongoing risk to other people. But the first contact shouldn't include his name or address. Then it's about whether the police need more, and that's a judgement about serious harm or serious crime. I'd be honest with him that we have to let them know a shooting has happened, and why, rather than doing it behind his back. If he were under 18, it would also be a child protection concern.",
+   "storyIds": []
+  },
+  {
+   "id": "manp-06",
+   "type": "roleplay",
+   "title": "Simulated patient: a parent and a 16-year-old's consent",
+   "prompt": "(Actor) You're a medical student. A mother is upset because her 16-year-old son agreed to minor surgery without her. She says, 'He's a child. You needed my permission.' Explain the situation to her.",
+   "followups": [
+    "Mother: 'So I have no say at all?'",
+    "Mother: 'What if he's making a mistake?'"
+   ],
+   "framework": "spies",
+   "mustCover": [
+    "Acknowledge her worry first",
+    "Explain clearly: at 16, consent is as effective as an adult's",
+    "Encourage family involvement with his agreement",
+    "Offer for her to speak to the doctor",
+    "Check understanding and avoid jargon"
+   ],
+   "medicineLink": "Simulated patients are part of Manchester's interview panel. They score how you make the person feel, not just accuracy.",
+   "modelAnswer": "I can see this has come as a shock, and it's natural to want to be involved when it's your son. Can I explain how it works? From 16, the law treats a young person's consent to treatment the same as an adult's, as long as they understand what's involved, and the doctors would have checked that with him. That doesn't mean you're shut out. Most young people want their parents involved, and the team would encourage him to talk it through with you. Would it help if I asked the doctor to come and go through the operation with you both, so you can ask your questions? What worries you most about it?",
+   "storyIds": [
+    "spark-breathing",
+    "coaching"
+   ]
+  },
+  {
+   "id": "manp-07",
+   "type": "teamwork",
+   "title": "Team-based learning: a teammate hasn't prepared",
+   "prompt": "You're in a TBL group in Year 1. One member keeps arriving without having done the prep, and the team's scores are suffering. What do you do?",
+   "followups": [
+    "What if they say they're struggling at home?",
+    "When would you go to the facilitator?",
+    "What if the rest of the team wants to report them now?"
+   ],
+   "framework": "starr",
+   "mustCover": [
+    "Speak privately first, curious not accusing",
+    "Consider underlying reasons (wellbeing)",
+    "Agree team expectations together",
+    "Signpost support or the facilitator if it continues",
+    "Link to professionalism and patient safety later"
+   ],
+   "medicineLink": "TBL is how Manchester teaches Years 1 and 2. This tests whether you'd make a good team member and colleague.",
+   "modelAnswer": "I'd talk to them privately first, and be curious rather than accusing, because there's often a reason. Something like, 'I've noticed the prep's been hard to fit in. Is everything OK?' If it's a wellbeing or home issue, I'd point them to their personal tutor and support services, and the team could cover while they get help. If it's organisation, we could agree as a group what everyone does before each session. I learned that with the sentry exercise in cadets: we hadn't agreed the standard beforehand. If it carried on with no change, I'd go to the facilitator, because in medicine not preparing eventually affects patients.",
+   "storyIds": [
+    "sentry-disagreement",
+    "flight-sergeant"
+   ]
+  },
+  {
+   "id": "manp-08",
+   "type": "nhs",
+   "title": "Greater Manchester: health devolution and inequality",
+   "prompt": "Greater Manchester was one of the first places to have NHS resources devolved to local control. What are the advantages and risks of running health locally?",
+   "followups": [
+    "What has health got to do with housing or air quality?",
+    "Could devolution make a 'postcode lottery' worse?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "What devolution means (local control of NHS resources)",
+    "The advantage: joining up health with wider determinants",
+    "The risk: unequal care between areas",
+    "A link to ICSs and the national direction"
+   ],
+   "medicineLink": "The University describes Greater Manchester as 'a living lab at the scale of three million people'. Knowing this shows real interest in where you'd train.",
+   "modelAnswer": "Devolution means decisions about NHS money are made closer to the population. The big advantage is joining health up with the things that actually cause illness, like housing, transport and air quality. My EPQ on air pollution and asthma got me thinking about how much of health is shaped outside the hospital. Local leaders can also tailor services to their own communities. The risk is variation: if one area does it better than another, you get a postcode lottery, which goes against the NHS idea of care based on need. Nationally, ICSs have taken a similar idea across England since 2022. So I think it's right, as long as outcomes are measured and compared openly.",
+   "storyIds": [
+    "epq-asthma"
+   ]
+  }
+ ],
+ "lawNotes": [
+  {
+   "topic": "Capacity (adults, 16+)",
+   "rule": "Presume capacity. Help people decide. Unwise is not incapable. Use the functional test: understand, retain, use or weigh, communicate. If capacity is lacking, act in best interests and choose the less restrictive option. MCA powers don't apply under 16.",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/1"
+  },
+  {
+   "topic": "Advance decisions",
+   "rule": "18+ with capacity. Refusing life-sustaining treatment needs it to be written, signed, witnessed, and to say \"even if life is at risk\". A valid, applicable advance decision binds doctors.",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/25"
+  },
+  {
+   "topic": "16-17-year-olds",
+   "rule": "They can consent like adults (FLRA 1969 s8). Overriding a competent refusal is legally complex and may need the court. Get legal advice (GMC 0-18 paras 31-32).",
+   "source": "https://www.legislation.gov.uk/ukpga/1969/46/section/8"
+  },
+  {
+   "topic": "Under-16s: Gillick",
+   "rule": "They can consent if they have enough understanding and intelligence for this specific decision. Capacity is judged per decision.",
+   "source": "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/children/"
+  },
+  {
+   "topic": "Under-16s: Fraser (contraception, STIs, abortion)",
+   "rule": "Treat without parents if they understand, won't tell their parents, are likely to have sex anyway, their health would suffer without it, and it's in their best interests. Keep it confidential even if you don't treat.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/0-18-years/contraception-abortion-and-sexually-transmitted-infections-stis"
+  },
+  {
+   "topic": "Child welfare",
+   "rule": "The child's welfare is paramount in court decisions (Children Act 1989 s1). NHS bodies have a safeguarding duty (Children Act 2004 s11). Safeguarding concerns override confidentiality.",
+   "source": "https://www.legislation.gov.uk/ukpga/1989/41/section/1"
+  },
+  {
+   "topic": "Consent: Montgomery",
+   "rule": "Disclose material risks (what this patient, or a reasonable person in their position, would think significant) and reasonable alternatives. It's a dialogue, not a percentage.",
+   "source": "https://supremecourt.uk/uploads/uksc_2013_0136_press_summary_041af54d0c.pdf"
+  },
+  {
+   "topic": "Confidentiality",
+   "rule": "Not absolute. Disclose with consent, if required by law, or in the public interest to prevent serious harm. Disclose the minimum, and tell the patient where you can.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosing-patients-personal-information-a-framework"
+  },
+  {
+   "topic": "Fitness to drive",
+   "rule": "The patient tells the DVLA. If they won't and others are at risk, the doctor discloses to the DVLA's medical adviser, trying to tell the patient first and writing to them afterwards.",
+   "source": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva/patients-fitness-to-drive-and-reporting-concerns-to-the-dvla-or-dva"
+  },
+  {
+   "topic": "Mandatory disclosures",
+   "rule": "Notifiable diseases go to the local authority's proper officer within 3 days. FGM in under-18s goes to the police within one month. Gunshot wounds and knife wounds from an attack usually go to the police.",
+   "source": "https://www.legislation.gov.uk/uksi/2010/659/regulation/2"
+  },
+  {
+   "topic": "Abortion",
+   "rule": "Two doctors, up to 24 weeks for the health ground, no limit for the serious grounds. Conscientious objection is allowed except in an emergency, and access must not be blocked.",
+   "source": "https://www.legislation.gov.uk/ukpga/1967/87/section/1"
+  },
+  {
+   "topic": "Organ donation",
+   "rule": "Opt-out (deemed consent) for adults in England since 20 May 2020. Families can give information about the person's wishes.",
+   "source": "https://www.legislation.gov.uk/ukpga/2019/7/section/1"
+  },
+  {
+   "topic": "Assisted dying",
+   "rule": "Illegal. Assisting suicide carries a maximum of 14 years under the Suicide Act 1961 s2. The 2026-27 bill was defeated at second reading. Check for any new bill before your interview.",
+   "source": "https://www.legislation.gov.uk/ukpga/1961/60/section/2"
+  },
+  {
+   "topic": "Mental Health Act",
+   "rule": "s2 is assessment for up to 28 days. s3 is treatment. The Mental Health Act 2025 has Royal Assent but is mostly not in force yet.",
+   "source": "https://www.legislation.gov.uk/ukpga/1983/20/section/2"
+  },
+  {
+   "topic": "Duty of candour",
+   "rule": "Providers must tell, apologise and follow up in writing after notifiable safety incidents (Reg 20). Apologising is not an admission of liability (GMC).",
+   "source": "https://www.legislation.gov.uk/uksi/2014/2936/regulation/20"
+  },
+  {
+   "topic": "NHS structure (England)",
+   "rule": "DHSC, then NHS England (being abolished into DHSC), then 36 ICBs as strategic commissioners, then trusts, foundation trusts and primary care. The Health and Care Act 2022 created ICSs.",
+   "source": "https://www.england.nhs.uk/integratedcare/what-is-integrated-care/"
+  }
+ ]
+}

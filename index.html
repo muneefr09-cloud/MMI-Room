@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MMI Practice Room</title>
+<meta name="theme-color" content="#0b5d4b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MMI Room">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png">
+<link rel="apple-touch-icon" sizes="167x167" href="apple-touch-icon-167.png">
+<link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152.png">
+<link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120.png">
+<style>
+/* home-screen app: no rubber-band at the page edges, no grey tap flash, no text zoom on rotate */
+html,body{overscroll-behavior:none}
+html{-webkit-text-size-adjust:100%;background:#0b5d4b}
+*{-webkit-tap-highlight-color:transparent}
+@media(display-mode:standalone){.webonly{display:none}}
+.check{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;font-weight:400}
+.check input{width:24px;height:24px;min-height:0;flex:none;margin-top:1px;accent-color:var(--g)}
+.check label:has(input:checked){border-color:var(--g);background:var(--mint)}
+.vs{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;margin:6px 0}
+.vs div b{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+.vs .now b{color:var(--g)}
+.ok{color:var(--g);font-weight:700}.bad{color:var(--co);font-weight:700}
+/* VOICE everyday study coach: calm, encouraging, clinical precision
+   IDEA the MMI station door: a card pinned outside each room, a timer on the wall, a ward whiteboard of progress
+   PICTURE the large station timer ring in Mock; the 28-day streak ribbon and countdown on Today
+   COLOUR white ground, scrubs green #0b5d4b dominant, mint #d6f1e4 support, coral #ff5a36 accent for time and streaks
+   TYPE Schibsted Grotesk 800 for titles and figures, Schibsted Grotesk 400/500 for text
+   LAYOUT laptop: top bar + two-column bands; phone: one column, bottom tab bar, timer inside the first screen */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130f);--ink:light-dark(#0f1a16,#e7f2ec);--mut:light-dark(#4d5f57,#9db4a9);--g:light-dark(#0b5d4b,#2fb58f);--gd:light-dark(#0b5d4b,#0d3a2f);--mint:light-dark(#d6f1e4,#11291f);--line:light-dark(#d3e2da,#21392f);--card:light-dark(#f4faf7,#0c1d17);--co:light-dark(#e2421b,#ff7a59);--on:#fff}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,44px)}
+h2{font-size:clamp(22px,3vw,28px)}
+h3{font-size:18px}
+p{margin:.4em 0}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+button,.btn{font:inherit;font-weight:700;border:2px solid var(--g);background:var(--g);color:var(--on);border-radius:12px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.ghost,.btn.ghost{background:transparent;color:var(--g)}
+button.co{background:var(--co);border-color:var(--co)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+button:active{transform:translateY(1px)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+textarea{width:100%;min-height:180px;resize:vertical;line-height:1.5}
+label{font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.chip{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;min-height:40px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--on)}
+.top{position:sticky;top:0;z-index:5;background:var(--gd);color:#fff;padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 10px max(5vw,16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:16px}
+.top b{font-weight:800;font-size:19px;letter-spacing:-.01em}
+.top .pill{margin-left:auto;background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:14px;white-space:nowrap}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;min-height:60px;color:var(--mut);text-decoration:none;font-weight:700;font-size:14px}
+nav.tabs a svg{width:24px;height:24px}
+nav.tabs a[aria-current=page]{color:var(--g)}
+@media(min-width:760px){body{padding-bottom:0}nav.tabs{position:static;display:flex;gap:4px;border:0;background:none;padding:0;margin-left:8px}nav.tabs a{flex-direction:row;min-height:40px;padding:6px 14px;color:#cfe9df;border-radius:10px}nav.tabs a[aria-current=page]{background:rgba(255,255,255,.16);color:#fff}.top .pill{order:3}}
+.view[hidden]{display:none}
+/* Today */
+.hero{background:var(--gd);color:#fff}
+.hero .mut{color:#bfe3d5}
+.count{font-size:clamp(64px,13vw,120px);font-weight:800;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.ribbon{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:14px 0;max-width:300px}
+.ribbon i{aspect-ratio:1;border-radius:6px;background:rgba(255,255,255,.12);display:block;position:relative}
+.ribbon i.on{background:#7be0bb}
+.ribbon i.big{background:#ffd2c4}
+.ribbon i.today{outline:2px solid #fff;outline-offset:1px}
+.xpbar{height:14px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden}
+.xpbar i{display:block;height:100%;background:linear-gradient(90deg,#7be0bb,#ffd2c4);border-radius:999px;transition:width .6s}
+.stat{display:flex;gap:28px;flex-wrap:wrap;margin-top:12px}
+.stat div b{display:block;font-size:30px;font-weight:800;line-height:1}
+.plan{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.plan li{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.plan li .tick{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
+.plan li.done .tick{background:var(--g);border-color:var(--g)}
+.plan li span{flex:1}
+.hist{list-style:none;padding:0;margin:0}
+.hist li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.hist li span{flex:1}
+.hist b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.crit{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.crit .bar{height:10px;background:var(--mint);border-radius:999px;overflow:hidden}
+.crit .bar i{display:block;height:100%;background:var(--g);border-radius:999px}
+.crit em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+/* Mock */
+.door{border:2px solid var(--g);border-radius:18px;overflow:hidden;background:var(--bg)}
+.door header{background:var(--g);color:#fff;padding:12px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700}
+.door .body{padding:18px;font-size:clamp(18px,2.2vw,21px);line-height:1.45}
+.clock{position:relative;width:min(260px,62vw);aspect-ratio:1;margin:0 auto}
+.clock svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.clock .t{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.clock .t b{font-size:clamp(44px,9vw,64px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.clock .t span{color:var(--mut);font-weight:500}
+.clock .arc{transition:stroke-dashoffset 1s linear}
+@media(prefers-reduced-motion:reduce){.clock .arc,.xpbar i{transition:none}}
+.mic[aria-pressed=true]{background:var(--co);border-color:var(--co);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--co) 25%,transparent)}}
+@media(prefers-reduced-motion:reduce){.mic[aria-pressed=true]{animation:none}}
+.score{display:flex;align-items:baseline;gap:10px}
+.score b{font-size:clamp(56px,10vw,84px);font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--g)}
+.fb h3{margin:18px 0 6px}
+.fb ul{margin:0;padding-left:1.2em}
+.fb li{margin:4px 0}
+.say{background:var(--mint);border-radius:14px;padding:16px;white-space:pre-wrap;font-size:17px}
+.notes{color:var(--co);font-size:14px;font-weight:500}
+.stage[hidden]{display:none}
+/* Learn */
+.seg{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}
+.seg .chip{flex:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.fw ol{padding-left:1.3em;margin:8px 0}
+.fw li b{color:var(--g)}
+/* flashcard: a 3D flip of one card (only ever one on screen) */
+.fc{perspective:1400px;cursor:pointer;touch-action:pan-y;user-select:none;transition:transform .25s;border-radius:22px;outline-offset:4px}
+.fc-in{display:grid;transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.fc.flipped .fc-in{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;min-height:300px;border-radius:22px;padding:22px 24px 26px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 0 var(--line),0 14px 30px -18px rgba(5,40,30,.55)}
+.face.front{background:var(--gd);color:#fff}
+.face.back{transform:rotateY(180deg);background:var(--card);border:2px solid var(--g);color:var(--ink)}
+.fh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tchip{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.16);color:#dff5eb}
+.back .tchip{background:var(--mint);color:var(--g)}
+.cnt{font-size:13px;font-weight:500;opacity:.75;font-variant-numeric:tabular-nums}
+.face .q{flex:1;display:grid;place-items:center;text-align:center;font-size:clamp(21px,3vw,27px);font-weight:800;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.face .hint{text-align:center;font-size:14px;color:#bfe3d5}
+.face .qs{font-weight:700;color:var(--mut);font-size:15px}
+.face hr{border:0;border-top:1px solid var(--line);margin:0;width:100%}
+.face .a{font-size:18px;line-height:1.5;margin:0;flex:1;white-space:pre-line}
+.face .src{font-size:13px;color:var(--mut);align-self:flex-start}
+.fc.empty .face.front{align-items:center;justify-content:center;text-align:center}
+.fc.empty .face .a{flex:none;color:#dff5eb}
+.fc[data-swipe=again] .back{border-color:var(--co)}
+.fc[data-swipe=good] .back{border-color:#2fb58f;box-shadow:0 0 0 4px color-mix(in srgb,#2fb58f 30%,transparent)}
+.rates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.rates[hidden]{display:none}
+.rate{flex-direction:column;gap:0;padding:8px 4px;min-height:58px;border-radius:14px;position:relative;line-height:1.2}
+.rate small{font-size:13px;font-weight:500;opacity:.85}
+.rate kbd{position:absolute;top:4px;right:7px;font:600 11px/1 inherit;opacity:.55}
+.rate.r1{background:transparent;color:var(--co);border-color:var(--co)}
+.rate.r2{background:transparent;color:var(--ink);border-color:var(--line)}
+.rate.r4{background:transparent;color:var(--g)}
+.kbhint{text-align:center;margin-top:10px}
+.dks{display:grid;gap:6px;margin-top:6px}
+.dk{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:500;cursor:pointer}
+.dk input{width:20px;height:20px;min-height:0;accent-color:var(--g)}
+.dk span{flex:1}
+.dk em{font-style:normal;color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
+@media(hover:none){.rate kbd{display:none}}
+@media(prefers-reduced-motion:reduce){.fc-in,.fc{transition:none}}
+.xpbar.deck i{background:#ffd2c4}
+.mbar{height:10px;background:var(--mint);border-radius:999px;overflow:hidden;margin:8px 0}
+.mbar i{display:block;height:100%;background:var(--g);border-radius:999px;transition:width .4s}
+.top select.uni{margin-left:auto;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);min-height:40px;padding:6px 10px;font-weight:700;font-size:15px}
+.top select.uni option{color:#0f1a16;background:#fff}
+.top .pill{margin-left:0}
+@media(max-width:480px){.top>b{display:none}.top .pill{display:none}}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--mint);color:var(--g);vertical-align:1px}
+.story p{margin:.5em 0}
+.ty{max-width:760px}
+.ty textarea{min-height:42vh;font-size:17px}
+.tybar{position:sticky;bottom:calc(68px + env(safe-area-inset-bottom,0px));background:var(--bg);padding:8px 0;margin-top:6px;z-index:2}
+@media(min-width:760px){.tybar{position:static}}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:700;z-index:9;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+details summary{cursor:pointer;font-weight:700;min-height:32px}
+a{color:var(--g)}
+.hero a{color:#fff}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}.crit{grid-template-columns:7.5em minmax(0,1fr) 2.6em}}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="6" width="48" height="54" rx="6" fill="#fff"/><rect x="14" y="12" width="36" height="14" rx="3" fill="#7be0bb"/><circle cx="46" cy="38" r="3.5" fill="#0b5d4b"/><path d="M20 44h14M20 50h10" stroke="#0b5d4b" stroke-width="4" stroke-linecap="round"/></svg>
+  <b>MMI Room</b>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#today" data-v="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11l8-7 8 7v9H4z"/></svg>Today</a>
+    <a href="#mock" data-v="mock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Mock</a>
+    <a href="#type" data-v="type"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h1M11 10h1M15 10h2M7 14h10"/></svg>Type it</a>
+    <a href="#learn" data-v="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg>Learn</a>
+  </nav>
+  <select class="uni" id="uniSel" aria-label="University"></select>
+  <span class="pill" id="pillCount">Set your date</span>
+</header>
+
+<main>
+<!-- TODAY -->
+<section class="view" id="v-today">
+  <div class="band hero"><div class="wrap grid2">
+    <div>
+      <p class="mut" id="cdLabel">Days until your Manchester MMI</p>
+      <div class="count" id="cdNum">–</div>
+      <div class="row" style="margin-top:14px">
+        <label for="iDate" class="mut">Interview date</label>
+        <input type="date" id="iDate">
+      </div>
+      <div class="stat">
+        <div><b id="stStreak">0</b><span class="mut">day streak</span></div>
+        <div><b id="stLevel">1</b><span class="mut">level</span></div>
+        <div><b id="stStations">0</b><span class="mut">stations done</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="mut">Last 4 weeks of practice</p>
+      <div class="ribbon" id="ribbon" aria-label="Practice days in the last 28 days"></div>
+      <div class="row" style="justify-content:space-between"><span id="xpLabel">0 XP</span><span class="mut" id="xpNext"></span></div>
+      <div class="xpbar"><i id="xpFill" style="width:0%"></i></div>
+      <div class="row" style="justify-content:space-between;margin-top:14px"><span>Daily deck</span><span class="mut" id="deckNum">0 / 40</span></div>
+      <div class="xpbar deck"><i id="deckFill" style="width:0%"></i></div>
+      <div class="row" style="margin-top:18px"><a class="btn" style="background:#fff;color:#0b5d4b;border-color:#fff" href="#mock" id="goMock">Start a station</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#learn">Review cards</a></div>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap grid2">
+    <div>
+      <h2>Today's plan</h2>
+      <ul class="plan" id="plan"></ul>
+      <h2 style="margin-top:28px">Recent stations</h2>
+      <ul class="hist" id="hist"></ul>
+    </div>
+    <div>
+      <div class="panel">
+        <h3>Where you lose marks</h3>
+        <p class="mut small">Average per criterion across all graded answers.</p>
+        <div id="avgs"></div>
+      </div>
+      <div class="panel" style="margin-top:16px">
+        <h3>Daily reminder</h3>
+        <p class="mut small">This app can't send notifications, so put a repeating event in your calendar instead. It runs every day until your interview.</p>
+        <div class="row"><label for="rTime">Time</label><input type="time" id="rTime" value="19:00"></div>
+        <div class="row" style="margin-top:10px">
+          <a class="btn" id="gcal" href="#" target="_blank" rel="noopener">Add to Google Calendar</a>
+          <button class="ghost" id="icsSave">Save .ics file</button>
+          <button class="ghost" id="icsCopy">Copy .ics text</button>
+        </div>
+        <p class="mut small" id="icsMsg"></p>
+      </div>
+      <details class="panel webonly" style="margin-top:16px">
+        <summary>Put it on your home screen</summary>
+        <p class="small">iPhone: open this page in Safari, tap Share, then Add to Home Screen. It then opens full screen and works offline. Android: open it in Chrome, tap the menu, then Add to Home screen. On a laptop, bookmark it.</p>
+      </details>
+      <div class="panel" style="margin-top:16px" id="syncPanel">
+        <h3>Sync phone and laptop</h3>
+        <p class="mut small">Keeps streak, XP, card schedule, attempts and uni choice the same on every device you sign in on. Optional, free, and everything still works offline.</p>
+        <div id="syCfg">
+          <label class="small mut" for="syUrl">Supabase Project URL</label>
+          <input id="syUrl" style="width:100%" autocapitalize="off" spellcheck="false" placeholder="https://xxxx.supabase.co">
+          <label class="small mut" for="syKey" style="display:block;margin-top:6px">Supabase anon public key</label>
+          <input id="syKey" style="width:100%" autocapitalize="off" spellcheck="false" placeholder="eyJ…">
+          <div class="row" style="margin-top:8px"><button class="ghost" id="sySaveCfg">Save</button></div>
+        </div>
+        <div id="syIn" hidden>
+          <div class="row"><input id="syEmail" type="email" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:180px"><button id="sySend">Email me a code</button></div>
+          <div class="row" id="syCodeRow" hidden style="margin-top:8px"><input id="syCode" inputmode="numeric" autocomplete="one-time-code" placeholder="6-digit code" style="width:10em"><button id="syVerify">Sign in</button></div>
+        </div>
+        <div id="syOut" hidden><p class="small" id="syWho"></p><div class="row"><button class="ghost" id="syNow">Sync now</button><button class="ghost" id="syOutBtn">Sign out</button></div></div>
+        <p class="small mut" id="syMsg" role="status"></p>
+      </div>
+      <p class="mut small" id="syncNote" style="margin-top:12px">Progress is saved on this device, and works offline.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- MOCK -->
+<section class="view" id="v-mock" hidden>
+  <div class="band"><div class="wrap">
+    <div class="stage" id="stPick">
+      <h1>Pick a station</h1>
+      <p class="mut">Read the card, then answer out loud or type. Then tick off the examiner's checklist to score yourself.</p>
+      <div class="seg" id="typeChips" style="margin:14px 0"></div>
+      <div class="row" style="margin-bottom:14px">
+        <label for="tRead">Reading</label><select id="tRead"><option value="60">1 min</option><option value="120" selected>2 min</option><option value="0">None</option></select>
+        <label for="tAns">Answer</label><select id="tAns"><option value="180">3 min</option><option value="300" selected>5 min</option><option value="420">7 min</option></select>
+        <button id="randBtn" class="co">Random station</button>
+      </div>
+      <div class="cards" id="stList"></div>
+    </div>
+
+    <div class="stage" id="stRun" hidden>
+      <div class="grid2">
+        <div>
+          <div class="door">
+            <header><span id="runType">Station</span><span id="runTitle"></span></header>
+            <div class="body" id="runPrompt"></div>
+          </div>
+          <details class="panel" style="margin-top:12px" id="runHelp">
+            <summary>Framework, checklist and stories</summary>
+            <div id="runHelpBody" class="small"></div>
+          </details>
+        </div>
+        <div>
+          <div class="clock" id="clock">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="var(--mint)" stroke-width="8"/><circle class="arc" id="arc" cx="50" cy="50" r="44" fill="none" stroke="var(--g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="0"/></svg>
+            <div class="t"><b id="clockNum">2:00</b><span id="clockLbl">reading</span></div>
+          </div>
+          <div class="row" style="justify-content:center;margin:12px 0">
+            <button id="skipRead" class="ghost">Start answering now</button>
+          </div>
+          <div id="ansBox" hidden>
+            <label for="ans" class="small mut" id="ansLbl">Your answer</label>
+            <textarea id="ans" placeholder="Speak with the mic, or type. On a phone you can also tap your keyboard's mic key."></textarea>
+            <div class="row" style="margin-top:10px">
+              <button id="micBtn" class="mic ghost" aria-pressed="false" hidden>Speak</button>
+              <button id="submitBtn">Check my answer</button>
+              <button id="quitBtn" class="ghost">Leave station</button>
+            </div>
+            <p class="small mut" id="micMsg"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage fb" id="stFb" hidden>
+      <div class="grid2">
+        <div>
+          <p class="mut" id="fbTitle"></p>
+          <div id="fbCheck"></div>
+        </div>
+        <div>
+          <div id="fbRef"></div>
+          <h3>Follow-up question</h3>
+          <p id="fbFollow" style="font-size:18px;font-weight:500"></p>
+          <div class="row">
+            <button id="doFollow">Answer the follow-up</button>
+            <button class="ghost" id="again">Try this station again</button>
+            <button class="ghost" id="next">Next station</button>
+          </div>
+          <details style="margin-top:16px"><summary>Your answer</summary><p class="small" id="fbAns" style="white-space:pre-wrap"></p></details>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- TYPE IT -->
+<section class="view" id="v-type" hidden>
+  <div class="band"><div class="wrap ty">
+    <div class="row" style="justify-content:space-between">
+      <h1>Type it</h1>
+      <button class="ghost" id="tyNext">New question</button>
+    </div>
+    <p class="mut small">Quick practice for the train: type your answer, no clock unless you want one. Then tick off the checklist to score it.</p>
+    <div class="door" style="margin-top:12px">
+      <header><span id="tyType">Station</span><span id="tyTitle"></span></header>
+      <div class="body" id="tyQ">Loading a question…</div>
+    </div>
+    <details class="panel" id="tyLast" hidden style="margin-top:12px"><summary id="tyLastBox">Your last answer</summary><p class="small" id="tyLastText" style="white-space:pre-wrap"></p></details>
+    <label for="tyAns" class="small mut" style="display:block;margin-top:14px">Your answer (saved as you type)</label>
+    <textarea id="tyAns" rows="9" autocapitalize="sentences" autocomplete="off" spellcheck="true" enterkeyhint="enter" placeholder="Start with a one-line answer to the question, then explain…"></textarea>
+    <div class="row" style="justify-content:space-between;margin-top:6px"><span class="small mut" id="tyWords">0 words</span><span class="small" id="tyClock" style="color:var(--co);font-weight:700"></span></div>
+    <div class="row tybar">
+      <button id="tySubmit">Check my answer</button>
+      <label for="tyTime" class="small mut">Timer</label>
+      <select id="tyTime"><option value="0" selected>Off</option><option value="180">3 min</option><option value="300">5 min</option></select>
+    </div>
+    <p class="small mut" id="tyMsg"></p>
+
+    <div id="tyFb" class="fb" hidden>
+      <div id="tyCheck"></div>
+      <div class="row" style="margin:12px 0">
+        <button id="tyAgain">Try again</button>
+        <button class="ghost" id="tyNext2">Next question</button>
+      </div>
+      <div id="tyRef"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- LEARN -->
+<section class="view" id="v-learn" hidden>
+  <div class="band"><div class="wrap">
+    <h1>Learn</h1>
+    <div class="seg" id="learnTabs" style="margin:14px 0 20px">
+      <button class="chip" data-l="cards" aria-pressed="true">Flashcards</button>
+      <button class="chip" data-l="fw" aria-pressed="false">Frameworks</button>
+      <button class="chip" data-l="stories" aria-pressed="false">Story picker</button>
+      <button class="chip" data-l="law" aria-pressed="false">Law notes</button>
+      <button class="chip" data-l="tips" aria-pressed="false" id="ivTab">Interview</button>
+      <button class="chip" data-l="phr" aria-pressed="false">Phrases</button>
+    </div>
+    <div id="l-cards" class="lp">
+      <div class="grid2">
+        <div>
+          <div class="fc" id="flash" tabindex="0" role="button" aria-label="Flashcard: tap to show the answer">
+            <div class="fc-in"><div class="face front" id="fcFront"></div><div class="face back" id="fcBack"></div></div>
+          </div>
+          <div class="rates" id="rateRow" hidden></div>
+          <p class="mut small kbhint">Keys: Space shows the answer, then 1 Again, 2 Hard, 3 Good, 4 Easy. On a phone, swipe left for Again or right for Good.</p>
+        </div>
+        <div class="panel">
+          <h3 id="dueLabel">Daily deck</h3>
+          <div class="mbar"><i id="deckFill2" style="width:0%"></i></div>
+          <p class="mut small">40 cards a day from the decks you tick. Cards due for review come first, then new ones. Each button shows when you'll see the card again; the gaps grow each time you know it. Finishing all 40 counts towards your streak.</p>
+          <h3 style="margin-top:14px;font-size:16px">Decks in your daily 40</h3>
+          <div id="deckPick" class="dks"></div>
+          <h3 style="margin-top:14px;font-size:16px">Browse by topic</h3>
+          <div class="seg" id="topicChips" style="margin-top:6px;flex-wrap:wrap"></div>
+        </div>
+      </div>
+    </div>
+    <div id="l-fw" class="lp" hidden><div class="cards" id="fwList"></div></div>
+    <div id="l-stories" class="lp" hidden>
+      <div class="row" style="margin-bottom:14px"><label for="spSel">Station</label><select id="spSel"></select><input id="spQ" placeholder="or type a theme, e.g. teamwork" style="flex:1;min-width:200px"></div>
+      <div class="cards" id="spList"></div>
+    </div>
+    <div id="l-tips" class="lp" hidden>
+      <div style="max-width:70ch"><h2 id="mHead">Interview format</h2><p id="mFormat" style="white-space:pre-line"></p><h2 style="margin-top:20px">Sources</h2><ul id="mSrc"></ul></div>
+    </div>
+    <div id="l-law" class="lp" hidden><div class="cards" id="lawList"></div></div>
+    <div id="l-phr" class="lp" hidden><div class="cards" id="phrList"></div></div>
+  </div></div>
+</section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="sync-config.js"></script>
+<script src="sync.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

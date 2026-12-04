@@ -1,0 +1,1349 @@
+{
+ "id": "ethics-data",
+ "name": "Ethics, law & data",
+ "flashcards": [
+  {
+   "front": "In Scotland, what area of law covers medical negligence?",
+   "back": "Delict (the Scottish equivalent of tort). The elements are similar: a duty of care, a breach, and loss caused by the breach.",
+   "topic": "law",
+   "source": "Standard Scots law texts",
+   "nation": "scotland"
+  },
+  {
+   "front": "The four elements of a negligence claim",
+   "back": "1) A duty of care. 2) A breach of that duty (below the standard of a competent doctor). 3) Causation: the breach caused the harm. 4) Harm (loss) that the law recognises.",
+   "topic": "law",
+   "source": "Standard UK medical law texts",
+   "nation": "uk"
+  },
+  {
+   "front": "Gillick competence: the test",
+   "back": "A child under 16 can consent if they have enough understanding and intelligence to fully understand what's proposed. It's decision-specific: a child may be competent for one decision but not a more serious one.",
+   "topic": "law",
+   "source": "Gillick v West Norfolk and Wisbech AHA [1986] AC 112, Lord Scarman",
+   "nation": "england"
+  },
+  {
+   "front": "The Fraser guidelines (contraception for under-16s)",
+   "back": "1) She understands the advice. 2) She can't be persuaded to tell her parents or let the doctor tell them. 3) She's likely to have sex with or without contraception. 4) Without it, her physical or mental health is likely to suffer. 5) Her best interests require the doctor to give advice or treatment without parental consent.",
+   "topic": "law",
+   "source": "Gillick [1986] AC 112, Lord Fraser",
+   "nation": "england"
+  },
+  {
+   "front": "Gillick vs Fraser: what's the difference?",
+   "back": "Gillick competence is the general test for whether an under-16 can consent to any treatment: do they understand it well enough? The Fraser guidelines are narrower: they apply specifically to contraception and sexual health advice for under-16s without telling their parents.",
+   "topic": "law",
+   "source": "Gillick v West Norfolk and Wisbech AHA [1986] AC 112 (HL), Lord Scarman and Lord Fraser",
+   "nation": "england"
+  },
+  {
+   "front": "Gillick-competent child wants confidentiality: what applies?",
+   "back": "Their confidentiality should be respected like an adult's. Encourage them to involve their parents, but don't insist. The exception is a risk of serious harm, such as abuse or exploitation, when safeguarding comes first.",
+   "topic": "confidentiality",
+   "source": "GMC, 0-18 years: guidance for all doctors; Gillick [1986] AC 112",
+   "nation": "england"
+  },
+  {
+   "front": "Family Law Reform Act 1969, section 8",
+   "back": "A 16 or 17-year-old can consent to surgical, medical or dental treatment as if they were an adult. In England, a court can still override their refusal if it's in their best interests.",
+   "topic": "law",
+   "source": "Family Law Reform Act 1969, s8",
+   "nation": "england"
+  },
+  {
+   "front": "Age of Legal Capacity (Scotland) Act 1991, section 2(4)",
+   "back": "A child under 16 can consent to any surgical, medical or dental procedure or treatment if, in the opinion of the qualified practitioner treating them, they're capable of understanding its nature and possible consequences. This is Scotland's statutory version of Gillick competence.",
+   "topic": "law",
+   "source": "Age of Legal Capacity (Scotland) Act 1991, s2(4) (legislation.gov.uk)",
+   "nation": "scotland"
+  },
+  {
+   "front": "In Scotland, what legal capacity does a 16-year-old have?",
+   "back": "Full legal capacity, like an adult (section 1 of the 1991 Act). Adults with Incapacity (Scotland) Act 2000 also applies from 16.",
+   "topic": "law",
+   "source": "Age of Legal Capacity (Scotland) Act 1991, s1; Adults with Incapacity (Scotland) Act 2000, s1(6)",
+   "nation": "scotland"
+  },
+  {
+   "front": "Can a competent under-16 in Scotland refuse treatment?",
+   "back": "The 1991 Act gives capacity to 'consent' and doesn't mention refusal. Many argue a competent child's refusal should stand in Scotland, unlike in England, but this hasn't been settled by a higher court. In an interview, say it's debated and you'd involve seniors, the family and legal advice.",
+   "topic": "law",
+   "source": "Age of Legal Capacity (Scotland) Act 1991, s2(4)",
+   "nation": "scotland"
+  },
+  {
+   "front": "Children (Scotland) Act 1995",
+   "back": "Sets out parents' responsibilities and rights in Scotland. When a court decides on a child's upbringing, the child's welfare is the paramount consideration, and the court should take account of the child's views.",
+   "topic": "law",
+   "source": "Children (Scotland) Act 1995, ss1, 2 and 11",
+   "nation": "scotland"
+  },
+  {
+   "front": "Does Gillick apply in Scotland?",
+   "back": "Gillick is an English case. In Scotland a child's capacity to consent comes from statute: section 2(4) of the Age of Legal Capacity (Scotland) Act 1991. The idea is similar: competence depends on understanding, not age alone.",
+   "topic": "law",
+   "source": "Age of Legal Capacity (Scotland) Act 1991, s2(4)",
+   "nation": "scotland"
+  },
+  {
+   "front": "Adults with Incapacity (Scotland) Act 2000: what is it?",
+   "back": "Scotland's law for making decisions for adults (16 and over) who lack capacity. It covers welfare and financial powers of attorney, guardianship, intervention orders, and medical treatment (Part 5).",
+   "topic": "law",
+   "source": "Adults with Incapacity (Scotland) Act 2000",
+   "nation": "scotland"
+  },
+  {
+   "front": "Adults with Incapacity Act: the five principles",
+   "back": "1) Benefit: intervene only if it will benefit the adult and that benefit can't reasonably be achieved without it. 2) Least restrictive option on the adult's freedom. 3) Take account of the adult's past and present wishes and feelings. 4) Take account of the views of relevant others (nearest relative, primary carer, guardian or attorney). 5) Encourage the adult to use existing skills and develop new ones.",
+   "topic": "law",
+   "source": "Adults with Incapacity (Scotland) Act 2000, s1",
+   "nation": "scotland"
+  },
+  {
+   "front": "Adults with Incapacity Act: definition of 'incapable'",
+   "back": "Incapable of acting, making decisions, communicating decisions, understanding decisions, or retaining the memory of decisions, because of mental disorder or an inability to communicate due to physical disability. Not if the communication problem can be overcome with help or aids.",
+   "topic": "law",
+   "source": "Adults with Incapacity (Scotland) Act 2000, s1(6)",
+   "nation": "scotland"
+  },
+  {
+   "front": "Section 47 certificate (Scotland)",
+   "back": "Under the Adults with Incapacity Act, the doctor primarily responsible for an adult who lacks capacity signs a certificate of incapacity. It authorises reasonable treatment to safeguard or promote their physical or mental health, following the Act's principles.",
+   "topic": "law",
+   "source": "Adults with Incapacity (Scotland) Act 2000, s47",
+   "nation": "scotland"
+  },
+  {
+   "front": "Mental Health (Care and Treatment) (Scotland) Act 2003: detention types",
+   "back": "Emergency detention certificate (up to 72 hours). Short-term detention certificate (up to 28 days). Compulsory treatment order, granted by the Mental Health Tribunal for Scotland. It's Scotland's equivalent of the Mental Health Act 1983.",
+   "topic": "law",
+   "source": "Mental Health (Care and Treatment) (Scotland) Act 2003, Parts 5-7",
+   "nation": "scotland"
+  },
+  {
+   "front": "Organ donation law in Scotland",
+   "back": "Opt-out ('deemed authorisation') since 26 March 2021, under the Human Tissue (Authorisation) (Scotland) Act 2019. Scotland uses the word 'authorisation' rather than 'consent'. Families are still consulted.",
+   "topic": "law",
+   "source": "Human Tissue (Authorisation) (Scotland) Act 2019",
+   "nation": "scotland"
+  },
+  {
+   "front": "Statutory duty of candour in Scotland",
+   "back": "Since 1 April 2018, health and care organisations in Scotland must follow a set procedure when an unexpected incident causes certain harm or death: tell the person, apologise, explain, and review what happened.",
+   "topic": "law",
+   "source": "Health (Tobacco, Nicotine etc. and Care) (Scotland) Act 2016, Part 2; Duty of Candour Procedure (Scotland) Regulations 2018",
+   "nation": "scotland"
+  },
+  {
+   "front": "Assisted suicide in Scotland",
+   "back": "There's no specific offence of assisting suicide (the Suicide Act 1961 covers England and Wales only). Assisting could still be prosecuted under the general law of homicide.",
+   "topic": "law",
+   "source": "Suicide Act 1961 (extent: England and Wales); Scottish Government and Crown Office statements on assisted suicide",
+   "nation": "scotland"
+  },
+  {
+   "front": "Mental Capacity Act: the best interests checklist",
+   "back": "Consider all relevant circumstances; whether they may regain capacity; help them take part; their past and present wishes, beliefs and values; the views of carers, family, any attorney or deputy. For life-sustaining treatment, the decision mustn't be motivated by a wish to bring about death.",
+   "topic": "law",
+   "source": "Mental Capacity Act 2005, s4",
+   "nation": "england"
+  },
+  {
+   "front": "Court of Protection",
+   "back": "Created by the Mental Capacity Act 2005. It decides disputes about capacity and best interests in England and Wales, including serious medical treatment decisions, and can appoint deputies.",
+   "topic": "law",
+   "source": "Mental Capacity Act 2005, s45",
+   "nation": "england"
+  },
+  {
+   "front": "The Caldicott report (1997)",
+   "back": "Dame Fiona Caldicott reviewed how the NHS uses patient-identifiable information. It set out principles for using confidential information and created Caldicott Guardians in NHS organisations.",
+   "topic": "confidentiality",
+   "source": "Report on the Review of Patient-Identifiable Information (Caldicott Committee, 1997); UK Caldicott Principles, National Data Guardian (2020)",
+   "nation": "uk"
+  },
+  {
+   "front": "Caldicott principles 1-4",
+   "back": "1) Justify the purpose for using confidential information. 2) Use it only when necessary. 3) Use the minimum necessary. 4) Access on a strict need-to-know basis.",
+   "topic": "confidentiality",
+   "source": "The UK Caldicott Principles, National Data Guardian (December 2020)",
+   "nation": "uk"
+  },
+  {
+   "front": "Caldicott principles 5-8",
+   "back": "5) Everyone with access should understand their responsibilities. 6) Comply with the law. 7) The duty to share information for individual care is as important as the duty to protect confidentiality. 8) Tell patients and service users how their confidential information is used.",
+   "topic": "confidentiality",
+   "source": "The UK Caldicott Principles, National Data Guardian (December 2020)",
+   "nation": "uk"
+  },
+  {
+   "front": "When were the 7th and 8th Caldicott principles added?",
+   "back": "The 7th (the duty to share is as important as the duty to protect) came from the 2013 review 'Information: To share or not to share'. The 8th (inform patients how their information is used) was added in 2020.",
+   "topic": "confidentiality",
+   "source": "Information: To share or not to share (2013); The UK Caldicott Principles (2020)",
+   "nation": "uk"
+  },
+  {
+   "front": "What is a Caldicott Guardian?",
+   "back": "A senior person, often a clinician, in a health or care organisation who protects the confidentiality of patient information and makes sure it's shared appropriately.",
+   "topic": "confidentiality",
+   "source": "UK Caldicott Guardian Council; National Data Guardian",
+   "nation": "uk"
+  },
+  {
+   "front": "The National Data Guardian",
+   "back": "Advises on the safe use of health and care data in England. Dame Fiona Caldicott was the first. The role became statutory under the Health and Social Care (National Data Guardian) Act 2018.",
+   "topic": "confidentiality",
+   "source": "Health and Social Care (National Data Guardian) Act 2018",
+   "nation": "england"
+  },
+  {
+   "front": "GMC: when can you disclose confidential information?",
+   "back": "When the patient consents (implied consent is fine for sharing within the direct care team), when the law requires it, or when it's justified in the public interest, e.g. to prevent serious harm to others. Use the minimum necessary.",
+   "topic": "confidentiality",
+   "source": "GMC, Confidentiality: good practice in handling patient information (2017)",
+   "nation": "uk"
+  },
+  {
+   "front": "GMC: a patient who shouldn't be driving",
+   "back": "It's the patient's legal duty to tell the DVLA (or DVA in Northern Ireland). If they keep driving when unfit and can't be persuaded to stop, the doctor should tell the DVLA, informing the patient before doing so if possible.",
+   "topic": "confidentiality",
+   "source": "GMC, Confidentiality: patients' fitness to drive and reporting concerns to the DVLA or DVA",
+   "nation": "uk"
+  },
+  {
+   "front": "GMC: gunshot and knife wounds",
+   "back": "The police should usually be told when someone arrives with a gunshot wound or an injury from a knife attack, without at first giving the patient's identity. Not usually for accidental or self-inflicted knife wounds.",
+   "topic": "confidentiality",
+   "source": "GMC, Confidentiality: reporting gunshot and knife wounds",
+   "nation": "uk"
+  },
+  {
+   "front": "Does confidentiality end when a patient dies?",
+   "back": "No. Doctors still have a duty of confidentiality after a patient's death, though some disclosures (e.g. to bereaved relatives, or required by law) may be appropriate.",
+   "topic": "confidentiality",
+   "source": "GMC, Confidentiality: good practice in handling patient information (2017)",
+   "nation": "uk"
+  },
+  {
+   "front": "How does data protection law treat health data?",
+   "back": "Health data is 'special category' data under the UK GDPR and the Data Protection Act 2018, so it needs extra legal conditions and safeguards to be processed.",
+   "topic": "confidentiality",
+   "source": "UK GDPR, Article 9; Data Protection Act 2018 (ICO guidance)",
+   "nation": "uk"
+  },
+  {
+   "front": "FGM: the mandatory reporting duty",
+   "back": "In England and Wales, regulated health and care professionals and teachers must report 'known' cases of female genital mutilation in under-18s to the police. Known means the girl tells them, or they see the signs. In force since 31 October 2015.",
+   "topic": "law",
+   "source": "Female Genital Mutilation Act 2003, s5B (inserted by the Serious Crime Act 2015, s74)",
+   "nation": "england"
+  },
+  {
+   "front": "Mid Staffordshire: what happened?",
+   "back": "At Stafford Hospital, roughly between 2005 and 2009, many patients received appalling care: left in soiled sheets, without food, water or pain relief. The trust board focused on targets and finances. Campaigners led by Julie Bailey (Cure the NHS) pushed for an inquiry.",
+   "topic": "nhs",
+   "source": "Report of the Mid Staffordshire NHS Foundation Trust Public Inquiry (Francis, 2013)",
+   "nation": "uk"
+  },
+  {
+   "front": "The Francis report (2013)",
+   "back": "Robert Francis QC's public inquiry into Mid Staffordshire, published 6 February 2013, with 290 recommendations. Its core message: put patients first, create a culture of openness, transparency and candour, and don't let targets override care.",
+   "topic": "nhs",
+   "source": "Report of the Mid Staffordshire NHS Foundation Trust Public Inquiry (HC 947, February 2013)",
+   "nation": "uk"
+  },
+  {
+   "front": "What changed after the Francis report?",
+   "back": "In England: a statutory duty of candour and 'fundamental standards' (2014), the CQC's Chief Inspector of Hospitals, and Freedom to Speak Up Guardians after Francis' 2015 'Freedom to Speak Up' review. The GMC and NMC also published joint professional candour guidance in 2015.",
+   "topic": "nhs",
+   "source": "Francis (2013); Freedom to Speak Up review (2015); Health and Social Care Act 2008 (Regulated Activities) Regulations 2014",
+   "nation": "england"
+  },
+  {
+   "front": "Statutory duty of candour in England",
+   "back": "Regulation 20: providers must be open with patients when a notifiable safety incident happens, tell them, apologise and give support. It applied to NHS bodies from November 2014 and all CQC-registered providers from April 2015.",
+   "topic": "law",
+   "source": "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, reg 20",
+   "nation": "england"
+  },
+  {
+   "front": "Professional duty of candour",
+   "back": "Every doctor and nurse must be open and honest when something goes wrong: tell the patient, apologise, offer to put things right and explain the effects. An apology isn't an admission of legal liability.",
+   "topic": "ethics",
+   "source": "GMC and NMC, Openness and honesty when things go wrong: the professional duty of candour (2015)"
+  },
+  {
+   "front": "The Bristol heart scandal",
+   "back": "Higher than expected deaths of children after heart surgery at Bristol Royal Infirmary (1984-1995). Professor Ian Kennedy's inquiry reported in 2001, leading to better monitoring of outcomes and a shift away from 'doctor knows best' culture.",
+   "topic": "nhs",
+   "source": "Learning from Bristol: Report of the Public Inquiry into children's heart surgery at the Bristol Royal Infirmary 1984-1995 (2001)"
+  },
+  {
+   "front": "Who was Martha Mills?",
+   "back": "A 13-year-old who was injured in a cycling accident on holiday in Wales in 2021 and transferred to King's College Hospital, London. She developed sepsis and died. Her family's worries weren't acted on, and the coroner found she would likely have survived if she'd been moved to paediatric intensive care earlier.",
+   "topic": "nhs",
+   "source": "Prevention of future deaths report: Martha Mills (judiciary.uk); NHS England, Martha's Rule",
+   "nation": "england"
+  },
+  {
+   "front": "What is Martha's Rule?",
+   "back": "A patient-safety scheme in NHS hospitals in England. If a patient, family member or carer is worried that the patient is getting worse and isn't being listened to, they can call for an urgent review by a separate critical care outreach team, at any time of day or night.",
+   "topic": "nhs",
+   "source": "NHS England, Martha's Rule (england.nhs.uk/patient-safety/marthas-rule)",
+   "nation": "england"
+  },
+  {
+   "front": "Martha's Rule: the three core components",
+   "back": "1) Staff ask patients or families at least daily how the patient is, and act on their concerns. 2) Staff can call for a rapid review from another team 24/7 if worried. 3) Patients, families and carers can call for that rapid review 24/7.",
+   "topic": "nhs",
+   "source": "NHS England, Martha's Rule: core standards",
+   "nation": "england"
+  },
+  {
+   "front": "Martha's Rule: how was it rolled out?",
+   "back": "Phase 1 began in 2024 at 143 acute hospital sites in England. In 2025 it was extended to all acute hospitals in England. The 2026/27 NHS Standard Contract requires all NHS trusts to have the three core components in place by 31 March 2027.",
+   "topic": "nhs",
+   "source": "NHS England announcements (May 2024; September 2025); NHS Standard Contract 2026/27, Service Condition 33",
+   "nation": "england"
+  },
+  {
+   "front": "Martha's Rule: why it matters ethically",
+   "back": "Families often notice deterioration before staff do. The rule respects their knowledge, reduces 'doctor knows best' hierarchy, and acts as a safety net against tunnel vision, like the Francis report's call to listen to patients.",
+   "topic": "ethics",
+   "source": "NHS England, Martha's Rule; Francis report (2013)",
+   "nation": "england"
+  },
+  {
+   "front": "Harold Shipman and revalidation",
+   "back": "Shipman, a GP, killed many of his patients. Dame Janet Smith's Shipman Inquiry (reports 2002-2005) led to reforms of death certification, controlled drugs and medical regulation. Revalidation of all UK doctors began in December 2012.",
+   "topic": "nhs",
+   "source": "The Shipman Inquiry (2002-2005); GMC revalidation"
+  },
+  {
+   "front": "Where do the 'four pillars' come from?",
+   "back": "Beauchamp and Childress, 'Principles of Biomedical Ethics' (first published 1979): autonomy, beneficence, non-maleficence and justice. They're a framework to weigh, not a ranking.",
+   "topic": "ethics",
+   "source": "Beauchamp TL, Childress JF. Principles of Biomedical Ethics (1979)"
+  },
+  {
+   "front": "Autonomy: what it means and its limits",
+   "back": "Respecting a capable person's right to make their own informed decisions, including ones doctors disagree with. Limits: it needs capacity and information, and it doesn't give a right to demand any treatment or to harm others.",
+   "topic": "ethics",
+   "source": "Beauchamp and Childress, Principles of Biomedical Ethics; GMC, Decision making and consent (2020)"
+  },
+  {
+   "front": "Beneficence vs non-maleficence",
+   "back": "Beneficence: act in the patient's best interests. Non-maleficence: avoid causing harm ('first, do no harm'). Most treatments involve both, so you weigh the benefits against the burdens.",
+   "topic": "ethics",
+   "source": "Beauchamp and Childress, Principles of Biomedical Ethics"
+  },
+  {
+   "front": "Justice: three senses",
+   "back": "Distributive justice (fair allocation of limited resources), rights-based justice (respecting people's rights) and legal justice (respecting the law).",
+   "topic": "ethics",
+   "source": "Gillon R. Medical ethics: four principles plus attention to scope. BMJ 1994;309:184"
+  },
+  {
+   "front": "Doctrine of double effect: the four conditions",
+   "back": "1) The act itself is good or neutral. 2) Only the good effect is intended; the bad effect is foreseen but not intended. 3) The bad effect isn't the means to the good effect. 4) There's a proportionately serious reason to accept the bad effect.",
+   "topic": "ethics",
+   "source": "Stanford Encyclopedia of Philosophy, 'Doctrine of Double Effect'"
+  },
+  {
+   "front": "Double effect: a medical example",
+   "back": "Giving morphine to relieve a dying patient's pain, in a dose matched to the pain, is acceptable even if it might shorten life, because the intention is relief, not death. Giving a drug whose only purpose is to kill isn't covered and is unlawful.",
+   "topic": "ethics",
+   "source": "Stanford Encyclopedia of Philosophy, 'Doctrine of Double Effect'; GMC, Treatment and care towards the end of life (2010)"
+  },
+  {
+   "front": "Ordinary vs extraordinary means",
+   "back": "From Catholic moral teaching (e.g. Pope Pius XII, 1957). Ordinary means offer a reasonable hope of benefit without excessive burden and are obligatory. Extraordinary means are excessively burdensome or offer little hope and may be refused. Today this is usually called proportionate vs disproportionate treatment.",
+   "topic": "ethics",
+   "source": "Pius XII, address on the prolongation of life (1957); Congregation for the Doctrine of the Faith, Declaration on Euthanasia (1980)"
+  },
+  {
+   "front": "Acts vs omissions",
+   "back": "The idea that actively causing death (an act) is morally different from allowing death by withholding or withdrawing treatment (an omission). UK law draws this line: withdrawing treatment that isn't in a patient's best interests can be lawful; actively ending life isn't. Critics say the outcome and intention can be the same.",
+   "topic": "ethics",
+   "source": "Standard ethics teaching; GMC, Treatment and care towards the end of life (2010)"
+  },
+  {
+   "front": "Euthanasia vs assisted suicide",
+   "back": "Euthanasia: someone else (e.g. a doctor) directly ends the person's life. Assisted suicide: the person ends their own life with help, e.g. prescribed drugs. Voluntary means at the person's request; non-voluntary means they can't express a wish.",
+   "topic": "ethics",
+   "source": "Standard definitions (e.g. BMA ethics guidance on physician-assisted dying)"
+  },
+  {
+   "front": "Utilitarianism",
+   "back": "A consequentialist theory (Bentham, Mill): the right action produces the greatest good for the greatest number. In medicine: public health, QALYs and rationing. Weakness: it can justify sacrificing individuals.",
+   "topic": "ethics",
+   "source": "Stanford Encyclopedia of Philosophy, 'Consequentialism'"
+  },
+  {
+   "front": "Deontology",
+   "back": "Duty-based ethics (Kant): some actions are right or wrong in themselves, whatever the consequences. Kant said treat people never merely as a means but always also as ends. In medicine: duties not to lie, to keep confidences, to get consent.",
+   "topic": "ethics",
+   "source": "Kant, Groundwork of the Metaphysics of Morals (1785); Stanford Encyclopedia of Philosophy, 'Deontological Ethics'"
+  },
+  {
+   "front": "Utilitarian vs deontological: the classic example",
+   "back": "A surgeon could kill one healthy patient and use their organs to save five. A simple utilitarian count says five beats one. A deontologist says killing an innocent person is wrong whatever the result. Real medicine uses both: outcomes matter, but some lines aren't crossed.",
+   "topic": "ethics",
+   "source": "Standard philosophy teaching (the 'transplant' case, e.g. Judith Jarvis Thomson)"
+  },
+  {
+   "front": "Virtue ethics",
+   "back": "From Aristotle: ask what a good person (a good doctor) would do, focusing on character: compassion, honesty, courage, integrity. Useful when rules conflict.",
+   "topic": "ethics",
+   "source": "Stanford Encyclopedia of Philosophy, 'Virtue Ethics'"
+  },
+  {
+   "front": "Rawls: the veil of ignorance",
+   "back": "John Rawls, 'A Theory of Justice' (1971). Choose the rules for society without knowing who you'll be: rich or poor, healthy or ill. People would then choose fair rules. In healthcare: design the NHS as if you might be the sickest patient.",
+   "topic": "ethics",
+   "source": "Rawls J. A Theory of Justice (1971)"
+  },
+  {
+   "front": "Rawls: the difference principle",
+   "back": "Inequalities are only just if they benefit the least advantaged. In healthcare it supports prioritising the worst-off, e.g. targeting resources at deprived areas with the poorest health.",
+   "topic": "ethics",
+   "source": "Rawls J. A Theory of Justice (1971)"
+  },
+  {
+   "front": "What is a QALY?",
+   "back": "A quality-adjusted life year: one year in perfect health = 1 QALY; a year at half quality = 0.5. NICE uses cost per QALY to judge value for money. Its threshold was about £20,000-£30,000 per QALY for many years and is now £25,000-£35,000. Critics say QALYs can disadvantage older and disabled people.",
+   "topic": "ethics",
+   "source": "NICE, Guide to the methods of technology appraisal; Office of Health Economics on NICE's new threshold"
+  },
+  {
+   "front": "The 'rule of rescue'",
+   "back": "The urge to save an identifiable person in immediate danger whatever the cost, even when the money could help more people elsewhere. Named by Albert Jonsen (1986). It explains why rare, expensive treatments for visible patients attract support.",
+   "topic": "ethics",
+   "source": "Jonsen AR. Bentham in a box: technology assessment and health care allocation. Law Med Health Care 1986"
+  },
+  {
+   "front": "Paternalism",
+   "back": "Overriding or bypassing a person's choices 'for their own good'. Modern UK practice rejects 'doctor knows best' in favour of shared decision-making, though doctors still recommend.",
+   "topic": "ethics",
+   "source": "GMC, Decision making and consent (2020)"
+  },
+  {
+   "front": "Sanctity of life vs quality of life",
+   "back": "Sanctity: human life has intrinsic value and shouldn't be intentionally ended. Quality: the value of continued life depends partly on its quality for that person. UK law protects life but accepts treatment can be withdrawn when it's no longer in the patient's best interests.",
+   "topic": "ethics",
+   "source": "Standard ethics teaching; GMC, Treatment and care towards the end of life (2010)"
+  },
+  {
+   "front": "The slippery slope argument",
+   "back": "Allowing one thing (e.g. assisted dying for the terminally ill) could lead to wider, unwanted practices (e.g. pressure on vulnerable people). Answer it by asking what safeguards would stop the slide and what evidence there is from other countries.",
+   "topic": "ethics",
+   "source": "Standard ethics teaching (e.g. BMA ethics resources)"
+  },
+  {
+   "front": "GMC: can a patient insist on a treatment?",
+   "back": "No. Patients can refuse any treatment, but doctors don't have to provide treatment they believe isn't in the patient's clinical interests. Discuss the reasons and offer a second opinion.",
+   "topic": "ethics",
+   "source": "GMC, Decision making and consent (2020)"
+  },
+  {
+   "front": "Absolute risk reduction (ARR)",
+   "back": "Control event rate minus treatment event rate. If 3% of untreated and 2% of treated people have a stroke, ARR = 1 percentage point.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Relative risk reduction (RRR)",
+   "back": "ARR divided by the control event rate. From 3% to 2%: 1/3 = 33%. Headlines love RRR because it sounds bigger.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Relative risk (risk ratio)",
+   "back": "Risk in the treated group divided by risk in the control group. RR = 1 means no difference; under 1 means lower risk; over 1 means higher risk. 2%/3% = 0.67.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Number needed to treat (NNT): how to calculate",
+   "back": "1 divided by the ARR (as a decimal), rounded up. ARR of 1% = 0.01, so NNT = 100. Always state the time period and outcome, e.g. 'treat 100 people for 5 years to prevent one stroke'.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Number needed to harm (NNH)",
+   "back": "1 divided by the absolute risk increase in a side effect. If bleeding rises from 0.5% to 1%, the increase is 0.5% = 0.005, so NNH = 200. Compare NNT with NNH to weigh benefit and harm.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Risk vs odds",
+   "back": "Risk = events divided by everyone in the group. Odds = events divided by non-events. 20 of 100 people: risk = 20%, odds = 20/80 = 0.25. For rare events, risk and odds are similar.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One; CEBM glossary"
+  },
+  {
+   "front": "Odds ratio: when is it used?",
+   "back": "In case-control studies, where you choose people by outcome and so can't calculate risk directly. OR = odds of exposure in cases divided by odds of exposure in controls. OR = 1 means no association.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One; CEBM glossary"
+  },
+  {
+   "front": "Sensitivity",
+   "back": "The proportion of people with the disease who test positive: true positives / (true positives + false negatives). A highly sensitive test rarely misses disease.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Specificity",
+   "back": "The proportion of people without the disease who test negative: true negatives / (true negatives + false positives). A highly specific test rarely gives false alarms.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Positive predictive value (PPV)",
+   "back": "Of those who test positive, the proportion who really have the disease: true positives / (all positives). It's what a patient with a positive result wants to know.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Negative predictive value (NPV)",
+   "back": "Of those who test negative, the proportion who really don't have the disease: true negatives / (all negatives).",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "Why does PPV depend on prevalence?",
+   "back": "Sensitivity and specificity are properties of the test, but PPV changes with how common the disease is. When a disease is rare, even a good test produces more false positives than true positives, so PPV falls. That's why screening the general population is tricky.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary); UK National Screening Committee"
+  },
+  {
+   "front": "SnNout and SpPin",
+   "back": "SnNout: a highly Sensitive test, when Negative, rules disease out. SpPin: a highly Specific test, when Positive, rules disease in.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford"
+  },
+  {
+   "front": "Likelihood ratio (positive)",
+   "back": "Sensitivity / (1 - specificity): how much more likely a positive result is in someone with the disease than without. Sensitivity 90%, specificity 95%: LR+ = 0.9/0.05 = 18. Above 10 is strong evidence.",
+   "topic": "stats",
+   "source": "CEBM, University of Oxford (glossary)"
+  },
+  {
+   "front": "95% confidence interval: what does it mean?",
+   "back": "A range of plausible values for the true effect. If the study were repeated many times, 95% of such intervals would contain the true value. Narrow = precise (usually a big study); wide = uncertain.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "When is a confidence interval 'not significant'?",
+   "back": "For a ratio (relative risk, odds ratio, hazard ratio), if the 95% CI includes 1. For a difference (e.g. in blood pressure), if it includes 0. Either means 'no effect' is still plausible at the 5% level.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "What is a p-value?",
+   "back": "The probability of getting a result at least as extreme as the one observed if there were really no effect (the null hypothesis). p < 0.05 is the usual cut-off. It's not the probability the result is true, and it says nothing about the size of the effect.",
+   "topic": "stats",
+   "source": "American Statistical Association statement on p-values (2016)"
+  },
+  {
+   "front": "Statistical vs clinical significance",
+   "back": "Statistically significant: unlikely to be due to chance. Clinically significant: big enough to matter to patients. A huge trial can find a tiny, statistically significant effect that isn't worth the side effects or cost.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "Type I and Type II errors; power",
+   "back": "Type I: a false positive (finding an effect that isn't real; probability alpha, usually 5%). Type II: a false negative (missing a real effect; probability beta). Power = 1 - beta, often set at 80%. Small studies are underpowered.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "Selection bias",
+   "back": "When the people studied aren't representative, or the groups differ at the start, e.g. only healthier patients are offered a new treatment. Randomisation reduces it.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford (catalogofbias.org)"
+  },
+  {
+   "front": "Recall bias",
+   "back": "People with a disease remember past exposures differently (often more thoroughly) than people without it. A big problem in case-control studies, e.g. mothers of babies with birth defects recalling medicines in pregnancy.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford (catalogofbias.org)"
+  },
+  {
+   "front": "Publication bias",
+   "back": "Studies with positive or exciting results are more likely to be published, so the literature overstates benefits. Detected with a funnel plot (an asymmetric shape suggests missing small negative studies). Trial registration helps.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford; Cochrane Handbook"
+  },
+  {
+   "front": "Lead-time bias",
+   "back": "Screening diagnoses disease earlier, so survival from diagnosis looks longer even if the person dies at the same time as they would have anyway. Judge screening by deaths per population, not survival time.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford; UK National Screening Committee"
+  },
+  {
+   "front": "Length-time bias",
+   "back": "Screening tends to pick up slow-growing disease (it's detectable for longer), while fast-growing disease appears between screens. Screen-detected cases therefore look like they do better.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford"
+  },
+  {
+   "front": "Overdiagnosis",
+   "back": "Diagnosing a 'disease' that would never have caused symptoms or death in the person's lifetime, e.g. some slow prostate cancers. It leads to unnecessary treatment and harm, while making survival statistics look better.",
+   "topic": "stats",
+   "source": "UK National Screening Committee; Welch HG, Overdiagnosed (2011)"
+  },
+  {
+   "front": "Observer bias and blinding",
+   "back": "If researchers or patients know who got the treatment, it can affect what's measured or reported. Blinding (single: patients; double: patients and assessors) reduces this.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford"
+  },
+  {
+   "front": "Attrition bias and intention-to-treat",
+   "back": "Attrition bias: people dropping out differ between groups, e.g. those with side effects leave. Intention-to-treat analysis keeps everyone in the group they were randomised to, preserving the benefit of randomisation.",
+   "topic": "stats",
+   "source": "Cochrane Handbook; CEBM glossary"
+  },
+  {
+   "front": "Confounding",
+   "back": "A third factor linked to both the exposure and the outcome creates a false association. E.g. coffee drinkers seemed to get more lung cancer, but more coffee drinkers smoked. Deal with it by randomisation, matching, or statistical adjustment.",
+   "topic": "stats",
+   "source": "BMJ, Epidemiology for the uninitiated"
+  },
+  {
+   "front": "Reverse causation",
+   "back": "The outcome causes the 'exposure', not the other way round. E.g. people who are already unwell may stop exercising, so inactivity looks like it causes illness.",
+   "topic": "stats",
+   "source": "BMJ, Epidemiology for the uninitiated"
+  },
+  {
+   "front": "Bradford Hill criteria (1965)",
+   "back": "For judging whether an association is causal: strength, consistency, specificity, temporality (cause before effect, the only essential one), biological gradient (dose-response), plausibility, coherence, experiment, analogy.",
+   "topic": "stats",
+   "source": "Hill AB. The environment and disease: association or causation? Proc R Soc Med 1965;58:295-300"
+  },
+  {
+   "front": "Hierarchy of evidence",
+   "back": "Roughly, from strongest: systematic reviews and meta-analyses of RCTs; RCTs; cohort studies; case-control studies; case series and reports; expert opinion. Quality within each level still matters.",
+   "topic": "stats",
+   "source": "CEBM Oxford, Levels of Evidence"
+  },
+  {
+   "front": "Cohort vs case-control vs cross-sectional studies",
+   "back": "Cohort: follow exposed and unexposed people forward to see who gets the outcome (gives risk and RR). Case-control: start with people who have the outcome and controls, look back at exposures (gives OR, good for rare diseases). Cross-sectional: a snapshot at one time (gives prevalence).",
+   "topic": "stats",
+   "source": "BMJ, Epidemiology for the uninitiated"
+  },
+  {
+   "front": "Randomised controlled trial: why randomise?",
+   "back": "Random allocation makes groups similar in both known and unknown confounders, so a difference in outcome is likely due to the treatment. Allocation should be concealed so recruiters can't influence who goes where.",
+   "topic": "stats",
+   "source": "CEBM glossary; Cochrane Handbook"
+  },
+  {
+   "front": "Incidence vs prevalence",
+   "back": "Incidence: new cases in a period (e.g. per 100,000 per year). Prevalence: everyone who has the condition at a point in time. A better treatment that keeps people alive longer can raise prevalence without changing incidence.",
+   "topic": "stats",
+   "source": "BMJ, Epidemiology for the uninitiated"
+  },
+  {
+   "front": "Mean vs median",
+   "back": "Mean: the average. Median: the middle value. With skewed data (e.g. waiting times, where a few people wait very long), the mean is pulled up, so the median is more representative.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "Standard deviation and the normal distribution",
+   "back": "SD measures spread around the mean. In a normal (bell-shaped) distribution, about 68% of values are within 1 SD of the mean, 95% within about 2 SD, and 99.7% within 3 SD.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "Reading a graph: the truncated axis",
+   "back": "Check whether the y-axis starts at zero. Starting at, say, 4.0 instead of 0 can make a small difference look huge. Always read the actual numbers, not the bar heights.",
+   "topic": "stats",
+   "source": "UK Government Analysis Function, data visualisation guidance"
+  },
+  {
+   "front": "Reading a graph: what to check first",
+   "back": "Title, axis labels and units; where each axis starts; linear or log scale; absolute numbers or rates (per 100,000); time period; sample size; and whether error bars or confidence intervals are shown.",
+   "topic": "stats",
+   "source": "UK Government Analysis Function, data visualisation guidance"
+  },
+  {
+   "front": "Logarithmic scale",
+   "back": "Each step up the axis multiplies (e.g. 10, 100, 1,000) instead of adding. Exponential growth looks like a straight line. Common in epidemic charts; easy to misread as small changes.",
+   "topic": "stats",
+   "source": "Standard data presentation practice"
+  },
+  {
+   "front": "Kaplan-Meier curve",
+   "back": "Shows the proportion of patients still event-free (e.g. alive) over time. Each step down is an event. Compare the gap between curves and read the median survival where each curve crosses 50%.",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "Hazard ratio",
+   "back": "Compares the rate of an event over time between two groups. HR 0.75 means at any moment the treated group has about a 25% lower rate of the event. As with RR, a CI including 1 means not significant.",
+   "topic": "stats",
+   "source": "CEBM glossary"
+  },
+  {
+   "front": "Forest plot",
+   "back": "Used in meta-analysis. Each study is a square (size = weight) with a line for its confidence interval. The vertical line is 'no effect'. The diamond at the bottom is the pooled result; if it doesn't touch the line, the overall effect is significant.",
+   "topic": "stats",
+   "source": "Cochrane Handbook"
+  },
+  {
+   "front": "Regression to the mean",
+   "back": "Extreme measurements tend to be closer to average when repeated. E.g. patients enrolled because their blood pressure was very high will, on average, have lower readings next time even without treatment. A control group handles this.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford"
+  },
+  {
+   "front": "Simpson's paradox",
+   "back": "A trend that appears in each subgroup reverses when the groups are combined, because the groups differ in size or case mix. E.g. Hospital A can have better survival in both low and high-risk patients yet worse overall if it treats far more high-risk patients.",
+   "topic": "stats",
+   "source": "Stanford Encyclopedia of Philosophy, 'Simpson's Paradox'"
+  },
+  {
+   "front": "Age-standardised rates",
+   "back": "Adjust death or disease rates for differences in age structure, so a seaside town with many older residents can be fairly compared with a young city. Crude rates can mislead.",
+   "topic": "stats",
+   "source": "Office for National Statistics, age-standardised mortality rates"
+  },
+  {
+   "front": "Hawthorne effect",
+   "back": "People change their behaviour because they know they're being watched, e.g. hand hygiene improves while an audit is happening.",
+   "topic": "stats",
+   "source": "Catalogue of Bias, CEBM Oxford"
+  },
+  {
+   "front": "Multiple comparisons",
+   "back": "Test 20 things at p < 0.05 and you'd expect about one 'significant' result by chance alone. Be wary of studies that test many outcomes and report only the one that worked. Fixes: a pre-registered main outcome, a stricter threshold (e.g. Bonferroni: 0.05 divided by the number of tests).",
+   "topic": "stats",
+   "source": "BMJ, Statistics at Square One"
+  },
+  {
+   "front": "NHS England: the 18-week referral-to-treatment standard",
+   "back": "92% of patients on the waiting list should have been waiting under 18 weeks from referral to treatment. It's in the NHS Constitution and hasn't been met nationally since 2016.",
+   "topic": "nhs",
+   "source": "NHS Constitution for England; NHS England RTT statistics",
+   "nation": "england"
+  },
+  {
+   "front": "Waiting list: people or pathways?",
+   "back": "England's waiting list counts pathways (referrals), not people. Someone waiting for two different things counts twice, so the number of individual patients is lower than the headline figure.",
+   "topic": "nhs",
+   "source": "NHS England, Referral to Treatment waiting times statistics (guidance notes)",
+   "nation": "england"
+  },
+  {
+   "front": "A&E: the 4-hour standard and A&E 'types'",
+   "back": "The NHS standard is 95% of patients admitted, transferred or discharged within 4 hours of arrival. Type 1 = major consultant-led 24-hour A&E departments (sickest patients). Other types include urgent treatment centres and minor injury units, which usually perform much better and lift the headline figure.",
+   "topic": "nhs",
+   "source": "NHS England, A&E Attendances and Emergency Admissions statistics (definitions)",
+   "nation": "england"
+  },
+  {
+   "front": "A&E interim targets in England",
+   "back": "78% within 4 hours by March 2026 (narrowly missed at 77.1%), then 82% by March 2027 and 85% in 2028/29, on the way back towards the 95% standard.",
+   "topic": "nhs",
+   "source": "NHS England, Medium Term Planning Framework 2026/27-2028/29; NHS England A&E statistics, March 2026",
+   "nation": "england"
+  },
+  {
+   "front": "Cancer waiting time standards in England",
+   "back": "Three standards since October 2023. 28-day Faster Diagnosis Standard: diagnosis or all-clear within 28 days of urgent referral. 31-day: treatment within 31 days of the decision to treat (96%). 62-day: treatment within 62 days of urgent referral (85%).",
+   "topic": "nhs",
+   "source": "NHS England, Cancer Waiting Times standards",
+   "nation": "england"
+  },
+  {
+   "front": "Ambulance response categories (England)",
+   "back": "Category 1: life-threatening (e.g. cardiac arrest), average response target 7 minutes. Category 2: emergency (e.g. stroke, chest pain), average target 18 minutes. Interim targets for Category 2 have been 30 minutes, then 25 minutes in 2026/27.",
+   "topic": "nhs",
+   "source": "NHS England, Ambulance Response Programme standards; Medium Term Planning Framework 2026/27-2028/29",
+   "nation": "england"
+  },
+  {
+   "front": "Scotland's waiting time standards",
+   "back": "Treatment Time Guarantee: inpatient or day-case treatment within 12 weeks of agreeing to treatment (Patient Rights (Scotland) Act 2011). 12-week standard for a first outpatient appointment. 18-week referral-to-treatment standard (90%). A&E: 95% within 4 hours.",
+   "topic": "nhs",
+   "source": "Patient Rights (Scotland) Act 2011; Public Health Scotland waiting times publications",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's cancer waiting time standards",
+   "back": "62-day: 95% of patients urgently referred with suspected cancer start treatment within 62 days. 31-day: 95% start treatment within 31 days of the decision to treat.",
+   "topic": "nhs",
+   "source": "Public Health Scotland, Cancer waiting times",
+   "nation": "scotland"
+  },
+  {
+   "front": "Why do long waits matter for patients?",
+   "back": "Conditions can get worse while people wait (e.g. joints, cancers, heart disease), pain and anxiety affect work and family life, and waits are often longer for people in deprived areas, which widens health inequalities.",
+   "topic": "nhs",
+   "source": "The King's Fund and Nuffield Trust analyses of NHS waiting times"
+  },
+  {
+   "front": "Quoting NHS statistics in an interview",
+   "back": "Say the month, the measure and the standard, e.g. 'In September 2026 about 66% were within 18 weeks, against a 92% standard.' Round sensibly, say if it's England or Scotland, and link it to patients. If unsure of an exact figure, say 'roughly'.",
+   "topic": "nhs",
+   "source": "Interview technique"
+  }
+ ],
+ "stations": [
+  {
+   "id": "ed-dat-01",
+   "type": "data",
+   "title": "Screening test: what does a positive result mean?",
+   "prompt": "A new blood test for a cancer has a sensitivity of 90% and a specificity of 95%. The cancer affects 1% of the people being screened. 10,000 people are tested. A patient with a positive result asks: 'So I've got a 90% chance of having cancer?' What would you say?",
+   "followups": [
+    "What's the negative predictive value?",
+    "How would the answer change in a high-risk clinic where 20% have the cancer?",
+    "Should we screen everyone with this test?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "100 have the cancer: 90 true positives, 10 missed",
+    "9,900 don't: 495 false positives",
+    "PPV = 90/585, about 15%",
+    "Low prevalence lowers PPV",
+    "Explain kindly: further tests needed"
+   ],
+   "medicineLink": "Screening decisions (UK National Screening Committee) depend on PPV and the harms of false positives, not just sensitivity.",
+   "modelAnswer": "No, and that's a really common misunderstanding. Out of 10,000 people, 1% is 100 who actually have the cancer. The test picks up 90% of them, so 90 true positives and 10 missed. The other 9,900 don't have it, and 5% of them will still test positive, which is 495 false positives. So 585 people test positive, but only 90 really have the cancer. That's a positive predictive value of about 15%. Put the other way round, a negative result is very reassuring: 9,405 true negatives against 10 missed, so over 99.8%. So to the patient I'd say: 'This result means we need to do more tests. Most people with a positive result like this turn out not to have cancer, but we need to check properly.' The bigger point is that when a disease is rare, even a good test throws up lots of false alarms, which means anxiety and further investigations. That's why screening programmes are only started when the benefits clearly outweigh those harms."
+  },
+  {
+   "id": "ed-dat-02",
+   "type": "data",
+   "title": "Benefit and harm: NNT vs NNH",
+   "prompt": "In a 5-year trial, 2,000 people took a blood thinner and 2,000 took a placebo. Strokes: 40 on the drug, 60 on placebo. Major bleeds: 20 on the drug, 10 on placebo. Would you recommend the drug?",
+   "followups": [
+    "What's the relative risk reduction?",
+    "How would you explain this to a 70-year-old patient?",
+    "What else would you want to know?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Stroke risk 3% vs 2%: ARR 1%, RRR 33%, NNT 100 over 5 years",
+    "Bleeds 0.5% vs 1%: NNH 200",
+    "Per 200 treated: 2 strokes prevented, 1 extra major bleed",
+    "Severity of each outcome and patient values",
+    "Who was in the trial"
+   ],
+   "medicineLink": "Shared decision-making means presenting both benefits and harms in absolute terms.",
+   "modelAnswer": "First, the strokes. On placebo it's 60 out of 2,000, which is 3%. On the drug it's 40 out of 2,000, which is 2%. So the absolute risk reduction is 1 percentage point, the relative risk reduction is a third, and the number needed to treat is 100 for five years to prevent one stroke. Now the harm. Major bleeds went from 10, which is 0.5%, to 20, which is 1%. That's an absolute increase of half a percentage point, so the number needed to harm is 200. Put together: for every 200 people treated for five years, about two strokes are prevented and about one extra major bleed is caused. Whether that's worth it depends on how serious those strokes and bleeds were, and on the patient. Some people fear a stroke far more than a bleed. I'd also want to know if the trial included people like my patient, for example their age and kidney function. So I wouldn't just say yes or no. I'd explain it as 'out of 200 people like you' and decide with them."
+  },
+  {
+   "id": "ed-dat-03",
+   "type": "data",
+   "title": "Three trials, three confidence intervals",
+   "prompt": "Three trials of drugs to prevent heart attacks report these relative risks (95% confidence interval). Trial A, 4,000 patients: RR 0.80 (0.70 to 0.91). Trial B, 300 patients: RR 0.75 (0.50 to 1.12). Trial C, 50,000 patients: RR 0.95 (0.92 to 0.98). Which result is most useful?",
+   "followups": [
+    "What does it mean that Trial B's interval includes 1?",
+    "Is Trial C's result clinically important?",
+    "What else would you look at?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "A: significant, 20% relative reduction, reasonably precise",
+    "B: CI crosses 1, not significant, wide because small, can't rule out harm or benefit",
+    "C: significant but small effect (5%), precise because huge",
+    "Statistical vs clinical significance",
+    "Absolute risk, side effects and cost"
+   ],
+   "medicineLink": "Doctors and NICE weigh effect size and certainty, not just p < 0.05, when deciding what to use.",
+   "modelAnswer": "Trial A shows a 20% relative reduction, and because the whole interval sits below 1, from 0.70 to 0.91, it's statistically significant and fairly precise. Trial B has the biggest point estimate, a 25% reduction, but the interval runs from 0.50 to 1.12, so it includes 1. That means no effect, or even slight harm, is still plausible. It's wide because the trial is small, so the honest conclusion is 'not enough evidence', not 'it doesn't work'. Trial C is statistically significant, because the interval is narrow and below 1, but the effect is only about 5%. A huge trial can detect a tiny effect. Whether that matters depends on the absolute risk, the side effects and the cost. So I'd say Trial A is the most useful on its own, but I'd want the absolute numbers for all three and, ideally, a meta-analysis to combine them."
+  },
+  {
+   "id": "ed-dat-04",
+   "type": "data",
+   "title": "The misleading bar chart",
+   "prompt": "A local newspaper prints a bar chart headlined 'Trust Y patients wait FOUR TIMES longer'. The y-axis runs from 4.0 to 4.5 hours. Trust X's average A&E wait is 4.1 hours; Trust Y's is 4.4 hours. What do you make of it?",
+   "followups": [
+    "What would you want to know about the two trusts?",
+    "Is the mean the right measure for waiting times?",
+    "Why does this matter for patients?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Truncated axis exaggerates the difference",
+    "Real difference 0.3 hours = 18 minutes, about 7% longer",
+    "Check numbers of patients, case mix, time period",
+    "Median and long waits matter more than the mean"
+   ],
+   "medicineLink": "Doctors need to read data critically, both in journals and when explaining media stories to patients.",
+   "modelAnswer": "The chart is misleading because the axis starts at 4 hours, not zero. Trust X's bar shows only 0.1 above the bottom and Trust Y's shows 0.4, so Y's bar looks four times taller. In reality the difference is 0.3 hours, which is 18 minutes, or about 7% longer. That might still matter, but it's not four times. Before comparing the trusts, I'd want to know how many patients each sees, whether one has sicker patients or a major trauma centre, and the time period. I'd also want the median and the number of very long waits, because averages can hide the people waiting 12 hours or more, and long waits in A&E are linked with worse outcomes. So my takeaway is: read the numbers, not the bar heights."
+  },
+  {
+   "id": "ed-dat-05",
+   "type": "data",
+   "title": "Death rates in two towns",
+   "prompt": "Town A, a seaside retirement town, has a crude death rate of 14 per 1,000 per year. Town B, a university city, has 8 per 1,000. 35% of Town A's residents are over 65, compared with 12% in Town B. After age-standardisation, the rates are 9.0 per 1,000 in Town A and 9.5 per 1,000 in Town B. A councillor says Town A has the worse health problem. Is that right?",
+   "followups": [
+    "What is age-standardisation?",
+    "What might explain Town B's higher standardised rate?",
+    "How would this affect where you'd put resources?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Crude rates are confounded by age",
+    "Town A has far more older people",
+    "After adjusting, Town B is slightly higher",
+    "Possible reasons: deprivation, smoking, access",
+    "Check confidence intervals before concluding"
+   ],
+   "medicineLink": "Public health uses age-standardised rates (e.g. ONS) to target resources fairly at areas of real need.",
+   "modelAnswer": "No, not from these figures. The crude rate is higher in Town A mainly because many more of its residents are older: 35% over 65 compared with 12%. Older people die more often, so age is confounding the comparison. Age-standardisation adjusts both towns to the same age structure, and once you do that, Town A is 9.0 and Town B is 9.5 per 1,000. So for people of the same age, Town B actually has slightly higher mortality. That difference is small, so I'd want confidence intervals before reading too much into it. If it's real, I'd look at things like deprivation, smoking rates and access to GPs in Town B. The lesson is that if you allocate resources using crude rates, you might put money in the wrong place."
+  },
+  {
+   "id": "ed-dat-06",
+   "type": "data",
+   "title": "More GPs, more diabetes?",
+   "prompt": "A report shows: Area 1 has 50 GPs per 100,000 people and 6.5% recorded diabetes. Area 2 has 70 GPs and 7.5% recorded diabetes. Area 3 has 90 GPs and 8.2% recorded diabetes. A blog concludes 'GPs cause diabetes'. How would you respond?",
+   "followups": [
+    "How could you test whether the link is causal?",
+    "Which Bradford Hill criterion is most important here?",
+    "What does 'recorded' tell you?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Correlation is not causation",
+    "Detection/ascertainment: more GPs find more cases",
+    "Reverse causation: GPs placed where need is higher",
+    "Confounders: age, deprivation, ethnicity",
+    "Only three areas; ecological data"
+   ],
+   "medicineLink": "Recorded prevalence reflects both disease and how hard we look, which matters for planning and for undiagnosed patients.",
+   "modelAnswer": "There's a clear pattern: more GPs, more recorded diabetes. But that's a correlation, and there are better explanations than GPs causing it. First, the key word is 'recorded'. Areas with more GPs probably test more, so they find more of the diabetes that's there. The areas with fewer GPs may have just as much, but undiagnosed. Second, reverse causation: more GPs may be placed where there's more illness. Third, confounders like age, deprivation and ethnicity affect both. And it's only three areas, using area-level data, so we can't say anything about individuals. To test it properly, you'd compare areas after adjusting for those factors, or look at whether diabetes found on screening is similar everywhere. If anything, I'd worry about the low-GP area having undiagnosed patients."
+  },
+  {
+   "id": "ed-dat-07",
+   "type": "data",
+   "title": "Case-control study: smoking and lung cancer",
+   "prompt": "A case-control study recruits 200 people with lung cancer and 200 without. Of the cases, 160 smoked. Of the controls, 80 smoked. Calculate the odds ratio and explain the study's main weaknesses.",
+   "followups": [
+    "Why can't you calculate the risk of lung cancer from this study?",
+    "Why use a case-control design at all?",
+    "What would make you more confident smoking causes lung cancer?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Odds of smoking in cases 160/40 = 4",
+    "In controls 80/120 = 0.67",
+    "OR = 6",
+    "Can't get incidence or risk: groups chosen by outcome",
+    "Recall bias, selection of controls, confounding"
+   ],
+   "medicineLink": "Doll and Hill's case-control work in the 1950s linked smoking to lung cancer and changed public health.",
+   "modelAnswer": "Among the cases, 160 smoked and 40 didn't, so the odds of having smoked are 160 divided by 40, which is 4. Among the controls, 80 smoked and 120 didn't, so the odds are 80 over 120, about 0.67. The odds ratio is 4 divided by 0.67, which is 6. So people with lung cancer had six times the odds of having smoked. Because we chose people by whether they have the cancer, we can't work out the actual risk of getting it. That needs a cohort study. The main weaknesses are recall bias, because people with cancer may think harder about their past habits; how the controls were chosen, since they should come from the same population as the cases; and confounding, for example by occupation. Case-control studies are still useful because they're quick and good for rarer diseases. Confidence comes from consistency across studies, a dose-response effect, and smoking coming before the cancer, which the later cohort studies showed."
+  },
+  {
+   "id": "ed-dat-08",
+   "type": "data",
+   "title": "Screening: better survival, same deaths",
+   "prompt": "After a screening programme starts for a cancer, 5-year survival from diagnosis rises from 50% to 70%. But deaths from that cancer per 100,000 people stay at 30 per year. A politician says screening is saving lives. What do you think?",
+   "followups": [
+    "What's lead-time bias?",
+    "What's overdiagnosis?",
+    "How should a screening programme be judged?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Mortality rate unchanged suggests no lives saved",
+    "Lead-time bias: earlier diagnosis lengthens measured survival",
+    "Length-time bias: slow cancers are picked up more",
+    "Overdiagnosis adds 'survivors' who were never at risk",
+    "Judge by mortality per population (ideally from RCTs)"
+   ],
+   "medicineLink": "The UK National Screening Committee judges programmes on reduced deaths and the balance of harms, not survival statistics alone.",
+   "modelAnswer": "I'd be cautious. If screening were saving lives, the number of deaths from the cancer in the population should fall, and it hasn't: it's still 30 per 100,000. Survival from diagnosis can rise for reasons that don't help anyone. With lead-time bias, diagnosing earlier just starts the clock sooner, so people seem to live longer after diagnosis even if they die at the same time. With length-time bias, screening tends to catch slower-growing cancers, which do better anyway. And with overdiagnosis, it finds some cancers that would never have caused harm, which adds 'survivors' to the statistics and also exposes people to unnecessary treatment. So the fairer measure is mortality per population, ideally from a randomised trial of screening. Based on these numbers, I'd say the programme hasn't yet shown it saves lives."
+  },
+  {
+   "id": "ed-dat-09",
+   "type": "data",
+   "title": "A new cancer drug: worth it?",
+   "prompt": "In a trial for advanced cancer, a new drug gives a median survival of 14 months compared with 12 months on standard treatment. Hazard ratio 0.85 (95% CI 0.74 to 0.98). Serious side effects: 30% vs 15%. The drug costs about £60,000 per patient per year. Should the NHS fund it?",
+   "followups": [
+    "What does the hazard ratio tell you?",
+    "What's a QALY and how would NICE approach this?",
+    "How would you discuss it with a patient?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Statistically significant (CI below 1) but modest: about 2 months' median gain",
+    "Double the serious side effects: quality of life",
+    "Cost per QALY and NICE",
+    "Opportunity cost: justice",
+    "The patient's own values"
+   ],
+   "medicineLink": "NICE uses cost per QALY to make rationing decisions fair and transparent; doctors then discuss trade-offs with individual patients.",
+   "modelAnswer": "The hazard ratio of 0.85, with the interval below 1, means the drug does reduce the rate of death, and the median survival gain is about two months. That's statistically significant, but modest, and serious side effects double from 15% to 30%, so some of that extra time might not be good-quality time. For the NHS, the question NICE would ask is the cost per quality-adjusted life year. At around £60,000 a year for two extra months of reduced-quality life, that's likely to be well above the usual threshold. That matters because of opportunity cost: the same money could fund treatments that help more people. But for an individual patient, two more months might be hugely important, maybe to reach a family event. So I'd separate the two: the funding decision should be made fairly and openly by NICE, and if it's available, I'd go through the benefits and side effects honestly with the patient and support their choice."
+  },
+  {
+   "id": "ed-dat-10",
+   "type": "data",
+   "title": "'Most measles cases were vaccinated'",
+   "prompt": "In a school district of 10,000 children, 95% are vaccinated against measles. In an outbreak, there are 50 cases: 20 vaccinated children and 30 unvaccinated. A social media post says '40% of cases were vaccinated, so the vaccine doesn't work.' How would you respond?",
+   "followups": [
+    "How effective does the vaccine look from these numbers?",
+    "Why do vaccinated people sometimes still get ill?",
+    "How would you talk to a worried parent?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "9,500 vaccinated, 500 unvaccinated",
+    "Attack rate: 20/9,500 = 0.2% vs 30/500 = 6%",
+    "Unvaccinated about 28 times more likely to catch it",
+    "Vaccine efficacy about 96%",
+    "Base rate: most children are vaccinated"
+   ],
+   "medicineLink": "Communicating vaccine data clearly supports uptake and herd immunity; the MMR-autism myth shows the harm misinformation causes.",
+   "modelAnswer": "The post ignores how many children are in each group. 95% of 10,000 is 9,500 vaccinated children, and only 500 unvaccinated. Among the vaccinated, 20 out of 9,500 caught measles, about 0.2%. Among the unvaccinated, 30 out of 500, which is 6%. So an unvaccinated child was roughly 28 times more likely to get measles. That gives a vaccine effectiveness of about 96%. The reason vaccinated children make up a large share of cases is simply that almost everyone is vaccinated, and no vaccine is 100% effective. To a worried parent, I'd say: 'Out of every 100 unvaccinated children, about 6 caught measles; out of every 1,000 vaccinated children, about 2 did.' Putting it in natural frequencies like that is much clearer than percentages."
+  },
+  {
+   "id": "ed-dat-11",
+   "type": "data",
+   "title": "Twenty foods and one 'significant' result",
+   "prompt": "Researchers test whether 20 different foods are linked to bowel cancer. They find no link for 19, but for one food p = 0.04. The headline says 'Eating X raises cancer risk.' What do you think?",
+   "followups": [
+    "What would a Bonferroni correction give here?",
+    "What would make the finding more convincing?",
+    "How would you answer a patient who's stopped eating that food?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "At p < 0.05, 1 in 20 tests is expected to be positive by chance",
+    "Multiple comparisons",
+    "Bonferroni: 0.05/20 = 0.0025, so p = 0.04 isn't significant",
+    "Need replication, a pre-registered hypothesis, effect size",
+    "Observational data: confounding"
+   ],
+   "medicineLink": "Doctors need to spot weak findings so they don't pass on false alarms to patients.",
+   "modelAnswer": "I'd be very sceptical. A p-value of 0.05 means that even if none of the foods had any effect, you'd expect about 1 in 20 tests to come out 'significant' just by chance. They ran 20 tests and got exactly one, which is what chance alone predicts. One simple fix is a Bonferroni correction, dividing 0.05 by the 20 tests, which gives a threshold of 0.0025. p = 0.04 doesn't come close. There are other problems too. Diet studies are usually observational, so confounding is likely, and the headline doesn't tell us how big the effect is in absolute terms. I'd want to see it replicated in a separate study that set out to test that one food from the start. For a patient, I'd say this one result isn't strong enough to change their diet, and that a generally balanced diet matters more."
+  },
+  {
+   "id": "ed-dat-12",
+   "type": "data",
+   "title": "Choosing a test cut-off in A&E",
+   "prompt": "A blood test for heart attacks can use two cut-offs. Cut-off A: sensitivity 98%, specificity 70%. Cut-off B: sensitivity 85%, specificity 95%. In A&E, 1,000 patients with chest pain are tested, and 100 of them are having a heart attack. Which cut-off would you use to decide who can safely go home?",
+   "followups": [
+    "How many patients does each cut-off miss?",
+    "What's the cost of the false positives?",
+    "When would cut-off B be better?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "A: 98 found, 2 missed, 270 false positives",
+    "B: 85 found, 15 missed, 45 false positives",
+    "To rule out (send home), you need high sensitivity: SnNout",
+    "Missing a heart attack is worse than extra tests",
+    "B is better to rule in (SpPin)"
+   ],
+   "medicineLink": "Real chest pain pathways balance patient safety against crowding and unnecessary admissions.",
+   "modelAnswer": "To send people home safely, missing a heart attack is the thing we most want to avoid, so I'd go for high sensitivity: cut-off A. With A, of the 100 heart attacks, 98 are picked up and only 2 missed. Of the 900 without, 70% test negative, so 270 are false positives. With B, 85 are picked up but 15 are missed, though only 45 are false positives. Fifteen people with a heart attack being sent home is not acceptable, so A is better for ruling out. That's the 'SnNout' idea: a sensitive test, when negative, rules out. The trade-off is 270 people who need more tests or observation, which costs time and beds, but that's safer. B would be better for confirming a diagnosis, before a risky treatment for example, because a specific test that's positive rules it in. In practice, you'd use a pathway with repeat testing and clinical judgment, not one number."
+  },
+  {
+   "id": "ed-dat-13",
+   "type": "data",
+   "title": "Mean vs median waiting times",
+   "prompt": "Ten patients' waits in a clinic, in hours: 1, 1, 2, 2, 2, 3, 3, 4, 4, 30. The manager reports 'average wait 5.2 hours'. Is that a fair summary?",
+   "followups": [
+    "What would you report instead?",
+    "What would you do about the 30-hour wait?",
+    "When is the mean the right measure?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Mean = 52/10 = 5.2 hours",
+    "Median = 2.5 hours",
+    "One outlier skews the mean",
+    "Report median and range or IQR",
+    "Investigate the outlier: a patient-safety issue"
+   ],
+   "medicineLink": "NHS performance data is often skewed; the long waits are where patients come to harm.",
+   "modelAnswer": "The 5.2 hours is mathematically correct: the waits add up to 52 hours across 10 patients. But it's not a fair summary, because one patient waited 30 hours and that pulls the mean up. Nine of the ten waited 4 hours or less. The median, the middle value, is between the fifth and sixth patients, 2 and 3 hours, so 2.5 hours. That better describes a typical patient. I'd report the median with the range or interquartile range, and I'd flag the outlier separately, not hide it. A 30-hour wait is a serious concern in its own right: I'd want to know what happened to that patient and why, because that's where harm happens. The mean is fine when data is roughly symmetrical, like height in adults."
+  },
+  {
+   "id": "ed-dat-14",
+   "type": "data",
+   "title": "Comparing surgeons' death rates",
+   "prompt": "Hospital A: 30 deaths in 1,000 heart operations (3%). Hospital B: 18 deaths in 400 operations (4.5%). Allowing for how sick the patients were, the expected deaths were 25 at Hospital A and 24 at Hospital B. Which hospital is performing better?",
+   "followups": [
+    "What's a standardised mortality ratio?",
+    "Why might Hospital B take sicker patients?",
+    "What could go wrong if league tables used raw rates?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Raw rates make A look better",
+    "Observed/expected: A = 30/25 = 1.2; B = 18/24 = 0.75",
+    "After risk adjustment, B does better than expected; A worse",
+    "Case mix: B may be a specialist centre",
+    "Raw league tables can make surgeons avoid high-risk patients"
+   ],
+   "medicineLink": "After the Bristol heart inquiry (2001), the UK publishes risk-adjusted surgical outcomes.",
+   "modelAnswer": "On raw numbers Hospital A looks better, 3% against 4.5%. But Hospital B's patients were much sicker: with only 400 operations, it was expected to have 24 deaths, almost as many as A expected from 1,000. Comparing observed with expected: Hospital A had 30 deaths against 25 expected, a ratio of 1.2, so 20% more than expected. Hospital B had 18 against 24 expected, a ratio of 0.75, so 25% fewer. After risk adjustment, B is doing better. B might be a specialist centre that takes on the hardest cases. This matters because if league tables used raw rates, surgeons might avoid high-risk patients who most need surgery. I'd still check confidence intervals, since these are small numbers, and look at trends over time. After the Bristol inquiry, the UK moved to publishing risk-adjusted outcomes for exactly this reason."
+  },
+  {
+   "id": "ed-eth-01",
+   "type": "ethics",
+   "title": "Adult refusing a blood transfusion",
+   "prompt": "A 30-year-old woman has lost a lot of blood after a car crash. She says she doesn't want a blood transfusion. Her relative, a Jehovah's Witness, has been sitting with her. What should the doctors do?",
+   "followups": [
+    "What if she was unconscious and carried a signed advance decision?",
+    "What if she was 15?",
+    "Is it ever right to transfuse against an adult's wishes?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Competent adults can refuse even life-saving treatment",
+    "Check capacity, information and whether the refusal is voluntary",
+    "Speak to her alone: possible pressure from others",
+    "Offer alternatives (cell salvage, iron, etc.)",
+    "Respect a valid refusal; involve seniors; document"
+   ],
+   "medicineLink": "A competent adult can refuse any treatment for any reason, but doctors must make sure the refusal is genuinely theirs.",
+   "modelAnswer": "The first thing is she's bleeding, so time matters, and I'd get senior help straight away while keeping her as stable as possible. Then the key question is whether this is a valid refusal. A competent adult can refuse any treatment, even if it means they'll die, and even if we think the reasons are wrong. But a refusal only counts if it's genuinely hers. So I'd want to speak to her alone, check she has capacity, that she understands what could happen without blood, and that this is her own decision, not pressure from someone else. I'd also ask about alternatives that might be acceptable to her, like cell salvage. If she has capacity and it's genuinely her choice, we must respect it, even though it's very hard. If she lacked capacity and there was no valid advance decision, the doctors would act in her best interests in England, or under the Adults with Incapacity Act's principles in Scotland. I'd say something like: 'I want to make sure we're doing what you want. Can we talk on our own for a minute?'"
+  },
+  {
+   "id": "ed-eth-03",
+   "type": "ethics",
+   "title": "Sharing NHS data with a tech company",
+   "prompt": "A tech company offers to build an AI tool to spot early kidney injury, free of charge, if an NHS trust gives it access to millions of patient records. Should the trust agree?",
+   "followups": [
+    "What are the Caldicott principles?",
+    "Would anonymised data solve the problem?",
+    "What would patients need to be told?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Potential benefit to patients (beneficence)",
+    "Caldicott: justify purpose, minimum necessary, need-to-know, comply with the law, inform patients",
+    "Health data is special category under UK GDPR",
+    "Public trust, transparency and commercial gain",
+    "A safeguarded, transparent approach"
+   ],
+   "medicineLink": "The Caldicott principles and data protection law govern how patient data may be shared.",
+   "modelAnswer": "There's real potential benefit: acute kidney injury is common and an early warning tool could save lives. But patient data is some of the most sensitive data there is, and under UK data protection law it's 'special category' data. The Caldicott principles give a good framework: the purpose needs to be justified, the trust should use only the minimum data necessary, with access on a need-to-know basis, it must comply with the law, and patients should be told how their data is used. The 2013 review also added that sharing for care is as important as protecting confidentiality, so it's not a case of never sharing. My worries would be giving millions of identifiable records when a smaller, de-identified set might do, a commercial company profiting from NHS data without a fair return, and losing public trust if patients find out afterwards. So on balance I'd support it only with a clear legal basis, the minimum data, strong safeguards, independent oversight, and openness with patients from the start."
+  },
+  {
+   "id": "ed-eth-04",
+   "type": "ethics",
+   "title": "Should assisted dying be legal?",
+   "prompt": "Should doctors in the UK be allowed to help terminally ill patients end their lives?",
+   "followups": [
+    "How is giving strong pain relief different?",
+    "Would it change the doctor-patient relationship?",
+    "What safeguards would you want?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Current law: assisting suicide is a crime in England and Wales (Suicide Act 1961); Scotland uses homicide law",
+    "Courts have said it's for Parliament to decide",
+    "For: autonomy, relief of suffering",
+    "Against: pressure on vulnerable people, trust, slippery slope",
+    "Palliative care and double effect"
+   ],
+   "medicineLink": "Doctors must work within the law and GMC guidance while understanding why patients ask for this.",
+   "modelAnswer": "At the moment, assisting suicide is a crime in England and Wales under the Suicide Act 1961, and in Scotland it can be prosecuted under the law of homicide. A bill to allow it for terminally ill adults passed the Commons in 2025 but ran out of time in the Lords in 2026. A new bill was then defeated in the Commons, 286 to 270, in September 2026, and the Scottish Parliament voted down its own bill in March 2026. The courts have been asked to change this several times and have said it's for Parliament to decide. The strongest argument for is autonomy and compassion: someone dying with unbearable suffering should be able to choose when and how they die. The strongest argument against is protecting vulnerable people, who might feel they're a burden, and the worry that it would change how patients see doctors. There's also the risk that safeguards weaken over time. I think it's important to separate this from good palliative care: doctors can already give pain relief that may shorten life if the intention is to relieve suffering, which is the doctrine of double effect. Personally, I can see strong arguments on both sides. If it were legalised, I'd want the strongest possible safeguards and better palliative care for everyone, so no one chooses it because of poor care."
+  },
+  {
+   "id": "ed-eth-05",
+   "type": "ethics",
+   "title": "Who's to blame for a fatal error?",
+   "prompt": "A junior doctor covering several wards on an understaffed shift misses signs of sepsis in a child, who dies. The doctor is prosecuted. Is it right to blame individual doctors?",
+   "followups": [
+    "What is a 'just culture'?",
+    "What should happen to the doctor?",
+    "How do you stop it happening again?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Individual accountability vs system failures",
+    "Fear of blame stops honest reporting and learning",
+    "Criminal law only for truly gross failures",
+    "Duty of candour: honest answers for the family",
+    "A just culture focused on learning"
+   ],
+   "medicineLink": "Patient safety improves when errors can be reported openly, as the Francis report and duty of candour aim for.",
+   "modelAnswer": "This is one of the hardest questions in patient safety. On one hand, patients and families deserve accountability, and doctors must take responsibility for their care. On the other hand, here there were real system failures: understaffing and one junior doctor covering several wards. If we blame individuals for problems that are mostly about the system, doctors become afraid to be honest about mistakes, and the same errors happen again. I think there should be a just culture: criminal law only for truly gross failures, and most of the focus on learning, so the next child is safer. That means investigating the staffing, handover and escalation, not just the doctor. I'd also want the family to get honest answers and an apology, which is what the duty of candour is about."
+  },
+  {
+   "id": "ed-eth-06",
+   "type": "ethics",
+   "title": "Patient with epilepsy who keeps driving",
+   "prompt": "A patient has had two seizures in the last month. The doctor tells him he mustn't drive and must inform the DVLA. Later, the doctor sees him driving away from the surgery. What should the doctor do?",
+   "followups": [
+    "Isn't telling the DVLA a breach of confidentiality?",
+    "What if he says he'll lose his job?",
+    "What if it was a bus driver?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Risk to the public and the patient",
+    "It's the patient's duty to inform the DVLA",
+    "Try to persuade first; understand his worries",
+    "GMC: if he won't stop, tell the DVLA, telling him first",
+    "Document; involve a senior or defence union if unsure"
+   ],
+   "medicineLink": "GMC guidance allows disclosure in the public interest when there's a risk of serious harm to others.",
+   "modelAnswer": "The first concern is safety: if he has another seizure while driving, he could kill himself or someone else. Confidentiality is important, but it isn't absolute. I'd start by talking to him again, privately, and try to understand why he's still driving. Maybe it's his job, or he's not taken it in. I'd explain clearly the risk and that it's his legal duty to tell the DVLA, and I'd offer help, like a letter for his employer. If he still refuses, GMC guidance says the doctor should contact the DVLA, telling the patient beforehand if possible, and record it. Disclosure is justified because the risk of serious harm to others outweighs his right to confidentiality. If I were unsure, I'd speak to a senior or a defence union. I'd say something like: 'I really don't want to go behind your back, but if you keep driving, I'll have to tell the DVLA, because someone could be killed.'"
+  },
+  {
+   "id": "ed-eth-07",
+   "type": "ethics",
+   "title": "One ICU bed, two patients",
+   "prompt": "There's one intensive care bed left. Two patients need it: a 45-year-old with severe pneumonia who smokes heavily, and an 80-year-old with a good chance of recovery from sepsis. Who should get it?",
+   "followups": [
+    "Should smoking count against someone?",
+    "How would a utilitarian decide? What would Rawls say?",
+    "Who should make this decision?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Decide on clinical need and likelihood of benefit, not social worth",
+    "Don't discriminate by age alone or 'blame' lifestyle",
+    "Utilitarian (life-years, QALYs) vs fairness (Rawls)",
+    "Senior, team decision; consider other options (transfer, step-down)",
+    "Be honest and transparent with both families"
+   ],
+   "medicineLink": "Justice means using limited resources fairly; GMC and NICE guidance say decisions should be based on clinical need and benefit.",
+   "modelAnswer": "The first step is to see if we really only have this choice: can another patient be stepped down, or one be transferred to another hospital? If it truly is one bed, the decision should be made by the senior clinicians on clinical grounds: who's sickest, and who's most likely to benefit from intensive care. I'd be careful about two things. First, age alone shouldn't decide it. The 80-year-old's chance of recovery matters more than their birth date. Second, I don't think the 45-year-old should be penalised for smoking. We don't refuse care to people who get injured skiing, and addiction is complicated. A utilitarian might count expected life-years, which favours the younger patient. Rawls would ask what rule we'd choose if we didn't know which patient we'd be, which pushes towards fair, consistent criteria. So my answer is: decide on clinical need and likely benefit, as a team, record the reasons, and be honest with both families."
+  },
+  {
+   "id": "ed-eth-08",
+   "type": "ethics",
+   "title": "Martha's Rule: a worried parent",
+   "prompt": "You're a junior doctor on a children's ward. A mother says her 12-year-old son 'just isn't himself' and is getting worse, but his observations look stable and the team thinks he's improving. She asks for a second opinion. What do you do?",
+   "followups": [
+    "What is Martha's Rule and why was it introduced?",
+    "What if you were sure he was fine?",
+    "Doesn't this undermine the team?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Take the concern seriously: parents know their child",
+    "Reassess: examine, repeat observations, look for sepsis",
+    "Escalate to a senior",
+    "Martha's Rule: the family can request a rapid review by the critical care outreach team, so support it",
+    "Communicate openly and document"
+   ],
+   "medicineLink": "Martha's Rule (NHS England, from 2024) lets families call for an urgent independent review when they're worried about deterioration.",
+   "modelAnswer": "I'd take it seriously straight away. Parents know their children, and 'he's not himself' can be an early sign of deterioration, even before the observations change. That's exactly what happened with Martha Mills, whose family's concerns weren't acted on and who died of sepsis. I'd sit down with the mother, ask what she's noticing, then reassess him myself: examine him, repeat his observations, and think about sepsis. Whatever I found, I'd tell my senior. I'd also make sure she knows that under Martha's Rule she can call for a rapid review by the critical care outreach team, and I'd support that, not take it personally. A second pair of eyes protects the patient and the team from tunnel vision. I'd say something like: 'Thank you for telling me. You know him best. I'm going to examine him now and get my senior to see him, and if you're still worried, you can ask for the outreach team to review him too.' Then I'd document it all.",
+   "nation": "england"
+  },
+  {
+   "id": "ed-nhs-01",
+   "type": "data",
+   "title": "England's waiting list in numbers",
+   "prompt": "NHS England figures for September 2026: about 7.4 million on the waiting list. 65.8% waiting under 18 weeks. Over 100,000 waiting over 52 weeks. The constitutional standard is 92% under 18 weeks, and the target for March 2027 is 70%. What do these numbers tell you?",
+   "followups": [
+    "Roughly how many are waiting over 18 weeks?",
+    "Is 7.4 million people waiting?",
+    "What would you do to bring it down?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "About 34% (roughly 2.5 million) over 18 weeks",
+    "Far from 92%; 4.2 points short of the 70% target",
+    "Counts pathways, not people",
+    "Over-52-week waits: the most harm",
+    "Causes and fixes: capacity, staff, beds, social care, prioritising by need"
+   ],
+   "medicineLink": "Long waits let conditions worsen and widen inequalities, so doctors need to understand the numbers behind NHS targets.",
+   "modelAnswer": "So 65.8% are within 18 weeks, which means about 34% aren't. That's roughly 2.5 million pathways waiting longer than 18 weeks. That's a long way from the 92% standard, and still about 4 percentage points short of the 70% target for March 2027. At the current list size, 4.2 points is about 300,000 more pathways that would need to be within 18 weeks. One thing to be careful about: the 7.4 million counts pathways, not people, so some people are counted more than once. The number I'd worry about most is the more than 100,000 waiting over a year, because that's where conditions get worse and people can't work. To bring it down, you need more capacity, like surgical hubs and staff, but also hospital flow, because if beds are full of patients waiting for social care, planned operations get cancelled. And within the list, patients should be prioritised by clinical need, not just the clock."
+  },
+  {
+   "id": "ed-nhs-02",
+   "type": "data",
+   "title": "A&E: the headline vs major departments",
+   "prompt": "In October 2026, 74.0% of A&E patients in England were seen within 4 hours. In major (Type 1) A&E departments, the figure was 60.1%. The standard is 95% and the target for March 2027 is 82%. In March 2026, there were a record 2.43 million attendances and 77.1% were seen within 4 hours. What do these figures show?",
+   "followups": [
+    "Why is the Type 1 figure so much lower?",
+    "Roughly how many people waited over 4 hours in March 2026?",
+    "Why does a 4-hour target matter for patients?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Headline is lifted by minor units; Type 1 is where the sickest go",
+    "Only about 60% in 4 hours in major A&Es",
+    "March 2026: about 23% of 2.43 million, roughly 550,000 people, over 4 hours",
+    "Whole-system flow: beds, discharge, social care",
+    "Long A&E waits are linked with harm"
+   ],
+   "medicineLink": "A&E crowding is a whole-hospital problem, and long waits in A&E are linked with worse outcomes for patients.",
+   "modelAnswer": "The headline figure of 74% hides a big difference. Urgent treatment centres and minor injury units see less complex patients and usually move them quickly, which lifts the overall number. In the major departments, where the sickest patients go, only about 60% were seen within 4 hours, so 4 in 10 waited longer. Both are far from the 95% standard, and the overall figure is still 8 points below the 82% target. Volume matters too: in March 2026, 77.1% of 2.43 million attendances means about 23% waited over 4 hours, roughly 550,000 people in one month. The usual cause isn't A&E itself. It's that patients can't be admitted because wards are full, often because other patients are waiting for social care to be discharged. So I'd say it's a whole-system problem. It matters because long waits in A&E, especially on trolleys, are linked with worse outcomes, particularly for older people."
+  },
+  {
+   "id": "ed-nhs-03",
+   "type": "data",
+   "title": "Is Scotland or England doing better on waits?",
+   "prompt": "Mid-2026, Scotland: about 56% of inpatient and day-case patients were treated within 12 weeks (the standard is 100%, under the Treatment Time Guarantee). September 2026, England: 65.8% of patients on the waiting list had waited under 18 weeks (standard 92%). A newspaper says England is doing better. Is that fair?",
+   "followups": [
+    "What would you need to compare them fairly?",
+    "Why might the two nations measure things differently?",
+    "Why do both have long waits?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "Different time thresholds: 12 vs 18 weeks",
+    "Different measures: patients treated vs patients still waiting",
+    "Different populations, starting points and definitions",
+    "Can't conclude without like-for-like data",
+    "Both are far from their standards: a UK-wide problem"
+   ],
+   "medicineLink": "Health is devolved, so the four UK nations set and measure their own targets, which makes direct comparison hard.",
+   "modelAnswer": "I don't think you can say that from these numbers, because they're not measuring the same thing. Scotland's figure uses a 12-week threshold and England's uses 18 weeks, so Scotland's bar is higher. They also measure different groups: the Scottish figure is about patients who were treated, while England's is about people still waiting on the list. And the populations, the stage of treatment counted and the definitions all differ, because health is devolved. To compare fairly, you'd need the same measure, the same threshold and the same type of patient, for example the median wait for a hip replacement in both. What the figures do show is that both nations are a long way from their own standards, so long waits are a UK-wide problem, driven by things like staffing, bed capacity and post-pandemic backlogs."
+  },
+  {
+   "id": "ed-nhs-04",
+   "type": "data",
+   "title": "Cancer: diagnosed fast, treated fast?",
+   "prompt": "Suppose England's 28-day Faster Diagnosis Standard hits a record 80.5%, above its 80% target. A politician says 'cancer waiting times are fixed'. The 62-day standard (urgent referral to first treatment) is 85%, with a target of 80% by March 2027. Is the politician right?",
+   "followups": [
+    "What exactly does the 28-day standard measure?",
+    "Why does early diagnosis matter?",
+    "What else would you want to see?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "FDS = diagnosis OR all-clear within 28 days; most referred don't have cancer",
+    "Doesn't measure time to treatment",
+    "Look at 62-day performance vs 85%",
+    "Stage at diagnosis drives survival",
+    "Variation between areas and cancer types"
+   ],
+   "medicineLink": "Earlier diagnosis and treatment improve cancer survival, so doctors need to know which measure tells you what.",
+   "modelAnswer": "It's genuinely good news, but 'fixed' goes too far. The 28-day standard measures whether people are told within 28 days that they either have cancer or don't. Most people referred urgently turn out not to have cancer, so this figure is largely about ruling it out quickly. That's important for anxiety and for spotting cancers early. But it doesn't tell you how quickly people who do have cancer start treatment. That's the 62-day standard, which is 85%, and the target is still only 80% for March 2027, so before saying it's fixed I'd want the 62-day figure. I'd also want to see variation between cancer types and areas, because an average can hide places that are doing badly. It matters because the stage at diagnosis and the speed of treatment strongly affect survival."
+  },
+  {
+   "id": "ed-nhs-05",
+   "type": "data",
+   "title": "Ambulance times: mean vs 90th centile",
+   "prompt": "Example figures for one ambulance service in one month. Category 2 calls (e.g. suspected stroke or heart attack): mean response time 30 minutes; 90th centile 70 minutes. The national standard is a mean of 18 minutes, and the 90th centile standard is 40 minutes. What does the 90th centile tell you that the mean doesn't?",
+   "followups": [
+    "Why is the mean lower than the 90th centile?",
+    "Why does this matter for a stroke patient?",
+    "What causes long ambulance waits?"
+   ],
+   "framework": "data-read",
+   "mustCover": [
+    "90th centile: 1 in 10 waited 70 minutes or more",
+    "Skewed data: the mean hides the long tail",
+    "Both are well above the standards (18 and 40 minutes)",
+    "Time-critical conditions: stroke, heart attack",
+    "Handover delays at A&E: whole-system flow"
+   ],
+   "medicineLink": "In conditions like stroke, 'time is brain', so the longest waits are where patients are most harmed.",
+   "modelAnswer": "The mean of 30 minutes is the average, but response times are skewed, because a few very long waits stretch the tail. The 90th centile of 70 minutes means 1 in 10 patients waited at least 70 minutes. That's the group I'd worry about most. Both numbers are well above the standards: 30 against 18 minutes for the mean, and 70 against 40 for the 90th centile. For a stroke, every minute counts, because treatments like clot-busting drugs only work within a time window. A common cause of long ambulance waits isn't the ambulance service itself: it's crews stuck outside A&E waiting to hand patients over, because the department is full, because the wards are full. So again, it's about flow through the whole system."
+  }
+ ]
+}

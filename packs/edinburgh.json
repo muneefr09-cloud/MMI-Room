@@ -1,0 +1,936 @@
+{
+ "id": "edinburgh",
+ "name": "Edinburgh",
+ "nation": "scotland",
+ "interview": {
+  "format": [
+   "Shortlisted applicants (about 800) attend a half-day assessment day.",
+   "Scottish and rest-of-UK applicants attend in person at the Usher Building, Edinburgh BioQuarter, between 23 November 2026 and 3 February 2027. Overseas applicants interview online on 9-11 February 2027.",
+   "Each session has two individual stations and one group station, and candidates rotate between them.",
+   "Marked against the Medical Schools Council's core values of a doctor, with pre-set questions and standardised marksheets. Selectors don't have to be doctors: Edinburgh also recruits allied health professionals.",
+   "The personal statement isn't formally assessed but may inform shortlisting, and Edinburgh calls it essential preparation for you if you're invited. Outcomes come by March.",
+   "Station length isn't published, so check your invitation."
+  ],
+  "sources": [
+   "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/assessment-days",
+   "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/applying/assessment-selection-and-statistics/selection",
+   "https://study.ed.ac.uk/undergraduate/applying/selection/interviews-tests-portfolios",
+   "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/applying/how-to-apply/requirements/personal-statement",
+   "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  ]
+ },
+ "whyUni": [
+  {
+   "front": "Six years, two degrees",
+   "back": "Edinburgh is the only Scottish school with a six-year MBChB, and you graduate with a BMedSci (Hons) as well as the MBChB (graduate entrants can skip the honours year). I like that research isn't optional. It's built into how they train doctors.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "The honours year (Year 3)",
+   "back": "In Year 3 you choose from more than 20 honours programmes, like neuroscience, immunology, global health policy, or anaesthesia and critical care. I'd love a year to go deep on one question before the clinical years.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Research that leads somewhere",
+   "back": "Edinburgh says most students get at least one publication or presentation from their research. That tells me the projects are real, not just exercises.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/why-study-at-edinburgh"
+  },
+  {
+   "front": "Intercalated PhD option",
+   "back": "A small number of students can do an intercalated PhD through the TRACC programme with Glasgow. I'm not planning on it, but it shows how seriously Edinburgh takes clinician-scientists.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/what-you-will-study"
+  },
+  {
+   "front": "Ethics from day one (SEAM)",
+   "back": "Years 1 and 2 include a strand called Social and Ethical Aspects of Medicine alongside the biomedicine. I like that ethics and society are taught together with the science, not tacked on later.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Clinical skills early",
+   "back": "In Years 1 and 2 you learn things like resuscitation and interviewing patients, with GP-based teaching. I want patient contact early, because that's what keeps the science meaningful.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/what-you-will-study"
+  },
+  {
+   "front": "Health inequalities taught early",
+   "back": "Health inequalities and public health are part of Years 1 and 2. Medicine isn't only what happens on the ward, and I want to understand why some communities get sicker.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/what-you-will-study"
+  },
+  {
+   "front": "Year 2: history and examination",
+   "back": "Year 2 adds history-taking and examination, so by the time you're on placement you've practised the basics.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Year 4: part of the team",
+   "back": "In Year 4 you're embedded in ward or GP teams and keep a clinical portfolio. Learning as part of a team, not as a visitor, is how I learnt best on placement.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Year 5 rotations",
+   "back": "Year 5 covers psychiatry, child life and health, and obstetrics and gynaecology, plus an individual research project.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Year 6: apprenticeship",
+   "back": "The final year is apprenticeship-style. You take on some of the duties of a Foundation Year 1 doctor under supervision, which should make the jump to FY1 much less scary.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/what-you-will-study"
+  },
+  {
+   "front": "The elective",
+   "back": "There's a compulsory Year 6 elective, and Edinburgh has partner schools including Sydney, Kyoto Prefectural, Nagoya, Columbia and Weill Cornell.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "What they want you to become",
+   "back": "Edinburgh's outcomes describe the graduate as a scholar and scientist, a practitioner, and a medical professional. That three-part picture matches what I want from medicine.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/what-you-will-study"
+  },
+  {
+   "front": "Simulated patients",
+   "back": "Edinburgh's simulated patient programme started in 2001, and the scenarios get more complex as you progress. It's a spiral curriculum, so you come back to skills at a harder level.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/centre-for-medical-education/simulated-patient-programme"
+  },
+  {
+   "front": "Patients as teachers",
+   "back": "The Edinburgh Patient Partnership has about 350 patient volunteers who help teach and examine students. Learning from people who live with conditions is something you can't get from a textbook.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/centre-for-medical-education/edinburgh-patient-partnership"
+  },
+  {
+   "front": "Supportive professionalism",
+   "back": "All students are monitored under a low-level concerns reporting system, with a separate Fitness to Practise process for serious concerns. I like that small problems can be picked up early.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/the-student-experience/professionalism"
+  },
+  {
+   "front": "Clinical Skills Centre",
+   "back": "There's a simulated ward, a SimMan and a Harvey cardiopulmonary trainer, so you can practise things like recognising heart sounds before you meet real patients.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/location-and-facilities"
+  },
+  {
+   "front": "Studying beside the Royal Infirmary",
+   "back": "The Chancellor's Building is in the BioQuarter, right beside the Royal Infirmary of Edinburgh, so teaching, research and the hospital are on one site.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/location-and-facilities"
+  },
+  {
+   "front": "Where you'd be based",
+   "back": "Years 1 and 2 are mainly around George Square in the city centre. There's also the Old Medical School at Teviot Place, and a Medical Education Centre at the Western General.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/location-and-facilities"
+  },
+  {
+   "front": "Edinburgh BioQuarter",
+   "back": "The BioQuarter is a 100-acre campus where the university works with partners including NHS Lothian. It's a place where research turns into treatment.",
+   "source": "https://regenerative-medicine.ed.ac.uk/about/edinburgh-bioquarter"
+  },
+  {
+   "front": "Where placements happen",
+   "back": "Clinical placements are in Lothian's teaching hospitals and across southern Scotland, with a limited number in the Highlands and Islands. I'd like to see both city and rural medicine.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Research institutes",
+   "back": "There are five research institutes: Genetics and Cancer, the Usher, Neuroscience and Cardiovascular Research, the Roslin, and Regeneration and Repair.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/institutes-centres-facilities-networks"
+  },
+  {
+   "front": "The Usher Institute (link to the AI society)",
+   "back": "The Usher Institute works on population health, informatics and global health, and the Edinburgh Clinical Trials Unit, the centre for trials across the university and NHS Lothian, sits within it. Since I co-founded my school's AI society, the data and informatics side really interests me.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/institutes-centres-facilities-networks/institutes-and-centres/usher-institute"
+  },
+  {
+   "front": "Anatomy heritage",
+   "back": "Edinburgh has taught anatomy for 300 years and has an Anatomical Museum and the ATLAS 3D scanning and printing facility.",
+   "source": "https://biomedical-sciences.ed.ac.uk/anatomy"
+  },
+  {
+   "front": "Medicine and vet medicine together",
+   "back": "Edinburgh has the UK's only unified College of Medicine and Veterinary Medicine. With so much disease crossing between animals and people, I think that matters.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/about/history/medicine"
+  },
+  {
+   "front": "Founded 1726",
+   "back": "The Medical School was formally established in 1726, in a university founded in 1583.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/about"
+  },
+  {
+   "front": "Simpson and chloroform",
+   "back": "James Young Simpson introduced chloroform anaesthesia in Edinburgh in 1847, which transformed obstetrics and surgery.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/about/history/medicine"
+  },
+  {
+   "front": "Lister and antisepsis",
+   "back": "Edinburgh's history highlights Joseph Lister's introduction of antiseptic and aseptic techniques in the 1870s. It's a reminder that simple infection control saves lives.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/about/history/medicine"
+  },
+  {
+   "front": "The Edinburgh Seven",
+   "back": "In 1869 Sophia Jex-Blake was accepted into medical classes at Edinburgh, with the women later known as the Edinburgh Seven. They were among the first women to study medicine at a British university.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/about/history/medicine"
+  },
+  {
+   "front": "Global reach",
+   "back": "Edinburgh graduates helped found the first medical schools in the United States and Canada.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/about/history/medicine"
+  },
+  {
+   "front": "Rankings (use sparingly)",
+   "back": "In 2026 Edinburgh was 10th in the UK in the Complete University Guide, 22nd in QS for medicine, and 20th in THE for medical and health subjects. Mention rankings only to back up a point about teaching or research, never as your main reason.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "Research strength",
+   "back": "In REF2021 Edinburgh was 4th in the UK for research power and top in Scotland.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/why-study-at-edinburgh"
+  },
+  {
+   "front": "Support",
+   "back": "Every student has a named contact throughout their time at university, plus a Student Support team. That matters to me, because six years is long and things happen.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/the-student-experience/student-support"
+  },
+  {
+   "front": "Societies",
+   "back": "There's the Royal Medical Society, plus anatomy, surgical, global health and GP societies, and Wellmed for wellbeing. I'd want to keep up rugby and leadership alongside them.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/the-student-experience/clubs-and-societies"
+  },
+  {
+   "front": "Widening access",
+   "back": "Edinburgh runs LEAPS and Reach Edinburgh for students from under-represented backgrounds. I agree with the idea that doctors should reflect the people they treat.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/widening-participation"
+  },
+  {
+   "front": "Assessment",
+   "back": "You're assessed with applied knowledge tests, OSCEs, written work, research projects and professionalism, and you need the GMC's Medical Licensing Assessment to graduate.",
+   "source": "https://study.ed.ac.uk/programmes/undergraduate/354-mbchb-medicine-6-year-programme"
+  },
+  {
+   "front": "NHS Lothian partnership",
+   "back": "Clinical trials run jointly by the university and NHS Lothian mean patients here can get access to research. Training in that culture teaches you to keep asking whether we can do better.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/institutes-centres-facilities-networks/institutes-and-centres/usher-institute"
+  },
+  {
+   "front": "St Andrews students join in Year 4",
+   "back": "Some St Andrews medics join Edinburgh's MBChB in Year 4, so the clinical cohort mixes people with different backgrounds.",
+   "source": "https://www.st-andrews.ac.uk/subjects/medicine/medicine-bsc-a100/partner-medical-schools/"
+  },
+  {
+   "front": "Interview structure",
+   "back": "Edinburgh's assessment day has two individual stations and one group station. Prepare for the group station: listen, build on others' ideas, and help the group reach a decision.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/assessment-days"
+  },
+  {
+   "front": "How you're marked",
+   "back": "Selectors use pre-set questions and standardised marksheets, and selectors don't have to be doctors (Edinburgh recruits allied health professionals too), so speak plainly, not in jargon.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/assessment-days"
+  },
+  {
+   "front": "What they're looking for",
+   "back": "Edinburgh scores against the core values of a doctor set by the Medical Schools Council, like empathy, communication, integrity and teamwork. Back each one with a real example.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/applying/assessment-selection-and-statistics/selection"
+  },
+  {
+   "front": "Your personal statement",
+   "back": "Edinburgh doesn't formally assess the personal statement, but it may inform shortlisting, and they call it essential preparation for you if you're invited. Know yours well enough to go deeper on any line.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/applying/how-to-apply/requirements/personal-statement"
+  },
+  {
+   "front": "Quality over quantity",
+   "back": "Edinburgh says it values the quality of experience over the quantity, along with reflection and outside interests. One placement moment you've really thought about beats a long list.",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/applying/how-to-apply/requirements/personal-statement"
+  },
+  {
+   "front": "Scotland as a setting",
+   "back": "Training in Scotland means learning NHS Scotland's model, with health boards, no internal market, free prescriptions and Realistic Medicine. That's a different way of running a health service that I'd like to understand.",
+   "source": "https://www.scot.nhs.uk/organisations/"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Scotland: at what age does a person get full legal capacity?",
+   "back": "16. Section 1 of the Age of Legal Capacity (Scotland) Act 1991 gives anyone aged 16 or over full legal capacity, so a 16-year-old consents to treatment like an adult.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/ukpga/1991/50/section/1",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: how can an under-16 consent to treatment?",
+   "back": "Section 2(4) of the Age of Legal Capacity (Scotland) Act 1991. An under-16 can consent if, in the opinion of the qualified medical practitioner attending them, they understand the nature and possible consequences of the procedure or treatment.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/ukpga/1991/50/section/2",
+   "nation": "scotland"
+  },
+  {
+   "front": "England vs Scotland: under-16 consent",
+   "back": "England relies on Gillick competence, which comes from case law. 16 and 17-year-olds are presumed to have capacity. Scotland put the test into statute in 1991 (section 2(4)), and it rests on the attending doctor's opinion. In an English interview say Gillick. In a Scottish one, name the 1991 Act.",
+   "topic": "contrast",
+   "source": "https://www.nhs.uk/tests-and-treatments/consent-to-treatment/children/"
+  },
+  {
+   "front": "Scotland: can a competent under-16 refuse treatment?",
+   "back": "The 1991 Act covers consent and says nothing about refusal, so the law is less settled. NHS inform tells young people they can refuse if they understand the consequences. In an emergency, doctors can treat without the young person's or a parent's consent to save life. Say it's a grey area and you'd involve seniors.",
+   "topic": "scots-law",
+   "source": "https://www.nhsinform.scot/care-support-and-rights/health-rights/communication-and-consent/information-for-young-people-using-nhs-services/",
+   "nation": "scotland"
+  },
+  {
+   "front": "Children (Scotland) Act 1995: what are parental responsibilities?",
+   "back": "Section 1: to safeguard and promote the child's health, development and welfare, give direction and guidance, maintain personal relations and contact, and act as the child's legal representative.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/ukpga/1995/36/section/1",
+   "nation": "scotland"
+  },
+  {
+   "front": "GIRFEC and SHANARRI",
+   "back": "Getting it right for every child is Scotland's national approach to supporting children: the right support at the right time. The wellbeing indicators are Safe, Healthy, Achieving, Nurtured, Active, Respected, Responsible and Included (Children and Young People (Scotland) Act 2014, s96).",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2014/8/section/96",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's child protection guidance",
+   "back": "The National Guidance for Child Protection in Scotland 2021 (updated 2023) sets out everyone's responsibilities in protecting children. In a safeguarding station, say you'd follow local child protection procedures and escalate to the named lead.",
+   "topic": "scots-law",
+   "source": "https://www.gov.scot/publications/national-guidance-child-protection-scotland-2021-updated-2023/",
+   "nation": "scotland"
+  },
+  {
+   "front": "Adult Support and Protection (Scotland) Act 2007: the three-point test",
+   "back": "An adult at risk is someone who is (a) unable to safeguard their own wellbeing, property, rights or other interests, (b) at risk of harm, and (c) more vulnerable because of disability, mental disorder, illness or physical or mental infirmity. All three must apply.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2007/10/section/3",
+   "nation": "scotland"
+  },
+  {
+   "front": "Adults with Incapacity (Scotland) Act 2000: the principles",
+   "back": "1) Benefit: intervene only if it will benefit the adult and that benefit can't reasonably be achieved without it. 2) Least restrictive option on the adult's freedom. 3) Take account of the adult's past and present wishes and feelings. 4) Take account of the views of relevant others (nearest relative, primary carer, guardian or attorney). 5) Encourage the adult to use existing skills and develop new ones. (Section 1)",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/1",
+   "nation": "scotland"
+  },
+  {
+   "front": "AWI: what does 'incapable' mean?",
+   "back": "Incapable of acting, making decisions, communicating decisions, understanding decisions, or retaining the memory of decisions, because of mental disorder or an inability to communicate due to physical disability. It doesn't apply if the communication problem can be fixed with help or aids.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/1",
+   "nation": "scotland"
+  },
+  {
+   "front": "England vs Scotland: capacity law",
+   "back": "England and Wales use the Mental Capacity Act 2005, which presumes capacity, allows unwise decisions and requires decisions to be made in the person's best interests. Scotland's 2000 Act has no 'best interests' test. It uses benefit, least restriction, the person's wishes, consulting others, and encouraging their own skills.",
+   "topic": "contrast",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/1"
+  },
+  {
+   "front": "Capacity laws: from what age?",
+   "back": "Both start at 16. The AWI Act defines an adult as 16 or over. Powers under the Mental Capacity Act 2005 aren't exercisable in relation to a person under 16 (s2(5)).",
+   "topic": "contrast",
+   "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/2"
+  },
+  {
+   "front": "AWI section 47 certificate",
+   "back": "Lets treatment go ahead for an adult who can't consent. It's signed by the medical practitioner primarily responsible for treatment (or a dentist, optometrist or registered nurse who meets the requirements). It lasts up to 1 year, or up to 3 years for prescribed conditions. Force or detention is not allowed unless immediately necessary, and it can't place someone in a psychiatric hospital against their will.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/47",
+   "nation": "scotland"
+  },
+  {
+   "front": "Welfare power of attorney (Scotland)",
+   "back": "Granted while the person still has capacity. It must be in writing and signed, with a certificate from a solicitor or other prescribed person confirming the granter understood it. It can only be used once the granter is incapable. That's why people are encouraged to set one up early.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/16",
+   "nation": "scotland"
+  },
+  {
+   "front": "Guardianship vs intervention order (AWI)",
+   "back": "Both are granted by a sheriff. An intervention order (s53) authorises one specific action or decision. A guardianship order (s58) gives ongoing powers, usually for 3 years. The sheriff must be satisfied that nothing less would be enough.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/58",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's mental health law",
+   "back": "The Mental Health (Care and Treatment) (Scotland) Act 2003. Its principles include taking account of past and present wishes, the patient's participation, offering the range of options, maximum benefit, non-discrimination, and the minimum restriction on freedom that's necessary.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/1",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: emergency detention certificate",
+   "back": "Section 36: any medical practitioner who has examined the patient can grant it, for up to 72 hours. A mental health officer (a specially trained social worker) must consent unless that's impracticable.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/36",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: short-term detention certificate",
+   "back": "Section 44: granted by an approved medical practitioner (usually a psychiatrist), with the mental health officer's consent. It lasts up to 28 days.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/44",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland: compulsory treatment order",
+   "back": "Applied for to the Mental Health Tribunal for Scotland. If granted, it lasts 6 months at first. It can cover treatment in hospital or in the community.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/64",
+   "nation": "scotland"
+  },
+  {
+   "front": "England vs Scotland: detention",
+   "back": "England (Mental Health Act 1983): section 2 is assessment for up to 28 days, section 3 is treatment for up to 6 months, section 5(2) is a 72-hour holding power, and section 136 lets police take someone to a place of safety. Scotland uses emergency (72 hours), short-term (28 days) and compulsory treatment orders. Don't say 'sectioned' in a Scottish interview. Say 'detained'.",
+   "topic": "contrast",
+   "source": "https://www.legislation.gov.uk/ukpga/1983/20/section/2"
+  },
+  {
+   "front": "Named person (Scottish mental health law)",
+   "back": "Someone aged 16 or over chosen by the patient to support them and be consulted. The nominee has to consent. Since 2017 there's no automatic default named person for adults: it has to be a choice.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/251",
+   "nation": "scotland"
+  },
+  {
+   "front": "Advance statements (Scotland)",
+   "back": "A written, signed, witnessed statement of how someone does and doesn't want to be treated for mental disorder. Doctors and the Tribunal must have regard to it. It isn't binding, but if it's overridden the reasons must be recorded and sent to the patient, named person and the Mental Welfare Commission.",
+   "topic": "scots-law",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/276",
+   "nation": "scotland"
+  },
+  {
+   "front": "Is Scottish mental health and capacity law changing?",
+   "back": "The Scottish Government's delivery plan aims to finish policy work on Adults with Incapacity reform by summer 2027. There's no Bill date yet, so say reform is being developed and don't give dates for new law.",
+   "topic": "scots-law",
+   "source": "https://www.gov.scot/publications/mental-health-wellbeing-delivery-plan/pages/15/",
+   "nation": "scotland"
+  },
+  {
+   "front": "Scotland's organ donation law",
+   "back": "The Human Tissue (Authorisation) (Scotland) Act 2019. An opt-out system started on 26 March 2021. If you haven't recorded a decision, you're 'deemed to have authorised' donation.",
+   "topic": "scots-law",
+   "source": "https://www.gov.scot/news/organ-and-tissue-donation-opt-out-system/",
+   "nation": "scotland"
+  },
+  {
+   "front": "Who is excluded from deemed authorisation in Scotland?",
+   "back": "Under-16s, adults who lack capacity to understand the law, and people who lived in Scotland for less than 12 months before they died. For them, the closest family member is asked whether to authorise donation.",
+   "topic": "scots-law",
+   "source": "https://www.organdonation.scot/excluded-groups",
+   "nation": "scotland"
+  },
+  {
+   "front": "England vs Scotland: organ donation",
+   "back": "England: Organ Donation (Deemed Consent) Act 2019 (Max and Keira's Law), in effect from 20 May 2020. It uses the word 'consent' and excludes under-18s. Scotland: 26 March 2021, uses 'authorisation', and excludes under-16s.",
+   "topic": "contrast",
+   "source": "https://www.organdonation.nhs.uk/uk-laws/organ-donation-law-in-england/timeline-for-max-and-keiras-law/"
+  },
+  {
+   "front": "Does the family still have a say in Scotland?",
+   "back": "Yes. The family is always approached. If the person recorded no decision and isn't in an excluded group, the family is asked about their latest views, which could show they wouldn't have wanted to donate. Opt-out changes the starting point, but the conversation with the family still matters.",
+   "topic": "scots-law",
+   "source": "https://www.organdonation.scot/facts-about-law-change-and-donation",
+   "nation": "scotland"
+  },
+  {
+   "front": "Prescription charges: Scotland vs England",
+   "back": "Scotland abolished prescription charges from 1 April 2011. In England the charge is £9.90 per item, with exemptions.",
+   "topic": "contrast",
+   "source": "https://www.legislation.gov.uk/ssi/2011/55/made"
+  },
+  {
+   "front": "How is NHS Scotland organised?",
+   "back": "14 territorial health boards (for example Lothian, Fife, Tayside and Highland) plan and deliver care in their area, alongside special boards like NHS 24, the Scottish Ambulance Service and Public Health Scotland. They answer to the Scottish Government's health directorates.",
+   "topic": "nhs-scotland",
+   "source": "https://www.scot.nhs.uk/organisations/"
+  },
+  {
+   "front": "No internal market in Scotland",
+   "back": "The NHS Reform (Scotland) Act 2004 dissolved NHS trusts, so health boards both plan and provide care. There's no purchaser-provider split. England still has NHS trusts providing hospital care under the NHS Act 2006.",
+   "topic": "contrast",
+   "source": "https://www.legislation.gov.uk/asp/2004/7/section/1"
+  },
+  {
+   "front": "Health and social care integration in Scotland",
+   "back": "The Public Bodies (Joint Working) (Scotland) Act 2014 joined up health boards and councils. 31 integration authorities are now responsible for about £8.5 billion of health and social care funding.",
+   "topic": "nhs-scotland",
+   "source": "https://www.gov.scot/policies/social-care/health-and-social-care-integration/"
+  },
+  {
+   "front": "Planned change: two strategic health boards",
+   "back": "The Programme for Government 2026-31 plans to replace the 14 territorial boards with two Strategic Health Boards, east and west. The 2 December 2026 announcement targets April 2028, with a business case in spring 2027. It's a plan, not law yet.",
+   "topic": "nhs-scotland",
+   "source": "https://www.gov.scot/news/nhs-simplification/"
+  },
+  {
+   "front": "Treatment Time Guarantee",
+   "back": "The Patient Rights (Scotland) Act 2011 gives a 12-week legal guarantee for inpatient and day-case treatment once it's agreed. That's a legal right, which is different from England's NHS Constitution targets.",
+   "topic": "nhs-scotland",
+   "source": "https://www.nhsinform.scot/care-support-and-rights/health-rights/access/nhs-scotland-waiting-times/"
+  },
+  {
+   "front": "Realistic Medicine",
+   "back": "Scotland's approach, started by the Chief Medical Officer's 2014-15 annual report: care that people really value. That means shared decision-making, personalised care, and reducing harm, waste and unwarranted variation. It's a great thing to mention at a Scottish school.",
+   "topic": "nhs-scotland",
+   "source": "https://www.gov.scot/publications/chief-medical-officers-annual-report-2014-15/"
+  },
+  {
+   "front": "Duty of candour in Scotland",
+   "back": "An organisational duty of candour has been in force since 1 April 2018, under the Health (Tobacco, Nicotine etc. and Care) (Scotland) Act 2016. After unexpected harm, the organisation must tell the person, apologise and review what happened.",
+   "topic": "nhs-scotland",
+   "source": "https://www.legislation.gov.uk/ssi/2018/57/made"
+  },
+  {
+   "front": "Service Renewal Framework",
+   "back": "The Health and Social Care Service Renewal Framework (2025-2035), published June 2025. It's the Scottish Government's 10-year guide for reforming services.",
+   "topic": "nhs-scotland",
+   "source": "https://www.gov.scot/publications/health-social-care-service-renewal-framework/"
+  },
+  {
+   "front": "Medical school places in Scotland",
+   "back": "The 2021 Programme for Government pledged 500 more medical school places over the Parliament. The approved undergraduate medical intake for 2024-25 was 1,417.",
+   "topic": "nhs-scotland",
+   "source": "https://www.gov.scot/publications/scottish-governments-written-evidence-review-body-doctors-dentists-remuneration-ddrb-2025-26-pay-round/pages/12/"
+  },
+  {
+   "front": "Minimum unit pricing for alcohol",
+   "back": "Under the Alcohol (Minimum Pricing) (Scotland) Act 2012, the price was 50p a unit from 1 May 2018 and 65p from 30 September 2024. Public Health Scotland's 2023 evaluation estimated a 13.4% fall in alcohol-attributable deaths and 4.1% fewer admissions. The biggest effect was in men and the most deprived areas.",
+   "topic": "public-health",
+   "source": "https://publichealthscotland.scot/news/2023/march/report-highlights-the-impact-of-minimum-unit-pricing-mup-on-deaths-and-hospital-admissions/"
+  },
+  {
+   "front": "Smoking ban in Scotland",
+   "back": "Scotland banned smoking in enclosed public places on 26 March 2006, the first part of the UK to do so.",
+   "topic": "public-health",
+   "source": "https://www.gov.scot/publications/learning-25-years-preventative-interventions-scotland/pages/23/"
+  },
+  {
+   "front": "Who investigates sudden deaths in Scotland?",
+   "back": "There are no coroners. The Lord Advocate, through procurators fiscal, investigates sudden and suspicious deaths. Fatal accident inquiries are held under a 2016 Act and are mandatory for deaths at work or in custody. In England, coroners do this.",
+   "topic": "contrast",
+   "source": "https://www.gov.scot/publications/report-roles-functions-scottish-law-officers/pages/4/"
+  },
+  {
+   "front": "Safe access zones: Scotland vs England",
+   "back": "Scotland: 200-metre zones around abortion services, in force 24 September 2024 (2024 Act). England: 150-metre zones under section 9 of the Public Order Act 2023, in force 31 October 2024.",
+   "topic": "contrast",
+   "source": "https://www.gov.scot/news/safe-access-zones/"
+  },
+  {
+   "front": "Assisted dying in Scotland",
+   "back": "Liam McArthur's Assisted Dying for Terminally Ill Adults (Scotland) Bill fell at Stage 3 on 17 March 2026, with 57 votes for and 69 against. Assisted dying isn't legal in Scotland.",
+   "topic": "current",
+   "source": "https://www.parliament.scot/bills-and-laws/bills/s6/assisted-dying-for-terminally-ill-adults-scotland-bill"
+  },
+  {
+   "front": "The Thistle, Glasgow",
+   "back": "The UK's first sanctioned safer drug consumption facility opened on 13 January 2025. Drug law is reserved to Westminster, so it relies on the Lord Advocate's statement that prosecuting users for simple possession there isn't in the public interest. The law itself didn't change.",
+   "topic": "current",
+   "source": "https://www.copfs.gov.uk/about-copfs/news/lord-advocate-s-statement-on-pilot-safer-drug-consumption-facility/"
+  },
+  {
+   "front": "Drug deaths in Scotland (latest)",
+   "back": "National Records of Scotland: 1,133 drug use deaths registered in 2025, up 11% on 2024.",
+   "topic": "current",
+   "source": "https://www.nrscotland.gov.uk/publications/drug-related-deaths-in-scotland-2025/"
+  },
+  {
+   "front": "Edinburgh interview format (2027 entry)",
+   "back": "A half-day assessment day in person at the Usher Building, BioQuarter, between 23 November 2026 and 3 February 2027. There are two individual stations and one group station, scored against the core values of a doctor. Overseas applicants interview online on 9-11 February 2027.",
+   "topic": "edinburgh",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/assessment-days"
+  },
+  {
+   "front": "How many does Edinburgh interview?",
+   "back": "About 800 applicants, chosen from scores in which UCAT is weighted. Outcomes come by the following March.",
+   "topic": "edinburgh",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/assessment-days"
+  },
+  {
+   "front": "Edinburgh history to know",
+   "back": "Simpson and chloroform (1847), Lister's antiseptic and aseptic techniques (1870s), and Sophia Jex-Blake and the Edinburgh Seven (1869).",
+   "topic": "edinburgh",
+   "source": "https://medicine-vet-medicine.ed.ac.uk/about/history/medicine"
+  }
+ ],
+ "stations": [
+  {
+   "id": "sco-eth-01",
+   "type": "ethics",
+   "title": "Scotland: 14-year-old asks for contraception",
+   "prompt": "You're shadowing a GP in Scotland. A 14-year-old asks for the contraceptive pill and doesn't want her parents told. What should the GP do?",
+   "followups": [
+    "What law applies in Scotland?",
+    "What if her partner is 19?",
+    "What if she was 12?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Safeguarding first: partner's age, coercion, exploitation",
+    "Scottish law: Age of Legal Capacity (Scotland) Act 1991, s2(4)",
+    "The doctor judges her understanding of nature and consequences",
+    "Encourage, but don't force, parental involvement",
+    "Confidentiality unless there's a risk of serious harm"
+   ],
+   "medicineLink": "In Scotland the under-16 consent test is in statute, not case law. Naming it shows you know where you'll train.",
+   "modelAnswer": "My first concern would be her safety. I'd want to know about the relationship and the partner's age, and whether there's any pressure or exploitation. If there is, that's a child protection issue and the GP would follow local procedures. If not, in Scotland the law is the Age of Legal Capacity (Scotland) Act 1991. Under section 2(4), an under-16 can consent to treatment if the doctor attending her thinks she understands what it involves and its possible consequences. So the GP would explore her understanding of the pill, its risks and sexual health more widely. They'd gently encourage her to talk to a parent, but not force it. If she understands, I think the GP should prescribe and keep it confidential, because otherwise she might stop coming and be at more risk.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-eth-02",
+   "type": "ethics",
+   "title": "Scotland: 15-year-old refuses treatment",
+   "prompt": "A 15-year-old with a serious but treatable infection refuses IV antibiotics because she's scared of needles. Her parents want her treated. What should happen?",
+   "followups": [
+    "Can her parents override her in Scotland?",
+    "What if she'll die without it?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Explore the reason (fear) and try to resolve it",
+    "Assess her understanding: 1991 Act s2(4) covers consent",
+    "The law on refusal by under-16s in Scotland is less settled",
+    "Emergency: doctors can treat to save life",
+    "Involve seniors and, if needed, legal advice"
+   ],
+   "medicineLink": "Honesty about a legal grey area, and escalating it, is better than bluffing a rule.",
+   "modelAnswer": "I'd start with why she's refusing, because fear of needles is something we can often fix, with numbing cream, a play specialist, or just time and explanation. A lot of refusals end there. If she still refuses, I'd want to know whether she properly understands what happens without treatment. In Scotland, the 1991 Act lets an under-16 who understands consent to treatment, but it doesn't say anything about refusal, so the law there is less settled. NHS inform tells young people they can refuse if they understand the consequences, but in an emergency doctors can treat to save a life. So this isn't something a student or junior should decide alone. I'd involve the consultant, keep talking with her and her parents, and get legal advice if it really came to it.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-eth-03",
+   "type": "ethics",
+   "title": "Scotland: patient with dementia needs surgery",
+   "prompt": "Mr Reid, 84, has advanced dementia and a fractured hip. He can't understand the operation. His daughter says 'just do whatever's best'. How do you proceed in Scotland?",
+   "followups": [
+    "What's a section 47 certificate?",
+    "What if he has a welfare attorney?",
+    "How is this different in England?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Assess capacity for this decision (AWI definition of incapable)",
+    "Check for a welfare attorney or guardian with the relevant power",
+    "AWI principles: benefit, least restrictive, past and present wishes, consult family, use his abilities",
+    "Section 47 certificate from the doctor primarily responsible",
+    "England contrast: Mental Capacity Act best interests"
+   ],
+   "medicineLink": "Scotland has no 'best interests' test. The AWI principles are the framework.",
+   "modelAnswer": "First I'd assess his capacity for this specific decision. Can he understand, retain and communicate a decision, with help if he needs it? If he can't, in Scotland we use the Adults with Incapacity (Scotland) Act 2000. I'd check whether he has a welfare power of attorney or guardian with authority over medical treatment, because they must be consulted. The doctor primarily responsible can sign a section 47 certificate to authorise treatment. The decision has to follow the Act's principles: it must benefit him, be the least restrictive option, take account of his past and present wishes, and involve the views of his daughter and carers. Here surgery probably helps with pain and mobility, but I'd still ask what he valued before. In England it would be the Mental Capacity Act's best interests test.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-eth-04",
+   "type": "ethics",
+   "title": "Scotland: detaining a distressed patient",
+   "prompt": "A man in A&E says he plans to end his life tonight and wants to leave. He's refusing admission. What could happen under Scottish law?",
+   "followups": [
+    "Who has to agree?",
+    "How long can he be held?",
+    "What if he'd written an advance statement?"
+   ],
+   "framework": "safety-first",
+   "mustCover": [
+    "Immediate safety; talk to him; senior and psychiatry review",
+    "Mental Health (Care and Treatment) (Scotland) Act 2003",
+    "Emergency detention: any doctor, up to 72h, MHO consent unless impracticable",
+    "Short-term detention: approved medical practitioner, 28 days",
+    "Principles: minimum restriction, his wishes, participation"
+   ],
+   "medicineLink": "Detention is a serious step, so it's balanced by safeguards like the mental health officer and the Tribunal.",
+   "modelAnswer": "My priority would be keeping him safe while respecting him, so I'd stay with him, listen, and get senior and psychiatry help quickly. If he has a mental disorder, his decision-making is significantly impaired, and there's an urgent risk, Scotland's Mental Health (Care and Treatment) (Scotland) Act 2003 allows an emergency detention certificate. A doctor who has examined him can grant it for up to 72 hours. A mental health officer must consent unless that's impracticable, which is an important safeguard. If longer is needed, a psychiatrist can grant a 28-day short-term certificate, again with the mental health officer's agreement. Throughout, the Act's principles apply: minimum restriction, his views, and involving his named person if he has one. If he had an advance statement, doctors must consider it and record why if they don't follow it.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-nhs-01",
+   "type": "nhs",
+   "title": "Opt-out organ donation and a family who objects",
+   "prompt": "A man has died in ICU in Scotland. He never registered a decision, so donation is deemed authorised. His family are distressed and say no. What should happen?",
+   "followups": [
+    "Is it ethical to proceed against the family?",
+    "Who's excluded from deemed authorisation?",
+    "How is England's law different?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Human Tissue (Authorisation) (Scotland) Act 2019, opt-out since 26 March 2021",
+    "Family asked about his latest views",
+    "Autonomy of the deceased vs the family's distress",
+    "Trust in the whole donation system",
+    "England: deemed consent, 20 May 2020"
+   ],
+   "medicineLink": "Shows you understand that opt-out changes the default, but compassion still matters.",
+   "modelAnswer": "Since March 2021, Scotland has had an opt-out system under the Human Tissue (Authorisation) (Scotland) Act 2019. If someone hasn't recorded a decision and isn't in an excluded group, they're deemed to have authorised donation. But the family is always asked about his latest views, so the first question is whether they know something that shows he wouldn't have wanted it. If they do, that should be respected. If they're just distressed, the specialist nurses would spend time with them. Legally his deemed decision stands, but pushing ahead against a grieving family could damage trust in donation for everyone. My view is that you'd work hard with the family and rarely, if ever, override them. England is similar, under its 2020 deemed consent law.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-nhs-02",
+   "type": "nhs",
+   "title": "Free prescriptions: should England copy Scotland?",
+   "prompt": "Scotland abolished prescription charges in 2011. England charges £9.90 an item. Should England scrap charges?",
+   "followups": [
+    "Who benefits most?",
+    "What would you cut to pay for it?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Facts: Scotland free since 1 April 2011; England £9.90, with exemptions",
+    "For: removes a cost barrier, so people take their medicines and avoid admissions",
+    "Against: lost revenue; many already exempt; possible waste",
+    "Your balanced view with a condition"
+   ],
+   "medicineLink": "Health policy is about trade-offs. Show you can weigh equity against cost.",
+   "modelAnswer": "Scotland abolished prescription charges from April 2011, while England charges £9.90 an item, though many people, like children and over-60s, are exempt. The case for scrapping them is that cost can stop working-age people on low incomes, often with long-term conditions, from collecting all their medicines. That can lead to worse control and admissions that cost far more. The case against is the lost income in a stretched NHS. Some also worry about waste when medicines are free, though that's about prescribing habits as much as charges. On balance I lean towards free prescriptions for long-term conditions at least, because the people hit hardest are those just above the exemption limits. But I'd want evidence on adherence and admissions before saying it pays for itself.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-nhs-03",
+   "type": "nhs",
+   "title": "Minimum unit pricing",
+   "prompt": "Scotland sets a minimum price per unit of alcohol. Is that a good public health policy, or unfair on people who drink responsibly?",
+   "followups": [
+    "Isn't this paternalistic?",
+    "Why not just tax alcohol?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Facts: 50p from May 2018, 65p from September 2024",
+    "PHS evaluation: about 13.4% fewer alcohol-attributable deaths",
+    "Biggest benefit in men and the most deprived areas",
+    "Concerns: regressive cost, dependent drinkers, cross-border buying",
+    "Your view"
+   ],
+   "medicineLink": "Doctors increasingly argue for prevention at population level. Evidence and equity are key.",
+   "modelAnswer": "Minimum unit pricing came in in Scotland in May 2018 at 50p a unit and rose to 65p in September 2024. It targets cheap, strong alcohol, which heavier drinkers tend to buy, rather than putting up the price of everything. Public Health Scotland's evaluation estimated about a 13.4% fall in alcohol-attributable deaths, and the biggest benefit was in men and in the most deprived areas. So it seems to reduce inequality as well as harm. The fair concerns are that it costs low-income drinkers more, and that people with alcohol dependence may cut back on other things, like food, rather than drink less. So it works best alongside proper addiction support. Overall I think it's a good policy, because the evidence supports it and moderate drinkers barely notice it.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-eth-05",
+   "type": "ethics",
+   "title": "Safer drug consumption facility",
+   "prompt": "Glasgow's Thistle lets people inject drugs they've bought illegally, under supervision. Should the NHS be doing this?",
+   "followups": [
+    "Isn't it condoning drug use?",
+    "How is it legal?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Context: 1,133 drug use deaths in Scotland in 2025",
+    "Opened 13 January 2025; UK's first sanctioned facility",
+    "Legal basis: Lord Advocate's prosecution policy, law unchanged",
+    "Harm reduction, a route into treatment, non-judgemental care",
+    "Concerns: message sent, local community, evidence still emerging"
+   ],
+   "medicineLink": "Harm reduction asks doctors to keep people alive and engaged even when they can't stop yet.",
+   "modelAnswer": "Scotland had 1,133 drug use deaths in 2025, so the scale of the problem is huge. The Thistle opened in Glasgow in January 2025 as the UK's first sanctioned safer drug consumption facility. Drug law is reserved to Westminster, so it works because the Lord Advocate said prosecuting users for simple possession there wouldn't be in the public interest. The law itself hasn't changed. The argument for it is harm reduction. People inject anyway, but with staff there overdoses can be reversed, equipment is clean, and every visit is a chance to offer treatment. The worry is that it normalises drug use or affects the local area. I think it's justified as a pilot, because keeping someone alive is the first step to recovery, but it should be judged on its evaluation.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-nhs-04",
+   "type": "nhs",
+   "title": "Two health boards instead of fourteen?",
+   "prompt": "The Scottish Government plans to replace the 14 territorial health boards with two strategic boards. What are the pros and cons?",
+   "followups": [
+    "How might it affect island communities?",
+    "What matters more than structure?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Current: 14 territorial boards plus special boards; no internal market",
+    "Plan: two Strategic Health Boards (east and west), target April 2028, not yet law",
+    "Pros: less duplication, consistent standards, regional planning",
+    "Cons: distance from local needs, disruption during change",
+    "Bespoke engagement with rural and island communities promised"
+   ],
+   "medicineLink": "Shows awareness of current NHS Scotland policy, and that structure isn't everything.",
+   "modelAnswer": "At the moment NHS Scotland has 14 territorial health boards that both plan and provide care, because Scotland got rid of the internal market and NHS trusts in 2004. The government now plans to replace them with two strategic boards, east and west, aiming for April 2028, though that's still a plan rather than law. The advantages could be less duplication, more consistent standards, and planning specialist services across bigger areas. The risks are that decisions move further from places like Orkney or Shetland, and that reorganisation distracts staff from patients for a few years. The government has said it will engage specifically with rural and island communities, which is the right worry. My view is that structure matters less than workforce and integration with social care, so I'd judge it on whether care actually becomes more joined up.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-eth-06",
+   "type": "ethics",
+   "title": "Assisted dying after the Scottish vote",
+   "prompt": "In March 2026 the Scottish Parliament voted down an assisted dying bill. A patient with terminal cancer tells you she's disappointed and asks what you think. How do you respond?",
+   "followups": [
+    "What's your personal view?",
+    "Should doctors be involved at all?"
+   ],
+   "framework": "fact-sides-view",
+   "mustCover": [
+    "Facts: Bill fell at Stage 3, 17 March 2026, 57 to 69; not legal",
+    "Respond to her first: explore her fears and suffering",
+    "Arguments: autonomy and dignity vs protecting vulnerable people, pressure, trust",
+    "Palliative care and symptom control",
+    "Don't impose personal views on a patient"
+   ],
+   "medicineLink": "Separating your own opinion from what the patient needs is a key professional skill.",
+   "modelAnswer": "I'd start with her, not the politics. I'd want to understand what she's afraid of, whether that's pain, losing independence, or being a burden, because a lot of that can be addressed with good palliative care, and I'd make sure the team knew. I'd be honest that assisted dying isn't legal in Scotland. The bill fell at its final stage in March 2026, 57 votes to 69. In an interview, if asked my view: there's a strong autonomy argument for letting capable, dying adults choose. But the concerns about pressure on vulnerable people, and the effect on trust in doctors, are serious too. To the patient, though, my personal view isn't the point. My job is to make sure she's heard, comfortable, and not alone.",
+   "storyIds": []
+  },
+  {
+   "id": "sco-rp-01",
+   "type": "roleplay",
+   "title": "Realistic Medicine: patient wants a scan",
+   "prompt": "Role-play: Ms Campbell (an actor) has had a few weeks of simple low back pain with no red flags. She wants an MRI 'to be sure'. The doctor doesn't think it's needed. Talk with her.",
+   "followups": [
+    "How did that go?",
+    "What is Realistic Medicine?"
+   ],
+   "framework": "spikes",
+   "mustCover": [
+    "Explore her ideas, concerns and expectations",
+    "Explain honestly: benefits and risks of a scan vs not scanning",
+    "Shared decision-making, not refusal",
+    "Safety-net: red flags and when to come back",
+    "Link to Realistic Medicine"
+   ],
+   "medicineLink": "Scotland's Realistic Medicine is about care people really value and decisions made together.",
+   "modelAnswer": "Hi Ms Campbell, I'm [name]. Can you tell me how the back pain has been affecting you? ... And what's worrying you most about it? ... That makes sense. When pain goes on, it's natural to want to see what's going on. From what you've told me and the examination, this looks like the common kind of back pain that usually settles. A scan often shows changes that lots of people without pain have too, which can cause more worry and more tests without changing what we'd do. What usually helps most is staying active, pain relief, and sometimes physio. How does that sound? ... If you get numbness, problems with your bladder or bowels, or weakness in your legs, come straight back, because then we'd look again. Would you like to try this plan and review in a few weeks?",
+   "storyIds": []
+  },
+  {
+   "id": "ed-mot-01",
+   "type": "motivation",
+   "title": "Why Edinburgh?",
+   "prompt": "Why do you want to study medicine at Edinburgh?",
+   "followups": [
+    "What will you do in your honours year?",
+    "Edinburgh is six years. Why not a five-year course?"
+   ],
+   "framework": "feature-evidence-fit",
+   "mustCover": [
+    "Two or three specific features, not rankings",
+    "Link each one to your own evidence",
+    "Show you know the six-year shape",
+    "End with why it fits you"
+   ],
+   "medicineLink": "Specific, evidence-backed reasons show you've chosen deliberately.",
+   "modelAnswer": "Three things stand out for me. First, the honours year. Everyone graduates with a BMedSci, and most students publish or present something. I co-founded my school's AI society, and I'd love to use that year on something like the data work the Usher Institute does. Second, the clinical teaching. Patients teach through the Edinburgh Patient Partnership, and in Year 6 you take on FY1 duties under supervision. On my placement I learnt the most when I followed one patient's care through, so learning as part of a team suits me. Third, ethics and health inequalities are taught from Year 1, not left until later. So the extra year isn't a downside for me. It's the reason I'm applying.",
+   "storyIds": [
+    "ai-society",
+    "placement-journey"
+   ]
+  },
+  {
+   "id": "ed-tw-01",
+   "type": "teamwork",
+   "title": "Group station practice",
+   "prompt": "Group practice (format is illustrative): with two other candidates, you have a few minutes to agree which three things a new medical student wellbeing service should offer first.",
+   "followups": [
+    "How did you think the group did?",
+    "What did you do when you disagreed?"
+   ],
+   "framework": "starr",
+   "mustCover": [
+    "Invite quieter people in",
+    "Build on others' ideas out loud",
+    "Disagree respectfully, with a reason",
+    "Keep an eye on time and help reach a decision",
+    "Summarise the agreement at the end"
+   ],
+   "medicineLink": "Edinburgh's assessment day includes a group station. Selectors watch how you work with others, not just what you say.",
+   "modelAnswer": "Sample moves: 'Shall we each suggest one idea first, so we hear everyone?' ... 'I like your point about peer support. Could we build on it with drop-in sessions run by older students?' ... 'I see it slightly differently. I'd put access to a GP higher, because some students register late. What do you think?' ... 'We've got about a minute left. Can we agree peer support, GP access and exam-time drop-ins?' ... 'So to sum up, we agreed on those three, because they cover prevention, access and the most stressful times.'",
+   "storyIds": [
+    "flight-sergeant",
+    "rugby-prop"
+   ]
+  }
+ ],
+ "lawNotes": [
+  {
+   "topic": "Consent: 16 and over",
+   "rule": "Full legal capacity at 16 (Age of Legal Capacity (Scotland) Act 1991, s1). Treat a 16 or 17-year-old's consent like an adult's.",
+   "source": "https://www.legislation.gov.uk/ukpga/1991/50/section/1",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Consent: under 16",
+   "rule": "Statutory test, s2(4) of the 1991 Act: the attending doctor's opinion that the young person understands the nature and possible consequences. In Scotland, use this instead of 'Gillick'.",
+   "source": "https://www.legislation.gov.uk/ukpga/1991/50/section/2",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Refusal by under-16s",
+   "rule": "The 1991 Act is silent. NHS inform says a young person who understands can refuse. Emergency treatment to save life is allowed. Call it unsettled and involve seniors.",
+   "source": "https://www.nhsinform.scot/care-support-and-rights/health-rights/communication-and-consent/information-for-young-people-using-nhs-services/",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Parents",
+   "rule": "Children (Scotland) Act 1995 s1: parental responsibilities to safeguard health and welfare, and to act as legal representative.",
+   "source": "https://www.legislation.gov.uk/ukpga/1995/36/section/1",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Adults who lack capacity",
+   "rule": "Adults with Incapacity (Scotland) Act 2000 (adults are 16 and over). Principles: benefit, least restrictive, past and present wishes, consult others, encourage skills. There's no 'best interests' test. Treat under a section 47 certificate.",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/1",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Section 47 limits",
+   "rule": "Signed by the clinician primarily responsible. Up to 1 year (3 for prescribed conditions). No force unless immediately necessary. Can't admit someone to a psychiatric hospital against their will.",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/47",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Proxies",
+   "rule": "Welfare attorney (granted while capable, used once incapable). Guardian (sheriff, ongoing, usually 3 years). Intervention order (sheriff, one decision).",
+   "source": "https://www.legislation.gov.uk/asp/2000/4/section/58",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Mental health detention",
+   "rule": "Mental Health (Care and Treatment) (Scotland) Act 2003: emergency (72h, any doctor, MHO consent), short-term (28 days, approved medical practitioner plus MHO), compulsory treatment order (Tribunal, 6 months).",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/36",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Patient voice in mental health",
+   "rule": "Named person (chosen, must consent). Advance statements must be considered. If overridden, reasons are recorded and sent to the Mental Welfare Commission.",
+   "source": "https://www.legislation.gov.uk/asp/2003/13/section/276",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Adult protection",
+   "rule": "Adult Support and Protection (Scotland) Act 2007 three-point test: can't safeguard themselves, at risk of harm, more vulnerable due to disability, illness or infirmity.",
+   "source": "https://www.legislation.gov.uk/asp/2007/10/section/3",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Child protection",
+   "rule": "National Guidance for Child Protection in Scotland 2021 (updated 2023), within the GIRFEC approach.",
+   "source": "https://www.gov.scot/publications/national-guidance-child-protection-scotland-2021-updated-2023/",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Organ donation",
+   "rule": "Human Tissue (Authorisation) (Scotland) Act 2019: deemed authorisation from 26 March 2021. Excludes under-16s, adults lacking capacity, and people resident under 12 months. Always talk to the family.",
+   "source": "https://www.gov.scot/news/organ-and-tissue-donation-opt-out-system/",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Deaths",
+   "rule": "No coroners. Procurators fiscal (Lord Advocate) investigate sudden or suspicious deaths. Fatal accident inquiries under the 2016 Act.",
+   "source": "https://www.gov.scot/publications/report-roles-functions-scottish-law-officers/pages/4/",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Duty of candour",
+   "rule": "Organisational duty of candour since 1 April 2018 (2016 Act and 2018 Regulations): tell, apologise, review.",
+   "source": "https://www.legislation.gov.uk/ssi/2018/57/made",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Waiting times",
+   "rule": "Patient Rights (Scotland) Act 2011: 12-week Treatment Time Guarantee for inpatient and day-case treatment.",
+   "source": "https://www.nhsinform.scot/care-support-and-rights/health-rights/access/nhs-scotland-waiting-times/",
+   "nation": "scotland"
+  },
+  {
+   "topic": "Safe access zones",
+   "rule": "200m around abortion services since 24 September 2024 (Scottish Act). England's are 150m (Public Order Act 2023 s9).",
+   "source": "https://www.gov.scot/news/safe-access-zones/"
+  },
+  {
+   "topic": "Assisted dying",
+   "rule": "Not legal. The Scottish Bill fell at Stage 3 on 17 March 2026 (57 for, 69 against).",
+   "source": "https://www.parliament.scot/bills-and-laws/bills/s6/assisted-dying-for-terminally-ill-adults-scotland-bill",
+   "nation": "scotland"
+  }
+ ]
+}

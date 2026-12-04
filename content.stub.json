@@ -1,0 +1,81 @@
+{
+  "manchester": {
+    "format": "Stub: in-person MMI, a circuit of short stations. Each station has reading time, then a conversation with an interviewer. Check your invite for the exact number and timings.",
+    "tips": [
+      "Stub tip: answer the question in your first sentence, then explain.",
+      "Stub tip: in ethics stations, put patient safety first and land on a decision.",
+      "Stub tip: each station is a fresh start. Leave the last one at the door."
+    ],
+    "sources": [
+      { "label": "University of Manchester medicine admissions", "url": "https://www.bmh.manchester.ac.uk/study/medicine/" }
+    ]
+  },
+  "frameworks": [
+    {
+      "id": "starr",
+      "name": "STARR",
+      "when": "Personal experience: teamwork, leadership, a mistake, resilience.",
+      "steps": [
+        { "label": "Situation", "say": "It was during..." },
+        { "label": "Task", "say": "My job was to..." },
+        { "label": "Action", "say": "What I did was..." },
+        { "label": "Result", "say": "It worked because..." },
+        { "label": "Reflection", "say": "Looking back, I'd..." }
+      ],
+      "signposts": ["The moment that stuck with me was...", "What I did was...", "Looking back..."],
+      "example": "Stub example answer using STARR."
+    },
+    {
+      "id": "ethics",
+      "name": "Safety first",
+      "when": "Ethical scenarios and dilemmas.",
+      "steps": [
+        { "label": "Safety", "say": "The first thing I'd check is that everyone is safe." },
+        { "label": "Clarify", "say": "I'd want to know..." },
+        { "label": "Options", "say": "On one hand... but on the other..." },
+        { "label": "Decision", "say": "Weighing that up, I'd... with help from a senior." },
+        { "label": "What I'd say", "say": "I'd say to them..." }
+      ],
+      "signposts": ["The first thing I'd do is...", "On one hand...", "Weighing that up..."],
+      "example": "Stub example answer for an ethics station."
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "type": "Ethics",
+      "title": "The friend who cheated",
+      "prompt": "Stub: You see a friend on your course copying answers in an online assessment. What would you do?",
+      "followups": ["What if your friend says they're struggling at home?", "Would you report them if they refused to stop?"],
+      "framework": "ethics",
+      "mustCover": ["Patient safety and future practice", "Talk to the friend first", "Escalate if it continues", "Support for the friend"],
+      "medicineLink": "Probity matters because patients trust doctors' competence and honesty.",
+      "modelAnswer": "Stub model answer.",
+      "storyIds": []
+    },
+    {
+      "id": "s2",
+      "type": "Personal",
+      "title": "Teamwork under pressure",
+      "prompt": "Stub: Tell me about a time you worked in a team under pressure.",
+      "followups": ["What would you do differently?", "How does this apply to a ward team?"],
+      "framework": "starr",
+      "mustCover": ["A specific situation", "Your own actions", "What you learned"],
+      "medicineLink": "Doctors work in multidisciplinary teams where clear communication keeps patients safe.",
+      "modelAnswer": "Stub model answer.",
+      "storyIds": ["st1"]
+    }
+  ],
+  "stories": [
+    { "id": "st1", "label": "Stub story", "summary": "Stub: a placeholder story for testing.", "bestFor": ["teamwork", "pressure"] }
+  ],
+  "phrases": [
+    { "use": "Opening an ethics answer", "say": "The first thing I'd want to make sure of is that everyone is safe." },
+    { "use": "Buying a moment", "say": "That's a good question, let me think about it for a second." }
+  ],
+  "flashcards": [
+    { "front": "Four pillars of medical ethics", "back": "Autonomy, beneficence, non-maleficence, justice.", "topic": "Ethics" },
+    { "front": "What does SPIKES stand for?", "back": "Setting, Perception, Invitation, Knowledge, Emotions, Summary.", "topic": "Communication" },
+    { "front": "Gillick competence", "back": "An under-16 can consent if they understand the treatment, risks and alternatives.", "topic": "Law" }
+  ]
+}
