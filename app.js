@@ -666,7 +666,7 @@ if (SY) {
   $('#sySend').addEventListener('click', async () => {
     const e = $('#syEmail').value.trim(); if (!/^\S+@\S+\.\S+$/.test(e)) { renderSync('Type your email address.', 'bad'); return; }
     renderSync('Sending…');
-    try { await SY.sendCode(e); $('#syCodeRow').hidden = false; renderSync('Check your email. Type the 6-digit code here (best for the home-screen app), or tap the link.', 'ok'); }
+    try { await SY.sendCode(e); $('#syCodeRow').hidden = false; renderSync('Check your email. In the home-screen app: press and hold the link in the email, tap Copy, and paste it here (or type the code if the email has one).', 'ok'); }
     catch (x) { renderSync(x.code === 'offline' ? 'No signal. Try again when online.' : `Could not send: ${x.msg || 'check the Project URL and key'}.`, 'bad'); }
   });
   $('#syVerify').addEventListener('click', async () => {

@@ -268,7 +268,7 @@ a{color:var(--g)}
         </div>
         <div id="syIn" hidden>
           <div class="row"><input id="syEmail" type="email" autocomplete="email" placeholder="you@example.com" style="flex:1;min-width:180px"><button id="sySend">Email me a code</button></div>
-          <div class="row" id="syCodeRow" hidden style="margin-top:8px"><input id="syCode" inputmode="numeric" autocomplete="one-time-code" placeholder="6-digit code" style="width:10em"><button id="syVerify">Sign in</button></div>
+          <div class="row" id="syCodeRow" hidden style="margin-top:8px"><input id="syCode" autocomplete="one-time-code" placeholder="Code, or paste the email's link" style="width:16em"><button id="syVerify">Sign in</button></div>
         </div>
         <div id="syOut" hidden><p class="small" id="syWho"></p><div class="row"><button class="ghost" id="syNow">Sync now</button><button class="ghost" id="syOutBtn">Sign out</button></div></div>
         <p class="small mut" id="syMsg" role="status"></p>

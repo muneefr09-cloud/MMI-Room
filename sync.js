@@ -120,8 +120,13 @@ window.MMISync = (() => {
       LS('mmi-auth-email', email);
     },
     async verify(code) {
-      const email = LS('mmi-auth-email');
-      keep(await call('/auth/v1/verify', { method: 'POST', body: JSON.stringify({ type: 'email', email, token: String(code).trim() }) }, false));
+      const email = LS('mmi-auth-email'), raw = String(code).trim();
+      /* a pasted sign-in link from the email (default Supabase template has no code): verify its token hash */
+      const m = /[?&]token=([^&#\s]+)/.exec(raw);
+      const body = m
+        ? { type: (/[?&]type=([^&#\s]+)/.exec(raw) || [, 'magiclink'])[1], token_hash: decodeURIComponent(m[1]) }
+        : { type: 'email', email, token: raw };
+      keep(await call('/auth/v1/verify', { method: 'POST', body: JSON.stringify(body) }, false));
       LS('mmi-sync', { ...state(), since: 0, pending: Object.keys(state().last) });
       await sync();
     },

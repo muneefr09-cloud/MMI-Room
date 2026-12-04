@@ -1,5 +1,5 @@
 /* Offline cache for MMI Room. Bump VERSION when any file changes so phones pick up the new copy. */
-const VERSION = 'mmi-room-v3';
+const VERSION = 'mmi-room-v4';
 const FILES = [
   './', 'index.html', 'app.js', 'sync.js', 'sync-config.js', 'manifest.webmanifest',
   'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png',
