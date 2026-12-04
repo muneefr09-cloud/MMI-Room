@@ -238,10 +238,70 @@ $('#micBtn').addEventListener('click', () => {
 function stopMic() { if (!listening) return; setMic(false); try { rec?.stop(); } catch (e) {} }
 
 /* ---------- grading ----------
-   Offline self-check only. grade(answer, station, follow) is the hook for AI marking later:
-   resolve to { g:{marks,wentWell,change,framework,rephrased,medicineLink,followUp}, m, notes, score }
-   or throw/resolve null to use the self-check. It does nothing now (no API, no key). */
-async function grade(answer, station, follow) { return null; }
+   grade(answer, station, follow): Gemini marking with the user's own key (localStorage only, never synced).
+   Resolves to { g:{marks,wentWell,change,framework,rephrased,medicineLink,followUp}, m, notes, score },
+   or null (no key / offline / error) so markAnswer falls back to the self-check. */
+const AI_KEY = 'mmi-gemini-key', AI_MODEL = 'gemini-3.5-flash-lite';
+const aiKey = () => { try { return localStorage.getItem(AI_KEY) || ''; } catch (e) { return ''; } };
+let aiLastErr = '';
+async function gemini(prompt, key, ms = 25000) {
+  if (!navigator.onLine) throw { code: 'offline' };
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), ms);
+  let r;
+  try {
+    r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${AI_MODEL}:generateContent`, {
+      method: 'POST', signal: ctl.signal,
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
+      body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
+    });
+  } catch (e) { throw { code: ctl.signal.aborted ? 'timeout' : 'offline' }; } finally { clearTimeout(t); }
+  const j = await r.json().catch(() => null);
+  if (!r.ok) {
+    const msg = j?.error?.message || '', st = j?.error?.status || '';
+    if (r.status === 429 || st === 'RESOURCE_EXHAUSTED') throw { code: 'rate' };
+    if (r.status === 401 || r.status === 403 || /api key/i.test(msg)) throw { code: 'badkey' };
+    throw { code: 'http', msg: msg || 'HTTP ' + r.status };
+  }
+  const text = (j?.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+  if (!text) throw { code: 'http', msg: 'Empty reply' + (j?.promptFeedback?.blockReason ? ' (' + j.promptFeedback.blockReason + ')' : '') };
+  return JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ''));
+}
+const AI_ERR = { offline: 'No signal, so you get the self-check instead.', timeout: 'Gemini took too long, so you get the self-check.', badkey: 'Gemini rejected the key. Check it in AI marking on Today.', rate: 'Gemini rate limit reached. Wait a minute; self-check for now.' };
+const aiErrText = (e) => AI_ERR[e?.code] || `Gemini error${e?.msg ? ': ' + e.msg : ''}. Using the self-check.`;
+async function grade(answer, station, follow) {
+  aiLastErr = ''; const key = aiKey(); if (!key) return null;
+  const fw = fwById(station.framework);
+  const prompt = `You are an experienced UK medical school MMI examiner. Mark the candidate's answer strictly but kindly.
+Station type: ${station.type || ''}
+Question: ${follow ? 'Follow-up: ' + follow + ' (station: ' + station.prompt + ')' : station.prompt}
+Examiner checklist: ${arr(station.mustCover).join('; ') || 'none'}
+Suggested framework: ${fw ? fw.name + ' (' + arr(fw.steps).map((s) => s.label).join(', ') + ')' : 'any clear structure'}
+Candidate answer: """${answer.slice(0, 6000)}"""
+Score each criterion 0, 1 or 2: answers (answers the question asked), structure, content (covers key points), insight (insight and empathy), medicine (link to medicine), delivery (concise, no fillers or cliches).
+Do not invent experiences for the candidate; in the rephrased answer only reuse what they said, with clear signposting.
+Reply with JSON only: {"marks":{"answers":0,"structure":0,"content":0,"insight":0,"medicine":0,"delivery":0},"wentWell":["..."],"change":["..."],"framework":"framework name","rephrased":"a better 150-220 word version with signposting","medicineLink":"one or two sentences","followUp":"one follow-up question"}`;
+  let g;
+  try { g = await gemini(prompt, key); } catch (e) { aiLastErr = aiErrText(e); return null; }
+  const marks = {}; for (const [k] of CRITERIA) marks[k] = Math.max(0, Math.min(2, Math.round(Number(g?.marks?.[k]) || 0)));
+  const { m, notes } = moderate(marks, answer, station);
+  return { g: { ...g, wentWell: arr(g.wentWell), change: arr(g.change) }, m, notes, score: CRITERIA.reduce((a, [k]) => a + m[k], 0) };
+}
+function renderAi(msg, kind) {
+  const k = aiKey(); $('#aiKey').value = ''; $('#aiKey').placeholder = k ? 'Saved (…' + k.slice(-4) + ')' : 'AIza…';
+  $('#aiMsg').textContent = msg ?? (k ? 'Key saved. Mock and Type it use Gemini marking.' : 'No key: self-check marking.');
+  $('#aiMsg').className = 'small ' + (kind || 'mut');
+}
+/* the key syncs to the user's own Supabase rows (owner-only by row-level security) as record secret:gemini */
+const aiSet = (v) => { try { if (v) localStorage.setItem(AI_KEY, v); else localStorage.removeItem(AI_KEY); } catch (e) {} window.MMISync?.changed(); };
+$('#aiSave').addEventListener('click', () => { const v = $('#aiKey').value.trim(); if (!v) { renderAi('Paste a key first.', 'bad'); return; } aiSet(v); renderAi(); });
+$('#aiClear').addEventListener('click', () => { aiSet(''); renderAi(window.MMISync?.user() ? 'Key forgotten here and on your other signed-in devices.' : 'Key removed from this device.'); });
+$('#aiTest').addEventListener('click', async () => {
+  const v = $('#aiKey').value.trim() || aiKey(); if (!v) { renderAi('Paste a key first.', 'bad'); return; }
+  $('#aiMsg').textContent = 'Testing…';
+  try { await gemini('Reply with JSON only: {"ok":true}', v, 15000); if (v !== aiKey()) aiSet(v); renderAi('Key works. Saved on this device.', 'ok'); }
+  catch (e) { renderAi({ offline: 'No signal. Try again when online.', timeout: 'No reply in time. Try again.', badkey: 'That key was rejected. Copy it again from aistudio.google.com/apikey.', rate: 'Key works but the rate limit is reached. Wait a minute.' }[e.code] || 'Error: ' + (e.msg || 'unknown'), e.code === 'rate' ? 'mut' : 'bad'); }
+});
+renderAi();
 function moderate(marks, answer, st) {
   const m = { ...marks }, notes = [];
   const lower = ' ' + answer.toLowerCase().replace(/[.!?]/g, ' ') + ' ';
@@ -277,7 +337,7 @@ function refHtml(st, sayText, fwName, medText) {
 }
 /* runs one marking: Claude first, self-check if that fails. onScore(score, marks, typed) records it once. */
 async function markAnswer({ box, ref, st, answer, follow, prev, onScore, onFollow }) {
-  ref.innerHTML = '';
+  ref.innerHTML = ''; if (aiKey()) box.innerHTML = '<p class="mut">Gemini is marking…</p>';
   let r = null;
   try { r = await grade(answer, st, follow); } catch (e) { r = null; }
   if (r) {
@@ -291,7 +351,7 @@ async function markAnswer({ box, ref, st, answer, follow, prev, onScore, onFollo
     return;
   }
   const must = arr(st.mustCover), notes = autoNotes(answer, st);
-  box.innerHTML = `<h3>Tick what you covered</h3><p class="small mut">Compare with the model answer, then tick each point you really made.</p>` +
+  box.innerHTML = (aiLastErr ? `<p class="small bad">${esc(aiLastErr)}</p>` : '') + `<h3>Tick what you covered</h3><p class="small mut">Compare with the model answer, then tick each point you really made.</p>` +
     (must.length ? `<ul class="check">${must.map((x, i) => `<li><label><input type="checkbox" data-i="${i}"><span>${esc(x)}</span></label></li>`).join('')}</ul>` : '<p class="mut">No checklist for this station. Compare with the model answer, then pick a score.</p>') +
     (must.length ? '' : `<label class="small mut">Your score <select data-own>${Array.from({ length: 13 }, (_, i) => `<option>${i}</option>`).join('')}</select></label>`) +
     `<div data-live></div>${notes.length ? `<p class="notes">${esc(notes.join(' '))}</p>` : ''}<div class="row"><button data-save>Save score</button></div>`;
@@ -695,7 +755,7 @@ if (SY) {
       S = next; try { localStorage.setItem('mmi-state', JSON.stringify(S)); } catch (e) {}
       if (!changedSome) return;
       if (uniChanged) { $('#uniSel').value = uniId(); await applyUni(); renderLearn(); }
-      renderToday(); renderPick(); if (!$('#v-learn').hidden) renderCard();
+      renderToday(); renderPick(); renderAi(); if (!$('#v-learn').hidden) renderCard();
     },
   }, (m, k) => renderSync(m, k));
 }

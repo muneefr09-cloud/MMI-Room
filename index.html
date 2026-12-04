@@ -273,6 +273,14 @@ a{color:var(--g)}
         <div id="syOut" hidden><p class="small" id="syWho"></p><div class="row"><button class="ghost" id="syNow">Sync now</button><button class="ghost" id="syOutBtn">Sign out</button></div></div>
         <p class="small mut" id="syMsg" role="status"></p>
       </div>
+      <div class="panel" style="margin-top:16px" id="aiPanel">
+        <h3>AI marking (Gemini)</h3>
+        <p class="mut small">Optional. Paste your own free Google AI Studio key. It is kept on this device and, if you sign in to sync, in your own Supabase account so you paste it once. Only you can read it. Without a key or signal, you get the self-check.</p>
+        <label class="small mut" for="aiKey">Gemini API key</label>
+        <input id="aiKey" type="password" style="width:100%" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="AIza…">
+        <div class="row" style="margin-top:8px"><button class="ghost" id="aiSave">Save</button><button class="ghost" id="aiTest">Test key</button><button class="ghost" id="aiClear">Forget key on all devices</button></div>
+        <p class="small mut" id="aiMsg" role="status"></p>
+      </div>
       <p class="mut small" id="syncNote" style="margin-top:12px">Progress is saved on this device, and works offline.</p>
     </div>
   </div></div>

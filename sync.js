@@ -44,6 +44,7 @@ window.MMISync = (() => {
     for (const [k, v] of Object.entries(S.cards || {})) out['card:' + k] = v;
     for (const [k, v] of Object.entries(S.days || {})) out['day:' + k] = v;
     (S.attempts || []).forEach((a, i) => { out['att:' + attId(a, i)] = a; });
+    out[SECRET] = localStorage.getItem('mmi-gemini-key') || '';
     return out;
   }
   /* a day is counters from possibly two devices: keep the larger of each, so neither device's practice is lost */
@@ -55,7 +56,8 @@ window.MMISync = (() => {
   }
   function apply(S, key, v) {
     const [kind, id] = [key.slice(0, key.indexOf(':')), key.slice(key.indexOf(':') + 1)];
-    if (kind === 'set') { if (id in DEF) S[id] = v ?? DEF[id]; }
+    if (key === SECRET) { try { if (v) localStorage.setItem('mmi-gemini-key', String(v)); else localStorage.removeItem('mmi-gemini-key'); } catch (e) {} }
+    else if (kind === 'set') { if (id in DEF) S[id] = v ?? DEF[id]; }
     else if (kind === 'card') S.cards[id] = v;
     else if (kind === 'day') S.days[id] = mergeDay(S.days[id], v);
     else if (kind === 'att') { const have = new Set((S.attempts || []).map(attId)); if (!have.has(id)) { S.attempts.push(v); S.attempts.sort((x, y) => String(x.at || x.date).localeCompare(String(y.at || y.date))); } }
@@ -63,6 +65,9 @@ window.MMISync = (() => {
 
   /* settings, one record each; a value still at its default never beats the other device's */
   const DEF = { interview: '', remind: '19:00', uni: 'general', deckOff: [], fwRead: '' };
+  /* the user's Gemini key: kept in their own rows (RLS: owner only); a device with no key never wipes the synced one */
+  const SECRET = 'secret:gemini';
+  const isDefault = (k, j) => (k.startsWith('set:') && j === JSON.stringify(DEF[k.slice(4)])) || (k === SECRET && j === '""');
   /* called by the app after every save: stamps the records that changed */
   function changed() {
     if (!app) return;
@@ -71,7 +76,7 @@ window.MMISync = (() => {
       const j = JSON.stringify(v); if (st.last[k] === j) continue;
       /* first look at a record on this device: untouched settings must not beat the other device's */
       const first = st.last[k] === undefined;
-      st.last[k] = j; st.stamp[k] = first ? (k.startsWith('set:') && j === JSON.stringify(DEF[k.slice(4)]) ? 0 : (S.updated || now)) : now; pend.add(k);
+      st.last[k] = j; st.stamp[k] = first ? (isDefault(k, j) ? 0 : (S.updated || now)) : now; pend.add(k);
     }
     st.pending = [...pend]; LS('mmi-sync', st);
     if (auth()) { clearTimeout(timer); timer = setTimeout(sync, 2500); }
